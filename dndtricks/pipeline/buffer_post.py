@@ -1,0 +1,21 @@
+"""Queue a hosted reel to DNDTricks Buffer (IG reel + FB reel + YouTube Short).
+python3 buffer_post.py <video_url> <dueAt ISO with +05:30> caption.txt "<YouTube title>"
+Needs env DND_BUFFER_KEY."""
+import sys, json, os, urllib.request
+URL, DUE, CAP, TITLE = sys.argv[1], sys.argv[2], open(sys.argv[3]).read().strip(), sys.argv[4][:100]
+CH = {"instagram": "6a12f119c687a22dd41f8421", "facebook": "6a8b32d3ccaf649a67007b58", "youtube": "6a86fd1cccaf649a67e123da"}
+META = {"instagram": {"instagram": {"type": "reel", "shouldShareToFeed": True}},
+        "facebook": {"facebook": {"type": "reel"}},
+        "youtube": {"youtube": {"type": "short", "title": TITLE, "categoryId": "22", "privacy": "public", "madeForKids": False, "notifySubscribers": True}}}
+M = "mutation($input: CreatePostInput!) { createPost(input: $input) { __typename ... on PostActionSuccess { post { id status dueAt } } ... on MutationError { message } } }"
+ok = True
+for svc, cid in CH.items():
+    text = CAP + ("\n#shorts" if svc == "youtube" else "")
+    inp = {"channelId": cid, "text": text, "mode": "customScheduled", "dueAt": DUE, "schedulingType": "automatic",
+           "needsApproval": False, "assets": [{"video": {"url": URL}}], "metadata": META[svc]}
+    req = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": M, "variables": {"input": inp}}).encode(),
+          headers={"Authorization": "Bearer " + os.environ["DND_BUFFER_KEY"], "Content-Type": "application/json"})
+    r = json.load(urllib.request.urlopen(req, timeout=60))
+    res = (r.get("data") or {}).get("createPost") or r
+    print(svc, json.dumps(res)); ok &= res.get("__typename") == "PostActionSuccess"
+sys.exit(0 if ok else 1)
