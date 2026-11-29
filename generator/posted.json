@@ -296,5 +296,16 @@
    "youtube": "6b0b9a4d5d4376bde3fd56a9"
   },
   "slot": "am"
+ },
+ {
+  "id": "instagram-reels-shop",
+  "date": "2026-11-29",
+  "posts": {
+   "instagram": "6b0c16b5d3271b9fa21a4ace",
+   "facebook": "6b0c16b6c0909a51061636db",
+   "youtube": "6b0c16b7d3271b9fa21a4b48",
+   "status": "scheduled"
+  },
+  "slot": "pm"
  }
 ]
