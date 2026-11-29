@@ -4,6 +4,7 @@ spec.json:
 {
   "date_chip": "29 NOV",
   "price_note": "Prices as on 29 Nov 2026 · may change",
+  "format": "list" (default) or "guess" (quiz: per-deal VO must end with ask line, countdown line, reveal line),
   "hook": {"chip": "TODAY'S PICKS", "big": "5 deals", "big2": "under ₹500", "sub": "Amazon · picked by DNDTricks"},
   "outro": ["More deals like this,", "checked every day"],
   "deals": [ {"name": "Saffola Honey Active Pure Honey", "mrp": 570, "price": 224, "pct": 61,
@@ -64,7 +65,7 @@ def main(spec_path, out):
         lead = 0.12 if si == 0 else 0.3
         starts, t = [], lead
         for c in cl: starts.append(t); t += len(c)/SR + GAP
-        dur = t - GAP + (0.9 if si == len(clips)-1 else 0.3)
+        dur = t - GAP + (0.9 if si == len(clips)-1 else (1.4 if spec.get("format") == "guess" and 0 < si < len(clips)-1 else 0.3))
         lay.append((round(dur*FPS)/FPS, starts))
     total = sum(d for d, _ in lay)
     audio = np.zeros(int(total*SR) + SR)
@@ -74,7 +75,13 @@ def main(spec_path, out):
         for st, c in zip(starts, cl):
             i = int((t0+st)*SR); audio[i:i+len(c)] += c
         if si == 0: sc.append(hook_scene(h["chip"], h["big"], h["big2"], h["sub"], emojis=[d["emoji"] for d in deals], dur=dur, t0=t0))
-        elif si <= len(deals): sc.append(deal_scene(deals[si-1], si-1, len(deals), dur, t0=t0))
+        elif si <= len(deals):
+            if spec.get("format") == "guess":
+                # VO per deal: [intro..., "Guess the deal price!", "Three, two, one!", "Just <price>!"]
+                assert len(starts) >= 3, "guess format needs >=3 VO lines per deal: ..., ask, countdown, reveal"
+                sc.append(guess_scene(deals[si-1], si-1, len(deals), dur, t0=t0, ask_at=starts[-3], count_at=starts[-2], reveal_at=starts[-1]))
+            else:
+                sc.append(deal_scene(deals[si-1], si-1, len(deals), dur, t0=t0))
         else: sc.append(outro_scene(o[0], o[1], dur, t0))
         t0 += dur
     audio = audio[:int(total*SR)]; audio = audio / max(1e-6, np.abs(audio).max()) * 0.89

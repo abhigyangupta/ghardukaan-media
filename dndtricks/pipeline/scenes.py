@@ -236,3 +236,94 @@ def ex_checks(dur, t0=0, row_at=(.6, 1.15, 1.7, 2.25)):
         if k < 1: lay.putalpha(lay.getchannel("A").point(lambda v: int(v*k)))
         im.alpha_composite(lay); return im
     return draw
+
+
+# ---------------- "Guess the price" quiz card ----------------
+def guess_scene(deal, idx, total, dur, t0=0, ask_at=1.2, count_at=2.2, reveal_at=3.4):
+    """Product + MRP, 'Guess the price?', 3-2-1 countdown (count_at..reveal_at), then price reveal."""
+    badge = badge_sprite(deal["pct"]); emo = emoji(deal["emoji"], 300)
+    photo = None
+    lp = deal.get("local_img")
+    if lp and os.path.exists(lp):
+        from PIL import ImageChops
+        ph = Image.open(lp).convert("RGB")
+        diff = ImageChops.difference(ph, Image.new("RGB", ph.size, (255, 255, 255))).convert("L").point(lambda v: 255 if v > 18 else 0)
+        bb = diff.getbbox()
+        if bb:
+            pad = int(0.04 * max(bb[2]-bb[0], bb[3]-bb[1]))
+            ph = ph.crop((max(0, bb[0]-pad), max(0, bb[1]-pad), min(ph.width, bb[2]+pad), min(ph.height, bb[3]+pad)))
+        r = min(760/ph.width, 400/ph.height); photo = ph.convert("RGBA").resize((int(ph.width*r), int(ph.height*r)), Image.LANCZOS)
+        m = Image.new("L", photo.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, photo.width-1, photo.height-1], radius=26, fill=255); photo.putalpha(m)
+    mrp, price = deal["mrp"], deal["price"]
+    def draw(t):
+        im = base(t0 + t); header(im, DATE_CHIP)
+        d0 = ImageDraw.Draw(im)
+        # round pill on top
+        f = F(40); lab = f"ROUND {idx+1} OF {total}"; tw = d0.textlength(lab, font=f)
+        ein = out_cubic(prog(t, 0, .42)); eout = in_out(prog(t, dur - .28, .28))
+        dx = int((1 - ein) * 1100 - eout * 1150)
+        card = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        X0, Y0, X1, Y1 = 80, 240, 1000, 1380
+        shadow_card(card, (X0, Y0, X1, Y1)); d = ImageDraw.Draw(card)
+        d.rounded_rectangle([X0+36, Y0+36, X1-36, Y0+516], radius=40, fill=WHITE if photo else TINT, outline=(230, 236, 233) if photo else None, width=3)
+        ep = out_back(prog(t, .2, .45))
+        if photo is not None: paste_scaled(card, photo, 540, Y0+312, max(.01, (0.92+0.08*ep)*min(1, ep*1.2)), min(1, ep*1.5))
+        else: paste_scaled(card, emo, 540, Y0+290, max(.01, ep))
+        fn = F(54); lines = wrap(d, deal["name"], fn, 800)[:2]
+        for i, ln in enumerate(lines): text_rise(card, (540, Y0+590+i*72), ln, fn, INK, prog(t, .3+i*.06, .35), dist=24)
+        ny = Y0 + 590 + 72*len(lines)
+        mrp_txt = f"MRP {rupee(mrp)}"; fm = F(54, "Medium")
+        text_rise(card, (540, ny+50), mrp_txt, fm, GREY, prog(t, .45, .3), dist=16)
+        rv = prog(t, reveal_at, .35)
+        if rv > 0:
+            mw = d.textlength(mrp_txt, font=fm)
+            d.line([540-mw/2-8, ny+54, 540-mw/2-8 + (mw+16)*out_cubic(rv), ny+54], fill=(214, 64, 52), width=7)
+        cy = ny + 200
+        if t < reveal_at:
+            q = prog(t, ask_at, .35)
+            ph_a = prog(t, .7, .3) * (1 - q)
+            if ph_a > 0:
+                ImageDraw.Draw(card).text((540, cy), "₹ ? ? ?", font=F(150), fill=(200, 205, 202), anchor="mm")
+            if q > 0:
+                # amber question bubble with countdown
+                bub = Image.new("RGBA", (760, 220), (0, 0, 0, 0)); bd = ImageDraw.Draw(bub)
+                bd.rounded_rectangle([10, 10, 750, 210], radius=100, fill=AMBER)
+                if t < count_at:
+                    bd.text((380, 110), "Guess the price?", font=F(66), fill=(65, 36, 2), anchor="mm")
+                else:
+                    n = 3 - min(2, int((t - count_at) / max(.3, (reveal_at - count_at) / 3)))
+                    local = ((t - count_at) / max(.3, (reveal_at - count_at) / 3)) % 1
+                    bd.text((380, 110), str(n), font=F(int(150 * (1.25 - 0.25*out_cubic(min(1, local*2.5))))), fill=(65, 36, 2), anchor="mm")
+                wob = 1 + 0.03*math.sin(t*9) if t < count_at else 1
+                paste_scaled(card, bub, 540, cy, out_back(q)*wob)
+        else:
+            e = out_back(prog(t, reveal_at, .45), 2.2)
+            pr = Image.new("RGBA", (900, 230), (0, 0, 0, 0))
+            ImageDraw.Draw(pr).text((450, 115), rupee(price), font=F(180), fill=TEAL, anchor="mm")
+            paste_scaled(card, pr, 540, cy, max(.01, e))
+            # sparkle burst
+            sp = prog(t, reveal_at, .6)
+            if 0 < sp < 1:
+                for k in range(14):
+                    a = k * 2*math.pi/14; rr = 150 + 260*out_cubic(sp)
+                    x, y = 540 + rr*math.cos(a), cy + 0.55*rr*math.sin(a)
+                    s = 14*(1-sp)
+                    d.ellipse([x-s, y-s, x+s, y+s], fill=AMBER if k % 2 else TEAL)
+            sv = prog(t, reveal_at + .45, .3)
+            if sv > 0:
+                s2 = f"You save {rupee(mrp-price)}"; f2 = F(38)
+                chip = Image.new("RGBA", (700, 110), (0, 0, 0, 0)); cd = ImageDraw.Draw(chip); tw2 = cd.textlength(s2, font=f2)
+                cd.rounded_rectangle([350-tw2/2-34, 20, 350+tw2/2+34, 90], radius=35, fill=(253, 240, 219))
+                cd.text((350, 55), s2, font=f2, fill=(150, 85, 5), anchor="mm")
+                paste_scaled(card, chip, 540, cy+150, out_back(sv))
+            bp = prog(t, reveal_at + .2, .45)
+            if bp > 0: paste_scaled(card, badge, X1-96, Y0+96, out_back(bp, 2.4)*0.70, 1, rot=-12 + 4*math.sin(t*2))
+        if abs(dx) < W:
+            if dx >= 0: im.alpha_composite(card.crop((0, 0, W-dx, H)), (dx, 0))
+            else: im.alpha_composite(card.crop((-dx, 0, W, H)), (0, 0))
+        d2 = ImageDraw.Draw(im)
+        d2.rounded_rectangle([540-tw/2-30, 1420, 540+tw/2+30, 1484], radius=32, fill=TEAL)
+        d2.text((540, 1452), lab, font=f, fill=WHITE, anchor="mm")
+        d2.text((540, 1525), PRICE_NOTE, font=F(30, "Regular"), fill=(170, 205, 194), anchor="mm")
+        return im
+    return draw
