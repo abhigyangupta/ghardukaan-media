@@ -12,7 +12,7 @@ python3 make.py mark-posted <id> <date> '{"instagram":"<post id>", ...}'
 
 - `topics.json` – the queue (posted in order). `posted.json` – what has gone out.
 - `TOPICS_GUIDE.md` – rules for writing new topics (allowed facts, format).
-- Voice: Kokoro `hf_alpha` at speed 1.0 + ffmpeg polish (see `voice.py`). Pronunciation fixes live in `voice.FIXES`.
+- Voice: AI Awaaz "Neha" when `AIAWAAZ_KEY` is set (cached per line in `.cache/aiawaaz/`), otherwise Kokoro `hf_alpha` at speed 1.0 + ffmpeg polish (see `voice.py`). Pronunciation fixes live in `voice.FIXES` / `voice.AW_FIXES`.
 - Everything here is generated locally; the music is synthesized, so there are no third-party rights in the audio.
 - Animation (v2): `v2/scene.html` is an HTML/GSAP template (hook, list, stat, vs, outro) with an illustrated presenter whose mouth
   follows the voice track; `v2/engine.py` captures it frame by frame with headless Chromium (Playwright). A hand-built scene for one
