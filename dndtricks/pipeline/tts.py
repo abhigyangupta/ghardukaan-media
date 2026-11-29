@@ -11,11 +11,18 @@ import os, sys, glob, subprocess, numpy as np, soundfile as sf
 
 D = os.environ.get("KOKORO_DIR", os.path.expanduser("~/kokoro"))
 NPZ = os.path.join(D, "voices.npz")
-AW_VOICE = os.environ.get("AIAWAAZ_DND_VOICE", "platform:5309")  # Muskaan
+# AI Awaaz voices picked for DNDTricks (Indian voices). Vary them between reels.
+VOICES = {"muskaan": "platform:5309", "neha": "platform:5282", "raunak": "platform:5306"}
+AW_VOICE = VOICES["muskaan"]
 AW_SPEED = 1.08
 USE_AW = bool(os.environ.get("AIAWAAZ_KEY", "").strip())
 _k = None
 _aw = None
+
+
+def set_voice(name):
+    global AW_VOICE
+    if name: AW_VOICE = VOICES.get(str(name).lower(), name)
 
 
 def engine():

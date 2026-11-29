@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 TOPICS = os.path.join(HERE, 'topics.json'); POSTED = os.path.join(HERE, 'posted.json')
 CTA = 'Dukaan Pro ₹99/month • Pehle 30 din FREE'
+CTA_EN = 'Dukaan Pro ₹99/month • First 30 days FREE'
 
 def load(p, d): return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else d
 
@@ -35,13 +36,14 @@ def next_topic():
 
 def captions(t):
     body, tags = t['caption'].strip(), t['hashtags'].strip()
+    CTA_ = CTA_EN if t.get('lang') == 'en' else CTA
     title = t['yt_title'].strip()
     if '#Shorts' not in title: title = (title + ' | GharDukaan #Shorts')
     # Tagged links let the site credit sign-ups to the channel and the daily topic.
     link = lambda src, med: f"https://www.ghardukaan.shop/?utm_source={src}&utm_medium={med}&utm_campaign=daily_{t['id']}"
-    return {'instagram': f'{body}\n\n{CTA}\n👉 Link in bio: www.ghardukaan.shop\n\n{tags}',
-            'facebook': f'{body}\n\n{CTA}\n👉 {link("facebook", "reel")}\n\n{tags}',
-            'youtube': f'{body}\n\n{CTA}\n👉 {link("youtube", "shorts")}\n\n{tags} #Shorts',
+    return {'instagram': f'{body}\n\n{CTA_}\n👉 Link in bio: www.ghardukaan.shop\n\n{tags}',
+            'facebook': f'{body}\n\n{CTA_}\n👉 {link("facebook", "reel")}\n\n{tags}',
+            'youtube': f'{body}\n\n{CTA_}\n👉 {link("youtube", "shorts")}\n\n{tags} #Shorts',
             'youtube_title': title[:100]}
 
 def v1_compat(t):
@@ -58,14 +60,15 @@ def v1_compat(t):
 
 def build(t, date, preview=False):
     from voice import make_voiceover
-    from render import Video, OUTRO
+    from render import Video, outro_for
+    OUTRO = outro_for(t)
     from music import make_music
     outdir = os.path.join(REPO, date); os.makedirs(outdir, exist_ok=True)
     work = os.path.join(HERE, '.cache', 'work'); os.makedirs(work, exist_ok=True)
     lines = [s['vo'] for s in t['scenes']] + [OUTRO['vo']]
     # A quiz question gets 3.2 s of silence after it for the on-screen 3-2-1 countdown.
     pauses = [3.2 if s.get('kind') == 'quiz' and not s.get('reveal') else 0 for s in t['scenes']] + [0]
-    vo = os.path.join(work, 'vo.wav'); marks, total = make_voiceover(lines, vo, pauses)
+    vo = os.path.join(work, 'vo.wav'); marks, total = make_voiceover(lines, vo, pauses, voice=t.get('voice'), lang=t.get('lang', 'hi'))
     silent = os.path.join(work, 'video.mp4'); engine = 'v2'
     times = [round((m['start'] + m['end']) / 2 + 0.6, 2) for m in marks]
     # v2 = animated presenter (v2/engine.py). Falls back to the old Pillow renderer if it cannot run.

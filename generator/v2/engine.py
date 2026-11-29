@@ -19,13 +19,14 @@ def envelope(vo_wav):
 
 class Animation:
     def __init__(self, topic, marks, total, vo_wav):
-        from render import THEMES, OUTRO
+        from render import THEMES, outro_for
+        OUTRO = outro_for(topic)
         self.dur = round(total + 0.6, 2)
         custom = os.path.join(V2, 'custom', topic['id'] + '.html')
         self.html = custom if os.path.exists(custom) else os.path.join(V2, 'scene.html')
         th = {k: v for k, v in THEMES[topic.get('theme', 'light')].items() if isinstance(v, tuple)}
         clips = self._clips(topic, marks)
-        data = {'__TOPIC': {'id': topic['id'], 'format': topic.get('format', 'tips'), 'scenes': topic['scenes']}, '__CLIPS': clips, '__MARKS': marks, '__DUR': self.dur,
+        data = {'__TOPIC': {'id': topic['id'], 'format': topic.get('format', 'tips'), 'lang': topic.get('lang', 'hi'), 'scenes': topic['scenes']}, '__CLIPS': clips, '__MARKS': marks, '__DUR': self.dur,
                 '__ENV': envelope(vo_wav), '__THEME': th, '__OUTRO': OUTRO}
         self.init = ''.join(f'window.{k}={json.dumps(v, ensure_ascii=False)};' for k, v in data.items())
 

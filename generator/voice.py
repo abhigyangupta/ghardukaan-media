@@ -17,7 +17,10 @@ VOICE, SPEED, SR = 'hf_alpha', 1.0, 24000
 LEAD, GAP = 0.35, 0.3
 
 AIAWAAZ_URL = 'https://app.aiawaaz.io/api/mcp'
-AIAWAAZ_VOICE = os.environ.get('AIAWAAZ_VOICE', 'platform:5282')  # Neha
+AIAWAAZ_VOICE = os.environ.get('AIAWAAZ_VOICE', 'platform:5282')  # Neha (default)
+# Indian AI Awaaz voices to vary between reels (topic field "voice"). GharDukaan uses only the female
+# voices because the presenter character is a woman; raunak (male) is here for DNDTricks.
+VOICES = {'neha': 'platform:5282', 'muskaan': 'platform:5309', 'raunak': 'platform:5306'}
 LAST_ENGINE = None  # 'aiawaaz' or 'kokoro', set by make_voiceover
 
 # Pronunciation fixes applied to every line before synthesis (needed for Kokoro).
@@ -85,17 +88,17 @@ class _AiAwaaz:
             f.write(r.read())
 
 
-def _aiawaaz_lines(lines, key):
+def _aiawaaz_lines(lines, key, voice=None):
     """Return one float32 mono array at SR per line, using the text cache."""
     d = os.path.join(CACHE, 'aiawaaz'); os.makedirs(d, exist_ok=True)
     cli, out = None, []
     for line in lines:
         text = _clean(line, AW_FIXES).strip()
-        h = hashlib.sha1((AIAWAAZ_VOICE + '|' + text).encode()).hexdigest()[:16]
+        h = hashlib.sha1(((voice or AIAWAAZ_VOICE) + '|' + text).encode()).hexdigest()[:16]
         mp3 = os.path.join(d, h + '.mp3')
         if not os.path.exists(mp3) or os.path.getsize(mp3) < 1000:
             if cli is None: cli = _AiAwaaz(key); cli.start()
-            cli.speak(text, mp3 + '.part'); os.replace(mp3 + '.part', mp3)
+            cli.speak(text, mp3 + '.part', voice=voice); os.replace(mp3 + '.part', mp3)
         wav = tempfile.mktemp(suffix='.wav')
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp3, '-ac', '1', '-ar', str(SR), wav], check=True)
         s, _ = sf.read(wav, dtype='float32'); os.remove(wav)
@@ -103,15 +106,18 @@ def _aiawaaz_lines(lines, key):
     return out
 
 
-def _kokoro_lines(lines):
+def _kokoro_lines(lines, lang='hi'):
     from kokoro_onnx import Kokoro
     k = Kokoro(os.path.join(CACHE, 'kokoro-v1.0.onnx'), os.path.join(CACHE, 'voices-v1.0.bin'))
+    if lang == 'en':
+        return [k.create(line, voice='af_heart', speed=1.05, lang='en-us')[0].astype(np.float32) for line in lines]
     return [k.create(_clean(line), voice=VOICE, speed=SPEED, lang='hi')[0].astype(np.float32) for line in lines]
 
 
-def make_voiceover(lines, out_wav, pauses=None):
+def make_voiceover(lines, out_wav, pauses=None, voice=None, lang='hi'):
     """Synthesize lines in order; returns marks [{start,end}] in seconds and total length.
     pauses: optional extra silence (seconds) after each line, e.g. for a quiz countdown.
+    voice: a VOICES name (neha/muskaan/raunak) or an AI Awaaz voice id; lang: 'hi' (Devanagari) or 'en'.
     Sets voice.LAST_ENGINE to 'aiawaaz' or 'kokoro'."""
     global LAST_ENGINE
     pauses = pauses or [0] * len(lines)
@@ -119,11 +125,12 @@ def make_voiceover(lines, out_wav, pauses=None):
     clips, polish = None, POLISH
     if key:
         try:
-            clips, polish, LAST_ENGINE = _aiawaaz_lines(lines, key), AW_POLISH, 'aiawaaz'
+            vid = VOICES.get(str(voice).lower(), voice) if voice else None
+            clips, polish, LAST_ENGINE = _aiawaaz_lines(lines, key, vid), AW_POLISH, 'aiawaaz'
         except Exception as e:  # never break the daily run over the voice
             print('AI Awaaz failed, falling back to Kokoro:', e, flush=True)
     if clips is None:
-        clips, LAST_ENGINE = _kokoro_lines(lines), 'kokoro'
+        clips, LAST_ENGINE = _kokoro_lines(lines, lang), 'kokoro'
     print('voice engine:', LAST_ENGINE, flush=True)
     parts = [np.zeros(int(LEAD * SR), np.float32)]; t = LEAD; marks = []
     for li, s in enumerate(clips):

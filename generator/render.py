@@ -30,10 +30,15 @@ THEMES = {
 
 OUTRO = {'vo': 'घरदुकान डॉट शॉप पर आज ही अपनी दुकान बनाइए। पहले तीस दिन बिल्कुल मुफ़्त।',
          'cap': 'ghardukaan.shop pe aaj hi apni dukaan banao. Pehle 30 din FREE.', 'kind': 'outro'}
+OUTRO_EN = {'vo': 'Start your own shop today on GharDukaan dot shop. The first thirty days are free.',
+            'cap': 'Start your shop today on ghardukaan.shop. First 30 days FREE.', 'kind': 'outro'}
+
+def outro_for(topic):
+    return OUTRO_EN if topic.get('lang') == 'en' else OUTRO
 
 class Video:
     def __init__(self, topic, marks, total):
-        self.t = THEMES[topic.get('theme', 'light')]; self.scenes = topic['scenes'] + [OUTRO]
+        self.t = THEMES[topic.get('theme', 'light')]; self.scenes = topic['scenes'] + [outro_for(topic)]
         self.marks = marks; self.dur = round(total + 0.6, 2); self._bg = None
 
     def bg(self, t):

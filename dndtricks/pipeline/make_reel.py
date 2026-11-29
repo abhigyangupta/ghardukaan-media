@@ -4,6 +4,9 @@ spec.json:
 {
   "date_chip": "29 NOV",
   "price_note": "Prices as on 29 Nov 2026 · may change",
+  "theme": "teal" (brand default) | "night" | "berry" | "ink"   (background colours; vary them between reels),
+  "lang": "en" (default) | "hi"   (hi = Hindi VO written in Devanagari; needs the AI Awaaz voice),
+  "voice": "muskaan" (default) | "neha" | "raunak"   (AI Awaaz voice; see tts.VOICES),
   "format": "list" (default) or "guess" (quiz: per-deal VO must end with ask line, countdown line, reveal line),
   "hook": {"chip": "TODAY'S PICKS", "big": "5 deals", "big2": "under ₹500", "sub": "Amazon · picked by DNDTricks"},
   "outro": ["More deals like this,", "checked every day"],
@@ -25,6 +28,7 @@ from scenes import *
 import tts
 
 SR, GAP = 24000, 0.18
+AW_TAG = lambda: tts.AW_VOICE.replace(":", "")
 
 def fetch(deals, cache):
     os.makedirs(cache, exist_ok=True)
@@ -44,7 +48,7 @@ def fetch(deals, cache):
 def synth(lines, work):
     out = []
     for i, s in enumerate(lines):
-        f = os.path.join(work, tts.engine() + "_" + hashlib.md5(s.encode()).hexdigest()[:12] + ".wav")
+        f = os.path.join(work, tts.engine() + (AW_TAG() if tts.USE_AW else "") + "_" + hashlib.md5(s.encode()).hexdigest()[:12] + ".wav")
         if not os.path.exists(f): tts.say(s, f)
         a, sr = sf.read(f)
         nz = np.where(np.abs(a) > 0.01)[0]
@@ -55,6 +59,10 @@ def main(spec_path, out):
     spec = json.load(open(spec_path))
     scenes.DATE_CHIP = spec.get("date_chip", scenes.DATE_CHIP)
     scenes.PRICE_NOTE = spec.get("price_note", scenes.PRICE_NOTE)
+    import reel; reel.set_theme(spec.get("theme", "teal"), scenes)
+    tts.set_voice(spec.get("voice"))
+    if spec.get("lang") == "hi" and not tts.USE_AW:
+        raise SystemExit("Hindi VO needs AI Awaaz (AIAWAAZ_KEY); the Kokoro fallback only speaks English")
     work = os.path.join(os.path.dirname(os.path.abspath(out)), "work"); os.makedirs(work, exist_ok=True)
     deals = spec["deals"]; fetch(deals, os.path.join(work, "img"))
     vo = spec["vo"]
@@ -64,6 +72,9 @@ def main(spec_path, out):
         clips = [synth(g, work) for g in groups]
     except Exception as e:  # AI Awaaz failed: redo the whole reel in Kokoro so voices never mix
         if not tts.USE_AW: raise
+        if spec.get("lang") == "hi":
+            raise SystemExit("AI Awaaz failed and the Kokoro fallback cannot speak Hindi: rewrite the VO in English "
+                             "(lang en) and render again. Error: %s" % e)
         print("AI Awaaz failed, falling back to Kokoro:", e, flush=True)
         tts.USE_AW = False
         clips = [synth(g, work) for g in groups]

@@ -6,6 +6,24 @@ W, H, FPS = 1080, 1920, 30
 TEAL = (29, 158, 117); DEEP = (15, 110, 86); DARK = (8, 58, 46)
 AMBER = (239, 159, 39); INK = (44, 44, 42); GREY = (120, 119, 114)
 TINT = (225, 245, 238); WHITE = (255, 255, 255); CREAM = (247, 247, 245)
+GLOW = AMBER
+
+# Background themes. The DNDTricks logo, teal chips and amber accents stay the same in every theme;
+# only the background colours and glow change, so reels look different but stay on-brand.
+THEMES = {
+    "teal":  {"DEEP": (15, 110, 86), "DARK": (8, 58, 46),  "GLOW": AMBER},          # brand default
+    "night": {"DEEP": (30, 41, 99),  "DARK": (11, 15, 38), "GLOW": (29, 158, 117)},
+    "berry": {"DEEP": (120, 24, 64), "DARK": (48, 8, 26),  "GLOW": AMBER},
+    "ink":   {"DEEP": (44, 44, 54),  "DARK": (14, 14, 18), "GLOW": (29, 158, 117)},
+}
+
+def set_theme(name, *modules):
+    """Switch the background theme. Pass every module that did `from reel import *` (e.g. scenes)."""
+    global _BG
+    th = THEMES.get(name or "teal", THEMES["teal"])
+    for m in (sys.modules[__name__],) + modules:
+        for k, v in th.items(): setattr(m, k, v)
+    _BG = None
 
 GF = "/usr/share/fonts/truetype/google-fonts/"
 _fc = {}
@@ -53,7 +71,7 @@ def make_bg(seed=1):
     g.ellipse([W-520, -380, W+420, 520], fill=90)
     g.ellipse([-480, H-700, 420, H+200], fill=55)
     glow = glow.filter(ImageFilter.GaussianBlur(160))
-    amb = Image.new("RGB", (W, H), AMBER)
+    amb = Image.new("RGB", (W, H), GLOW)
     bg = Image.composite(amb, bg, glow.point(lambda v: int(v*0.55)))
     return bg
 

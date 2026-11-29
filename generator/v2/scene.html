@@ -174,6 +174,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;font-family:PJS,PJSx,sans-s
 <script src="../.cache/node_modules/gsap/dist/gsap.min.js"></script>
 <script>
 const TOPIC = window.__TOPIC, M = window.__MARKS, DUR = window.__DUR, ENV = window.__ENV || [], TH = window.__THEME, OUTRO = window.__OUTRO;
+const EN = TOPIC.lang === 'en', T = (hi, en) => EN ? en : hi;
+if (EN && document.getElementById('ofree')) document.getElementById('ofree').textContent = 'First 30 days FREE';
 const SC = TOPIC.scenes, N = SC.length, CLIPS = window.__CLIPS || {}, FMT = TOPIC.format || 'tips';                       // marks has N + 1 entries (last = outro)
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s == null ? '' : s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
@@ -211,19 +213,19 @@ const els = SC.map((sc, i) => {
       <div class="badge" style="width:${bs}px;height:${bs}px;font-size:${bs * .5}px">${esc(it[0])}</div>
       <div class="tx"><div class="ti fit">${esc(it[1])}</div>${it[2] ? `<div class="su fit">${esc(it[2])}</div>` : ''}</div></div>`).join('');
   } else if (sc.kind === 'vs') {
-    h = head(sc.head) + sc.rows.map((r, j) => `<div class="vsc b" style="top:${470 + j * 222}px"><small>Pehle</small><p>${esc(r[0])}</p></div>
-      <div class="vsc g" style="top:${470 + j * 222}px"><small>Ab</small><p>${esc(r[1])}</p></div>`).join('');
+    h = head(sc.head) + sc.rows.map((r, j) => `<div class="vsc b" style="top:${470 + j * 222}px"><small>${T('Pehle', 'Before')}</small><p>${esc(r[0])}</p></div>
+      <div class="vsc g" style="top:${470 + j * 222}px"><small>${T('Ab', 'Now')}</small><p>${esc(r[1])}</p></div>`).join('');
   } else if (sc.kind === 'chat') {
     h = head(sc.head || ['', '']) + `<div class="abs chat"><div class="bar"><div class="av">C</div><div>${esc(sc.who || 'Customer')}<small>online</small></div></div><div class="body">`
       + sc.msgs.map((mm, j) => `<div class="msg ${mm[0] === 's' ? 's' : 'c'}">${esc(mm[1])}<i>${esc(mm[2] || ('7:' + String(12 + j * 2).padStart(2, '0') + ' pm'))}</i></div>`).join('') + '</div></div>';
   } else if (sc.kind === 'quiz') {
-    h = `<div class="abs qcard"><small>${esc(sc.label || (sc.reveal ? 'Sahi jawab' : 'Sawaal'))}</small><p>${esc(sc.q)}</p></div>`
+    h = `<div class="abs qcard"><small>${esc(sc.label || (sc.reveal ? T('Sahi jawab', 'Answer') : T('Sawaal', 'Question')))}</small><p>${esc(sc.q)}</p></div>`
       + sc.opts.map((o, j) => `<div class="opt" data-j="${j}"><b>${'ABC'[j]}</b><span class="fit">${esc(o)}</span><u>SAHI</u></div>`).join('')
       + (sc.why ? `<div class="abs why"><div>${esc(sc.why)}</div></div>` : '')
       + (sc.reveal ? '' : `<div class="abs ring"><svg viewBox="0 0 230 230"><circle cx="115" cy="115" r="100" fill="var(--paper)" stroke="var(--chipline)" stroke-width="14"/><circle class="arc" cx="115" cy="115" r="100" fill="none" stroke="var(--acc)" stroke-width="14" stroke-linecap="round" stroke-dasharray="628.3" stroke-dashoffset="0"/></svg><div class="num">3</div></div>`);
   } else if (sc.kind === 'myth') {
-    h = `<div class="abs mcard m"><small>MYTH</small><p>${esc(sc.myth)}<span class="strike"></span></p><div class="stamp">GALAT</div></div>`
-      + `<div class="abs mcard f"><small>SACH</small><p>${esc(sc.fact)}</p><div class="stamp g">SAHI</div></div>`;
+    h = `<div class="abs mcard m"><small>MYTH</small><p>${esc(sc.myth)}<span class="strike"></span></p><div class="stamp">${T('GALAT', 'WRONG')}</div></div>`
+      + `<div class="abs mcard f"><small>${T('SACH', 'FACT')}</small><p>${esc(sc.fact)}</p><div class="stamp g">${T('SAHI', 'RIGHT')}</div></div>`;
   } else if (sc.kind === 'demo') {
     h = `<div class="abs dhead"><div class="l1">${words(sc.head[0] || '')}</div><div class="l2">${words(sc.head[1] || '')}</div></div>`
       + (sc.steps ? `<div class="abs dsteps">${sc.steps.map((st, j) => `<div><b>${j + 1}</b><span>${esc(st)}</span></div>`).join('')}</div>` : '')
@@ -240,7 +242,8 @@ const capEls = CAPS.map(c => { const d = document.createElement('div'); d.classN
   const ws = c.split(' '); const tot = ws.reduce((a, w) => a + w.length + 1, 0); let acc = 0;
   d.innerHTML = ws.map(w => { const a = acc / tot; acc += w.length + 1; return `<span data-a="${a}" data-b="${acc / tot}">${esc(w)}</span>`; }).join(' ');
   $('#capwrap').appendChild(d); return d; });
-const FLABEL = { skit: 'Customer ki baat', quiz: 'Quiz time', myth: 'Myth ya Sach?', demo: 'App demo' };
+const FLABEL = EN ? { skit: 'Customer chat', quiz: 'Quiz time', myth: 'Myth or fact?', demo: 'App demo' }
+                  : { skit: 'Customer ki baat', quiz: 'Quiz time', myth: 'Myth ya Sach?', demo: 'App demo' };
 if (FLABEL[FMT]) $('#chip div').insertAdjacentHTML('beforeend', `<em>${FLABEL[FMT]}</em>`);
 const cols = ['#CC5705', '#FFC454', '#15803D', '#9E3D00', '#F29E4C'];
 for (let i = 0; i < 46; i++) { const c = document.createElement('div'); c.className = 'conf'; c.style.background = cols[i % 5]; $('#confs').appendChild(c); }

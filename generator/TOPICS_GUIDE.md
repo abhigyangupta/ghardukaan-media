@@ -55,6 +55,15 @@ New scene kinds:
 - Item markers must be digits, `₹` or `%` only — the font has no emoji. No emoji anywhere in scenes.
 - List items appear one by one while the line is spoken, so order them the way the voice says them.
 
+## Voice and language (vary them too)
+Voices come from AI Awaaz (`voice.py`). Each topic may set:
+- `"voice"`: `"neha"` (default) or `"muskaan"`. Both are female, to match the female presenter character; never use
+  a male voice here. Alternate them so neighbouring topics differ, and prefer `"muskaan"` for `"en"` topics.
+- `"lang"`: `"hi"` (default) or `"en"`. Most reels stay Hindi. Make about 1 in every 4 topics `"en"`.
+  For an `"en"` topic, `vo` is simple Indian English (no Devanagari), `cap`, `caption` and `yt_title` are English,
+  and the outro and on-screen labels switch to English by themselves. Write the brand as "GharDukaan" and prices as words
+  ("ninety-nine rupees").
+
 ## Facts you may state (from the app's `src/config/plans.ts`)
 - Dukaan Pro ₹99/month or ₹999/year: unlimited products, up to 10 categories, own *.ghardukaan.shop link,
   branding, printable QR standee kit, 0% sales commission, direct UPI payouts. **No AI.**

@@ -1980,7 +1980,8 @@
         "vo": "छोटा फ़िक्स्ड मेन्यू रखिए, हफ़्ते या महीने का प्लान बनाइए, और ग्राहक व्हाट्सऐप पर ऑर्डर करेगा।",
         "cap": "Chhota fixed menu rakho, weekly ya monthly plan banao, aur customer WhatsApp pe order karega."
       }
-    ]
+    ],
+    "voice": "neha"
   },
   {
     "id": "first-product-demo",
@@ -2021,69 +2022,72 @@
         "vo": "साइज़ या कलर हो, तो ऑप्शन जोड़िए, वैल्यू लिखिए, और सेव कीजिए।",
         "cap": "Size ya colour ho, to options jodo, values likho, aur save karo."
       }
-    ]
+    ],
+    "voice": "muskaan"
   },
   {
     "id": "delivery-time-batao",
     "format": "tips",
     "theme": "night",
-    "yt_title": "Delivery kab tak? Customer ko pehle hi batao",
-    "caption": "Customer ka sabse pehla sawaal: \"Kab tak milega?\" 📦\n\n• Order lete hi delivery din batao\n• Der ho to khud pehle message karo\n• Bhejte hi \"nikal gaya\" bata do\n\nSave karo, ye aadat bharosa banati hai!",
+    "yt_title": "\"When will it arrive?\" Answer before the customer asks",
+    "caption": "Every customer's first question: \"When will I get it?\" 📦\n\n• Share the delivery day as soon as you take the order\n• Running late? Message them before they ask\n• Send a quick update the moment it ships\n\nSave this, small habits build big trust!",
     "hashtags": "#GharDukaan #Delivery #CustomerTrust #HomeBusiness #SmallBusinessIndia #SellerTips",
     "scenes": [
       {
         "kind": "hook",
         "big": [
-          "Customer ka",
-          "PEHLA sawaal",
-          "Kab milega?"
+          "Every customer's",
+          "FIRST question",
+          "When will it come?"
         ],
-        "vo": "ग्राहक का सबसे पहला सवाल होता है, मेरा सामान कब तक मिलेगा?",
-        "cap": "Customer ka sabse pehla sawaal hota hai, mera saamaan kab tak milega?"
+        "vo": "Every customer asks the same first question. When will my order arrive?",
+        "cap": "Every customer asks the same first question: when will my order arrive?"
       },
       {
         "kind": "list",
         "head": [
-          "Bharosa banane ke",
-          "3 message"
+          "3 messages that",
+          "build trust"
         ],
         "items": [
           [
             "1",
-            "Order lete hi din batao"
+            "Share the day at order"
           ],
           [
             "2",
-            "Der ho to pehle bata do"
+            "Late? Tell them first"
           ],
           [
             "3",
-            "Bhejte hi update do"
+            "Update when it ships"
           ]
         ],
-        "vo": "ऑर्डर लेते ही दिन बताइए, देर हो तो पहले बता दीजिए, और भेजते ही अपडेट दीजिए।",
-        "cap": "Order lete hi din batao, der ho to pehle bata do, aur bhejte hi update do."
+        "vo": "Share the delivery day when you take the order. If you are running late, tell them first. And send an update the moment it ships.",
+        "cap": "Share the delivery day at order time. Running late? Tell them first. Send an update when it ships."
       },
       {
         "kind": "vs",
         "head": [
-          "Fark",
-          "dekho"
+          "See the",
+          "difference"
         ],
         "rows": [
           [
-            "Customer baar baar puche",
-            "Aap pehle hi bata do"
+            "Customer keeps asking",
+            "You tell them first"
           ],
           [
-            "Shikayat",
-            "Agla order"
+            "Complaints",
+            "Repeat orders"
           ]
         ],
-        "vo": "ग्राहक को बार बार पूछना न पड़े, तो शिकायत की जगह अगला ऑर्डर आता है।",
-        "cap": "Customer ko baar baar poochhna na pade, to shikayat ki jagah agla order aata hai."
+        "vo": "When customers never have to chase you, complaints turn into repeat orders.",
+        "cap": "When customers never have to chase you, complaints turn into repeat orders."
       }
-    ]
+    ],
+    "voice": "muskaan",
+    "lang": "en"
   },
   {
     "id": "bulk-order-skit",
@@ -2164,7 +2168,8 @@
         "vo": "साफ़ जवाब से ग्राहक को भरोसा होता है, और डील तुरंत पक्की हो जाती है।",
         "cap": "Saaf jawab se customer ko bharosa hota hai, aur deal turant pakki ho jaati hai."
       }
-    ]
+    ],
+    "voice": "muskaan"
   },
   {
     "id": "free-trial-quiz",
@@ -2210,7 +2215,8 @@
         "vo": "ट्रायल के बाद प्रो सिर्फ़ निन्यानवे रुपये महीना, या नौ सौ निन्यानवे रुपये साल का।",
         "cap": "Trial ke baad Pro sirf ₹99 mahina, ya ₹999 saal ka."
       }
-    ]
+    ],
+    "voice": "muskaan"
   },
   {
     "id": "online-dukaan-mehngi",
@@ -2261,7 +2267,8 @@
         "vo": "और शुरू करने के लिए कार्ड की ज़रूरत नहीं। पहले तीस दिन बिल्कुल फ़्री।",
         "cap": "Aur shuru karne ke liye card ki zaroorat nahi. Pehle 30 din bilkul free."
       }
-    ]
+    ],
+    "voice": "neha"
   },
   {
     "id": "upi-delivery-demo",
@@ -2303,7 +2310,8 @@
         "vo": "डिलीवरी चार्ज आप तय कीजिए। फ़्री रखिए या फ़ीस लगाइए, और डिलीवरी के दिन लिखिए।",
         "cap": "Delivery charge aap tay karo. Free rakho ya fee lagao, aur delivery ke din likho."
       }
-    ]
+    ],
+    "voice": "neha"
   },
   {
     "id": "new-year-offer",
@@ -2366,7 +2374,8 @@
         "vo": "हर चीज़ पर भारी डिस्काउंट मत दीजिए। कॉम्बो पर छोटा ऑफ़र, और तारीख तय।",
         "cap": "Har cheez pe bhaari discount mat do. Combo pe chhota offer, aur tareekh tay."
       }
-    ]
+    ],
+    "voice": "muskaan"
   },
   {
     "id": "custom-order-skit",
@@ -2447,6 +2456,7 @@
         "vo": "सब पहले से लिखा हो, तो ऑर्डर एकदम सही बनता है, और ग्राहक खुश।",
         "cap": "Sab pehle se likha ho, to order ekdum sahi banta hai, aur customer khush."
       }
-    ]
+    ],
+    "voice": "neha"
   }
 ]
