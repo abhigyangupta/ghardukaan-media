@@ -2022,5 +2022,431 @@
         "cap": "Size ya colour ho, to options jodo, values likho, aur save karo."
       }
     ]
+  },
+  {
+    "id": "delivery-time-batao",
+    "format": "tips",
+    "theme": "night",
+    "yt_title": "Delivery kab tak? Customer ko pehle hi batao",
+    "caption": "Customer ka sabse pehla sawaal: \"Kab tak milega?\" 📦\n\n• Order lete hi delivery din batao\n• Der ho to khud pehle message karo\n• Bhejte hi \"nikal gaya\" bata do\n\nSave karo, ye aadat bharosa banati hai!",
+    "hashtags": "#GharDukaan #Delivery #CustomerTrust #HomeBusiness #SmallBusinessIndia #SellerTips",
+    "scenes": [
+      {
+        "kind": "hook",
+        "big": [
+          "Customer ka",
+          "PEHLA sawaal",
+          "Kab milega?"
+        ],
+        "vo": "ग्राहक का सबसे पहला सवाल होता है, मेरा सामान कब तक मिलेगा?",
+        "cap": "Customer ka sabse pehla sawaal hota hai, mera saamaan kab tak milega?"
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Bharosa banane ke",
+          "3 message"
+        ],
+        "items": [
+          [
+            "1",
+            "Order lete hi din batao"
+          ],
+          [
+            "2",
+            "Der ho to pehle bata do"
+          ],
+          [
+            "3",
+            "Bhejte hi update do"
+          ]
+        ],
+        "vo": "ऑर्डर लेते ही दिन बताइए, देर हो तो पहले बता दीजिए, और भेजते ही अपडेट दीजिए।",
+        "cap": "Order lete hi din batao, der ho to pehle bata do, aur bhejte hi update do."
+      },
+      {
+        "kind": "vs",
+        "head": [
+          "Fark",
+          "dekho"
+        ],
+        "rows": [
+          [
+            "Customer baar baar puche",
+            "Aap pehle hi bata do"
+          ],
+          [
+            "Shikayat",
+            "Agla order"
+          ]
+        ],
+        "vo": "ग्राहक को बार बार पूछना न पड़े, तो शिकायत की जगह अगला ऑर्डर आता है।",
+        "cap": "Customer ko baar baar poochhna na pade, to shikayat ki jagah agla order aata hai."
+      }
+    ]
+  },
+  {
+    "id": "bulk-order-skit",
+    "format": "skit",
+    "theme": "teal",
+    "yt_title": "Party ke liye 50 piece ka order? Aise jawab do",
+    "caption": "Bada order aaya, par baat atak gayi? 🤔\n\n• Kul daam saaf likho\n• Kab tak ready hoga, batao\n• Advance ki baat pehle hi kar lo\n\nComment karo, aapka sabse bada order kitne piece ka tha?",
+    "hashtags": "#GharDukaan #BulkOrder #HomeBusiness #WhatsAppBusiness #SmallBusinessIndia #SellerTips",
+    "scenes": [
+      {
+        "kind": "chat",
+        "head": [
+          "Bada order",
+          "atak gaya"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "c",
+            "Party ke liye 50 cupcake chahiye"
+          ],
+          [
+            "s",
+            "Ho jaayega, dekhte hain"
+          ],
+          [
+            "c",
+            "Kitne ka padega? Kab milega?"
+          ]
+        ],
+        "vo": "ग्राहक ने पचास कपकेक माँगे, और जवाब मिला, देखते हैं। ग्राहक उलझ गया, कितने का और कब?",
+        "cap": "Customer ne 50 cupcake maange, aur jawab mila, dekhte hain. Customer ulajh gaya, kitne ka aur kab?"
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Bade order pe",
+          "3 baatein"
+        ],
+        "items": [
+          [
+            "₹",
+            "Kul daam saaf likho"
+          ],
+          [
+            "2",
+            "Ready hone ka din"
+          ],
+          [
+            "3",
+            "Advance pehle tay karo"
+          ]
+        ],
+        "vo": "कुल दाम साफ़ लिखिए, तैयार होने का दिन बताइए, और एडवांस की बात पहले तय कीजिए।",
+        "cap": "Kul daam saaf likho, ready hone ka din batao, aur advance ki baat pehle tay karo."
+      },
+      {
+        "kind": "chat",
+        "head": [
+          "Ab deal",
+          "pakki"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "c",
+            "Party ke liye 50 cupcake chahiye"
+          ],
+          [
+            "s",
+            "Kul daam aur shanivaar tak ready"
+          ],
+          [
+            "c",
+            "Done! Advance abhi bhejti hoon"
+          ]
+        ],
+        "vo": "साफ़ जवाब से ग्राहक को भरोसा होता है, और डील तुरंत पक्की हो जाती है।",
+        "cap": "Saaf jawab se customer ko bharosa hota hai, aur deal turant pakki ho jaati hai."
+      }
+    ]
+  },
+  {
+    "id": "free-trial-quiz",
+    "format": "quiz",
+    "theme": "indigo",
+    "yt_title": "Quiz: 30 din FREE trial kis plan mein milta hai?",
+    "caption": "Quiz time! 🧠 30 din ka free trial kis plan mein milta hai?\n\nA) Dukaan Pro\nB) Dukaan Premium\n\nJawab video mein hai! Pro ka trial 30 din free, card ki zaroorat nahi.\n\nAapka jawab kya tha? Comment karo!",
+    "hashtags": "#GharDukaan #Quiz #FreeTrial #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "quiz",
+        "q": "30 din FREE trial kis plan mein?",
+        "opts": [
+          "Dukaan Pro",
+          "Dukaan Premium"
+        ],
+        "ans": 0,
+        "vo": "चलो एक क्विज़! तीस दिन का फ़्री ट्रायल किस प्लान में मिलता है? प्रो या प्रीमियम? सोचिए!",
+        "cap": "Quiz! 30 din ka free trial kis plan mein milta hai? Pro ya Premium? Socho!"
+      },
+      {
+        "kind": "quiz",
+        "reveal": true,
+        "q": "30 din FREE trial kis plan mein?",
+        "opts": [
+          "Dukaan Pro",
+          "Dukaan Premium"
+        ],
+        "ans": 0,
+        "why": "Pro ka trial 30 din free, card ki zaroorat nahi",
+        "vo": "सही जवाब, प्रो! प्रो प्लान पहले तीस दिन फ़्री, और कार्ड की ज़रूरत भी नहीं।",
+        "cap": "Sahi jawab, Pro! Pro plan pehle 30 din free, aur card ki zaroorat bhi nahi."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Trial ke baad",
+          "Dukaan Pro"
+        ],
+        "stat": "₹99",
+        "sub": "har mahine",
+        "note": "Ya ₹999 saal ka",
+        "vo": "ट्रायल के बाद प्रो सिर्फ़ निन्यानवे रुपये महीना, या नौ सौ निन्यानवे रुपये साल का।",
+        "cap": "Trial ke baad Pro sirf ₹99 mahina, ya ₹999 saal ka."
+      }
+    ]
+  },
+  {
+    "id": "online-dukaan-mehngi",
+    "format": "myth",
+    "theme": "leaf",
+    "yt_title": "Online dukaan banana mehnga hai? Myth ya Sach",
+    "caption": "\"Online dukaan banane mein to hazaaron lagte hain...\" Sach mein? 🤔\n\n• Dukaan Pro sirf ₹99 mahina\n• Pehle 30 din free, card nahi chahiye\n• Har bikri pe 0% commission\n\nYe video un dosto ko bhejo jo online bechna chahte hain!",
+    "hashtags": "#GharDukaan #MythVsFact #OnlineDukaan #HomeBusiness #SmallBusinessIndia #ApniDukaanApnePhoneSe",
+    "scenes": [
+      {
+        "kind": "myth",
+        "myth": "Online dukaan banane mein hazaaron rupaye lagte hain",
+        "fact": "Dukaan Pro sirf ₹99 mahina. Pehle 30 din free.",
+        "vo": "बहुत लोग सोचते हैं, ऑनलाइन दुकान बनाने में हज़ारों रुपये लगते हैं। ये गलत है! प्रो सिर्फ़ निन्यानवे रुपये महीना।",
+        "cap": "Online dukaan banane mein hazaaron lagte hain? Galat! Pro sirf ₹99 mahina."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Dukaan Pro mein",
+          "kya milta hai"
+        ],
+        "items": [
+          [
+            "1",
+            "Unlimited products"
+          ],
+          [
+            "2",
+            "Apna dukaan link"
+          ],
+          [
+            "%",
+            "0% commission"
+          ]
+        ],
+        "vo": "अनलिमिटेड प्रोडक्ट, अपना दुकान लिंक, और हर बिक्री पर ज़ीरो प्रतिशत कमीशन।",
+        "cap": "Unlimited products, apna dukaan link, aur har bikri pe 0% commission."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Shuru karne ke liye",
+          "card chahiye?"
+        ],
+        "stat": "0",
+        "sub": "Pehle 30 din FREE",
+        "vo": "और शुरू करने के लिए कार्ड की ज़रूरत नहीं। पहले तीस दिन बिल्कुल फ़्री।",
+        "cap": "Aur shuru karne ke liye card ki zaroorat nahi. Pehle 30 din bilkul free."
+      }
+    ]
+  },
+  {
+    "id": "upi-delivery-demo",
+    "format": "demo",
+    "theme": "marigold",
+    "yt_title": "UPI aur delivery charge kaise set karein (app demo)",
+    "caption": "Paisa seedha aapke UPI mein, delivery charge aapki marzi se! 📲\n\n• More mein Direct UPI chuno\n• Apni UPI ID daalo aur save karo\n• Shipping mein delivery fee tay karo\n\nSave karo aur aaj hi set kar lo!",
+    "hashtags": "#GharDukaan #AppDemo #UPI #Delivery #HomeBusiness #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "demo",
+        "clip": "t2b_upi_qr_delivery",
+        "from": 1,
+        "head": [
+          "Paisa seedha",
+          "aapke UPI mein"
+        ],
+        "steps": [
+          "Direct UPI kholo",
+          "UPI ID daalo",
+          "Save karo"
+        ],
+        "vo": "पेमेंट सीधे आपके यूपीआई में आता है। अपनी यूपीआई आईडी डालिए, और सेव कीजिए।",
+        "cap": "Payment seedha aapke UPI mein aata hai. Apni UPI ID daalo, aur save karo."
+      },
+      {
+        "kind": "demo",
+        "clip": "t2b_upi_qr_delivery",
+        "from": 22,
+        "head": [
+          "Delivery charge",
+          "aap tay karo"
+        ],
+        "steps": [
+          "Shipping kholo",
+          "Free ya fixed fee",
+          "Din likho"
+        ],
+        "vo": "डिलीवरी चार्ज आप तय कीजिए। फ़्री रखिए या फ़ीस लगाइए, और डिलीवरी के दिन लिखिए।",
+        "cap": "Delivery charge aap tay karo. Free rakho ya fee lagao, aur delivery ke din likho."
+      }
+    ]
+  },
+  {
+    "id": "new-year-offer",
+    "format": "tips",
+    "theme": "light",
+    "yt_title": "New Year pe offer kaise do (bina ghaata)",
+    "caption": "Naya saal = naye customer ka mauka! 🎉\n\n• 2-3 cheezon ka combo banao\n• Offer ki aakhri tareekh likho\n• WhatsApp status pe roz dikhao\n\nSave karo aur abhi se plan karo!",
+    "hashtags": "#GharDukaan #NewYearOffer #HomeBusiness #FestiveSale #SmallBusinessIndia #SellerTips",
+    "scenes": [
+      {
+        "kind": "hook",
+        "big": [
+          "Naya saal",
+          "NAYE customer",
+          "ka mauka"
+        ],
+        "vo": "नया साल नए ग्राहकों का मौका है। ऑफ़र दीजिए, पर बिना घाटे के।",
+        "cap": "Naya saal naye customers ka mauka hai. Offer do, par bina ghaate ke."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "New Year offer",
+          "3 tarike"
+        ],
+        "items": [
+          [
+            "1",
+            "Combo banao",
+            "2-3 cheezein saath"
+          ],
+          [
+            "2",
+            "Aakhri tareekh likho"
+          ],
+          [
+            "3",
+            "Roz status pe dikhao"
+          ]
+        ],
+        "vo": "दो तीन चीज़ों का कॉम्बो बनाइए, ऑफ़र की आखिरी तारीख लिखिए, और रोज़ स्टेटस पर दिखाइए।",
+        "cap": "2-3 cheezon ka combo banao, offer ki aakhri tareekh likho, aur roz status pe dikhao."
+      },
+      {
+        "kind": "vs",
+        "head": [
+          "Ghaata",
+          "mat karo"
+        ],
+        "rows": [
+          [
+            "Sab pe bhaari discount",
+            "Combo pe chhota offer"
+          ],
+          [
+            "Kabhi bhi khatam",
+            "Tareekh tay"
+          ]
+        ],
+        "vo": "हर चीज़ पर भारी डिस्काउंट मत दीजिए। कॉम्बो पर छोटा ऑफ़र, और तारीख तय।",
+        "cap": "Har cheez pe bhaari discount mat do. Combo pe chhota offer, aur tareekh tay."
+      }
+    ]
+  },
+  {
+    "id": "custom-order-skit",
+    "format": "skit",
+    "theme": "night",
+    "yt_title": "Custom order mein galti? Pehle ye 3 baatein poochho",
+    "caption": "Custom order aaya aur galat ban gaya? 😬\n\n• Naam ya design pehle likhwa lo\n• Size aur rang confirm karo\n• Kis din chahiye, pakka karo\n\nComment karo, aap kya custom banate ho?",
+    "hashtags": "#GharDukaan #CustomOrder #HomeBusiness #HomeBaker #SmallBusinessIndia #SellerTips",
+    "scenes": [
+      {
+        "kind": "chat",
+        "head": [
+          "Custom order",
+          "galat ban gaya"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "c",
+            "Cake pe naam galat likh diya!"
+          ],
+          [
+            "s",
+            "Aapne Riya hi bola tha na?"
+          ],
+          [
+            "c",
+            "Nahi, Ria tha. Ab kya karein?"
+          ]
+        ],
+        "vo": "केक पर नाम गलत लिख दिया, और ग्राहक नाराज़। गलती छोटी, पर नुकसान बड़ा।",
+        "cap": "Cake pe naam galat likh diya, aur customer naraaz. Galti chhoti, par nuksaan bada."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Custom order pe",
+          "pehle poochho"
+        ],
+        "items": [
+          [
+            "1",
+            "Naam ya design likhwao"
+          ],
+          [
+            "2",
+            "Size aur rang confirm"
+          ],
+          [
+            "3",
+            "Kis din chahiye"
+          ]
+        ],
+        "vo": "नाम या डिज़ाइन लिखकर मँगवाइए, साइज़ और रंग कन्फ़र्म कीजिए, और दिन पक्का कीजिए।",
+        "cap": "Naam ya design likhwa ke lo, size aur rang confirm karo, aur din pakka karo."
+      },
+      {
+        "kind": "chat",
+        "head": [
+          "Ab sab",
+          "sahi"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "s",
+            "Naam ki spelling likh dijiye"
+          ],
+          [
+            "c",
+            "Ria, R-I-A. Shanivaar ko chahiye"
+          ],
+          [
+            "c",
+            "Perfect bana! Thank you"
+          ]
+        ],
+        "vo": "सब पहले से लिखा हो, तो ऑर्डर एकदम सही बनता है, और ग्राहक खुश।",
+        "cap": "Sab pehle se likha ho, to order ekdum sahi banta hai, aur customer khush."
+      }
+    ]
   }
 ]
