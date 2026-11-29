@@ -286,5 +286,15 @@
    "status": "scheduled"
   },
   "slot": "pm"
+ },
+ {
+  "id": "category-setup",
+  "date": "2026-11-29",
+  "posts": {
+   "instagram": "6b0b9a2dc2c05b6cf4c37a6f",
+   "facebook": "6b0b9a3c64285fb3375b84b1",
+   "youtube": "6b0b9a4d5d4376bde3fd56a9"
+  },
+  "slot": "am"
  }
 ]
