@@ -73,9 +73,10 @@ class _AiAwaaz:
                                  'clientInfo': {'name': 'ghardukaan-generator', 'version': '1'}})
         self._post({'jsonrpc': '2.0', 'method': 'notifications/initialized'})
 
-    def speak(self, text, mp3):
-        res = self._rpc('tools/call', {'name': 'generate_speech',
-                                       'arguments': {'text': text, 'voice': AIAWAAZ_VOICE, 'title': 'GharDukaan reel'}})
+    def speak(self, text, mp3, voice=None, title='GharDukaan reel', speed=None):
+        args = {'text': text, 'voice': voice or AIAWAAZ_VOICE, 'title': title}
+        if speed: args['speed'] = speed
+        res = self._rpc('tools/call', {'name': 'generate_speech', 'arguments': args})
         txt = ' '.join(c.get('text', '') for c in res.get('content', []))
         if res.get('isError'): raise RuntimeError('AI Awaaz: ' + txt[:200])
         m = re.search(r'https://\S+', txt)

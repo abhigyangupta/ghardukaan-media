@@ -13,6 +13,7 @@ spec.json:
          "deals": [["Saffola honey, just two twenty-four. Sixty-one percent off."], ...],   # one list per deal
          "outro": ["Prices change fast.", "Grab them on D N D Tricks dot com. Link in bio!"]}
 }
+Voice: AI Awaaz "Muskaan" when AIAWAAZ_KEY is set, else Kokoro (see tts.py).
 VO rules: write prices as spoken words, brands phonetically (Lakmé -> Lakmay, DNDTricks -> D N D Tricks, MRP -> M R P).
 """
 import sys, os, json, hashlib, urllib.request, subprocess
@@ -43,7 +44,7 @@ def fetch(deals, cache):
 def synth(lines, work):
     out = []
     for i, s in enumerate(lines):
-        f = os.path.join(work, hashlib.md5(s.encode()).hexdigest()[:12] + ".wav")
+        f = os.path.join(work, tts.engine() + "_" + hashlib.md5(s.encode()).hexdigest()[:12] + ".wav")
         if not os.path.exists(f): tts.say(s, f)
         a, sr = sf.read(f)
         nz = np.where(np.abs(a) > 0.01)[0]
@@ -59,7 +60,14 @@ def main(spec_path, out):
     vo = spec["vo"]
     groups = [vo["hook"]] + vo["deals"] + [vo["outro"]]
     assert len(vo["deals"]) == len(deals), "need one VO entry per deal"
-    clips = [synth(g, work) for g in groups]
+    try:
+        clips = [synth(g, work) for g in groups]
+    except Exception as e:  # AI Awaaz failed: redo the whole reel in Kokoro so voices never mix
+        if not tts.USE_AW: raise
+        print("AI Awaaz failed, falling back to Kokoro:", e, flush=True)
+        tts.USE_AW = False
+        clips = [synth(g, work) for g in groups]
+    print("voice engine:", tts.engine(), flush=True)
     lay = []
     for si, cl in enumerate(clips):
         lead = 0.12 if si == 0 else 0.3

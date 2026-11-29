@@ -1,11 +1,43 @@
-"""Kokoro-82M offline TTS. Model files live in $KOKORO_DIR (default ~/kokoro), created by setup.sh."""
-import os, glob, numpy as np, soundfile as sf
-from kokoro_onnx import Kokoro
+"""DNDTricks voice-over.
+
+Primary: AI Awaaz voice "Muskaan" (platform:5309, Indian-English female), chosen by the owner on 2026-11-29.
+Used when the AIAWAAZ_KEY environment variable holds an AI Awaaz API key; each line costs its length in
+AI Awaaz plan characters. The client lives in ../../generator/voice.py (shared with GharDukaan reels).
+
+Fallback: Kokoro-82M offline TTS (af_heart). Model files live in $KOKORO_DIR (default ~/kokoro), created by
+setup.sh. make_reel.py switches the WHOLE reel to Kokoro if AI Awaaz fails on any line, so voices never mix.
+"""
+import os, sys, glob, subprocess, numpy as np, soundfile as sf
+
 D = os.environ.get("KOKORO_DIR", os.path.expanduser("~/kokoro"))
 NPZ = os.path.join(D, "voices.npz")
+AW_VOICE = os.environ.get("AIAWAAZ_DND_VOICE", "platform:5309")  # Muskaan
+AW_SPEED = 1.08
+USE_AW = bool(os.environ.get("AIAWAAZ_KEY", "").strip())
 _k = None
-def say(text, out, voice="af_heart", speed=1.08):
+_aw = None
+
+
+def engine():
+    return "aiawaaz" if USE_AW else "kokoro"
+
+
+def _aiawaaz(text, out):
+    global _aw
+    if _aw is None:
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "generator"))
+        from voice import _AiAwaaz
+        _aw = _AiAwaaz(os.environ["AIAWAAZ_KEY"].strip()); _aw.start()
+    mp3 = out[:-4] + ".mp3"
+    _aw.speak(text, mp3 + ".part", voice=AW_VOICE, title="DNDTricks reel", speed=AW_SPEED)
+    os.replace(mp3 + ".part", mp3)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", mp3, "-ac", "1", "-ar", "24000", out], check=True)
+    return sf.info(out).duration
+
+
+def _kokoro(text, out, voice="af_heart", speed=1.08):
     global _k
+    from kokoro_onnx import Kokoro
     if _k is None:
         if not os.path.exists(NPZ):
             vs = {os.path.basename(f)[:-4]: np.fromfile(f, dtype=np.float32).reshape(-1, 1, 256)
@@ -19,3 +51,7 @@ def say(text, out, voice="af_heart", speed=1.08):
     else: raise RuntimeError("TTS failed: " + text)
     sf.write(out, audio, sr)
     return len(audio) / sr
+
+
+def say(text, out):
+    return _aiawaaz(text, out) if USE_AW else _kokoro(text, out)
