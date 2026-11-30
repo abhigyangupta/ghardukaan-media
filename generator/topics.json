@@ -2057,6 +2057,261 @@
     ]
   },
   {
+    "id": "free-setup-skit",
+    "format": "skit",
+    "theme": "teal",
+    "voice": "neha",
+    "lang": "hi",
+    "yt_title": "Online dukaan chahiye par time nahi? Hum bana denge, free",
+    "caption": "Online dukaan chahiye, par time nahi? 🙋‍♀️\n\n• Bas products ki photo aur price WhatsApp par bhejiye\n• GharDukaan team aapki dukaan bana degi\n• Link kholiye, Google se login, dukaan aapki\n• Setup free, 30 din Pro trial bhi free\n\nWhatsApp: 78926 10562\nKisi seller dost ko share kijiye!",
+    "hashtags": "#GharDukaan #FreeSetup #HomeBusiness #OnlineDukaan #SmallBusinessIndia #WhatsAppBusiness",
+    "scenes": [
+      {
+        "kind": "chat",
+        "head": [
+          "Dukaan banani hai",
+          "par time nahi?"
+        ],
+        "who": "GharDukaan",
+        "msgs": [
+          [
+            "s",
+            "Online dukaan chahiye, par time nahi"
+          ],
+          [
+            "c",
+            "Koi baat nahi! Photo aur price bhejiye"
+          ],
+          [
+            "s",
+            "Bas itna? Baaki kaun karega?"
+          ],
+          [
+            "c",
+            "Baaki sab hum. Bilkul free"
+          ]
+        ],
+        "vo": "दुकान ऑनलाइन लानी है पर समय नहीं? घरदुकान को बस फ़ोटो और दाम भेजिए।",
+        "cap": "Dukaan online laani hai par time nahi? GharDukaan ko bas photo aur price bhejiye."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Free setup",
+          "3 steps"
+        ],
+        "items": [
+          [
+            "1",
+            "Photo + price bhejo",
+            "WhatsApp par"
+          ],
+          [
+            "2",
+            "Hum dukaan banayenge",
+            "naam, link, products"
+          ],
+          [
+            "3",
+            "Link kholo, Google login",
+            "dukaan aapki"
+          ]
+        ],
+        "vo": "आप फ़ोटो भेजिए, हम दुकान बनाएँगे, फिर लिंक खोलकर गूगल से लॉगिन कीजिए।",
+        "cap": "Aap photo bhejiye, hum dukaan banayenge, phir link kholkar Google se login kijiye."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Setup ka",
+          "kharcha"
+        ],
+        "stat": "₹0",
+        "sub": "Free setup + 30 din Pro trial",
+        "note": "Dukaan review ke baad live hoti hai",
+        "vo": "सेटअप बिल्कुल मुफ़्त, और प्रो के तीस दिन भी मुफ़्त। दुकान जाँच के बाद लाइव होती है।",
+        "cap": "Setup bilkul free, aur Pro ke 30 din bhi free. Dukaan review ke baad live hoti hai."
+      }
+    ]
+  },
+  {
+    "id": "seller-laao-free-mahina",
+    "format": "tips",
+    "theme": "light",
+    "voice": "muskaan",
+    "lang": "hi",
+    "yt_title": "Ek seller laao, 1 mahina free paao",
+    "caption": "GharDukaan par ek naya seller laao, 1 mahina FREE paao! 🎁\n\n• Dashboard se apna invite link share karo\n• Aapke dost ko 15 din extra free trial\n• Unki dukaan approve ho aur 3 products live hon, aapko 1 mahina free\n• 12 mahine tak free kama sakte ho\n\nAaj hi kisi home seller ko link bhejo!",
+    "hashtags": "#GharDukaan #ReferAndEarn #HomeBusiness #SellerCommunity #SmallBusinessIndia #OnlineDukaan",
+    "scenes": [
+      {
+        "kind": "hook",
+        "big": [
+          "Ek seller laao,",
+          "1 MAHINA FREE",
+          "dono ka fayda"
+        ],
+        "vo": "किसी और सेलर को घरदुकान पर लाइए, और एक महीना मुफ़्त पाइए।",
+        "cap": "Kisi aur seller ko GharDukaan par laaiye, aur ek mahina free paaiye."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Aise milega",
+          "free mahina"
+        ],
+        "items": [
+          [
+            "1",
+            "Dashboard se link share karo"
+          ],
+          [
+            "2",
+            "Dost ko 15 din extra trial"
+          ],
+          [
+            "3",
+            "Aapko 1 mahina free",
+            "approve + 3 products ke baad"
+          ]
+        ],
+        "vo": "लिंक शेयर कीजिए, दोस्त को पंद्रह दिन ज़्यादा ट्रायल, और आपको पूरा एक महीना मुफ़्त।",
+        "cap": "Link share kijiye, dost ko 15 din zyada trial, aur aapko poora ek mahina free."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Kitne mahine",
+          "free?"
+        ],
+        "stat": "12",
+        "sub": "mahine tak, har seller par 1",
+        "note": "Dost ki dukaan approve ho aur 3 products live hon",
+        "vo": "हर नए सेलर पर एक महीना, बारह महीनों तक। बस उनकी दुकान मंज़ूर हो और तीन प्रोडक्ट लाइव हों।",
+        "cap": "Har naye seller par ek mahina, 12 mahino tak. Bas unki dukaan approve ho aur 3 products live hon."
+      }
+    ]
+  },
+  {
+    "id": "online-dukaan-jhanjhat-myth",
+    "format": "myth",
+    "theme": "rose",
+    "voice": "neha",
+    "lang": "hi",
+    "yt_title": "Online dukaan banana jhanjhat hai? GALAT!",
+    "caption": "\"Online dukaan banana bahut jhanjhat hai\" – GALAT! ❌\n\n• Photo aur price bhejo, GharDukaan team bana degi\n• Koi password ya form ka jhanjhat nahi\n• Link kholo, Google se login, apna UPI ID daalo\n• Setup free, 30 din Pro trial free\n\nWhatsApp: 78926 10562\nAise dost ko tag karo jo yahi sochta hai!",
+    "hashtags": "#GharDukaan #MythVsFact #HomeBusiness #OnlineDukaan #SmallBusinessIndia #FreeSetup",
+    "scenes": [
+      {
+        "kind": "myth",
+        "myth": "Online dukaan banana bahut jhanjhat hai",
+        "fact": "Photo-price bhejo, dukaan hum banayenge",
+        "vo": "बहुत लोग सोचते हैं ऑनलाइन दुकान बनाना झंझट है। ग़लत! फ़ोटो भेजिए, दुकान हम बनाएँगे।",
+        "cap": "Bahut log sochte hain online dukaan banana jhanjhat hai. Galat! Photo bhejiye, dukaan hum banayenge."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Aapko bas",
+          "itna karna hai"
+        ],
+        "items": [
+          [
+            "1",
+            "5-10 products ki photo"
+          ],
+          [
+            "2",
+            "Har ek ka naam aur price"
+          ],
+          [
+            "3",
+            "Link kholo, Google login"
+          ]
+        ],
+        "vo": "पाँच से दस प्रोडक्ट की फ़ोटो, हर एक का नाम और दाम, फिर लिंक खोलकर गूगल से लॉगिन।",
+        "cap": "5 se 10 products ki photo, har ek ka naam aur price, phir link kholkar Google se login."
+      },
+      {
+        "kind": "vs",
+        "head": [
+          "Pehle vs",
+          "Ab"
+        ],
+        "rows": [
+          [
+            "Khud ghanton setup",
+            "Team karti hai setup"
+          ],
+          [
+            "Form aur password",
+            "Ek link, Google login"
+          ]
+        ],
+        "vo": "घंटों का सेटअप अब हमारी टीम करती है, आपको बस एक लिंक खोलना है।",
+        "cap": "Ghanton ka setup ab hamari team karti hai, aapko bas ek link kholna hai."
+      }
+    ]
+  },
+  {
+    "id": "free-shop-setup-en",
+    "format": "tips",
+    "theme": "night",
+    "voice": "muskaan",
+    "lang": "en",
+    "yt_title": "No time to set up an online shop? We'll do it for free",
+    "caption": "No time to set up your online shop? We'll do it for you. 🛍️\n\n• Send product photos and prices on WhatsApp\n• The GharDukaan team builds your shop\n• Open the link, sign in with Google, add your UPI ID\n• Free setup + 30-day Pro trial\n\nWhatsApp: 78926 10562\nShare this with a seller friend!",
+    "hashtags": "#GharDukaan #FreeSetup #HomeBusiness #OnlineStore #SmallBusinessIndia #WhatsAppBusiness",
+    "scenes": [
+      {
+        "kind": "hook",
+        "big": [
+          "No time to",
+          "SET UP A SHOP?",
+          "We'll do it"
+        ],
+        "vo": "No time to set up your online shop? GharDukaan will do it for you, for free.",
+        "cap": "No time to set up your online shop? GharDukaan will do it for you, for free."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "How it",
+          "works"
+        ],
+        "items": [
+          [
+            "1",
+            "Send photos and prices"
+          ],
+          [
+            "2",
+            "We build your shop"
+          ],
+          [
+            "3",
+            "Open the link",
+            "sign in with Google"
+          ]
+        ],
+        "vo": "Send your photos and prices on WhatsApp. We build your shop. You open the link and sign in with Google.",
+        "cap": "Send your photos and prices on WhatsApp. We build your shop. You open the link and sign in with Google."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Setup",
+          "cost"
+        ],
+        "stat": "₹0",
+        "sub": "Free setup + 30-day Pro trial",
+        "note": "Shops go live after a quick review",
+        "vo": "Setup is free, and so is your thirty-day Pro trial. Shops go live after a quick review.",
+        "cap": "Setup is free, and so is your 30-day Pro trial. Shops go live after a quick review."
+      }
+    ]
+  },
+  {
     "id": "bulk-order-skit",
     "format": "skit",
     "theme": "teal",

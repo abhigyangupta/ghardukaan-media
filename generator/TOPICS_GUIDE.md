@@ -73,6 +73,14 @@ Voices come from AI Awaaz (`voice.py`). Each topic may set:
 - Customers order on WhatsApp (prefilled message with items, quantity, total) and pay the seller directly by UPI.
 - Shops are reviewed/approved before going live — never promise "2 minute mein live".
 - Only *.ghardukaan.shop subdomains; no custom domains.
+- **Free setup:** busy sellers can send product photos and prices on WhatsApp (78926 10562) and the GharDukaan
+  team builds the shop for free. The seller then opens a link, signs in with Google (or email), checks their UPI ID
+  and accepts the terms; the shop becomes theirs and the 30-day Pro trial starts that day. No password or OTP.
+  Existing sellers with few products can also tap "Get free setup" so the team adds products for 7 days.
+- **Invite a seller, get 1 month free:** every seller has an invite link on their dashboard. A new seller who joins
+  through it gets 15 extra trial days. The inviter gets 1 free month once that shop is approved and has 3 live
+  products (up to 12 free months). Never say the reward is instant or unconditional.
+- Mention free setup or invites in roughly 1 of every 6 topics, varied in format; don't repeat the same angle.
 
 ## Never
 - Invent numbers about GharDukaan (sellers, orders, earnings) or name competitors.
