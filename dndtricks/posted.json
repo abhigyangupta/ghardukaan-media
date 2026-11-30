@@ -54,5 +54,26 @@
    "kwality-choco-flakes-1-2-kg-crispy-wholesome-cereal-made-with-whole-wheat-zero-m-mwp80adc",
    "livon-professional-hydrating-serum-for-women-men-mwqs6uwn"
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "am",
+  "format": "list",
+  "hook": "MONDAY STEALS: 4 daily-use deals under ₹500",
+  "slugs": [
+   "signoraware-shake-n-shake-bpa-free-plastic-bottle-500mlx2-setof2-black-mwpxserh",
+   "wild-stone-ultra-sensual-forest-spice-and-musk-soaps-for-bath-pack-of-6-100gm-ea-mwtg8cie",
+   "grab-fast-milton-steel-smart-lunch-box-mx2w3vjz",
+   "scalp-liquid-applicator-comb-with-roller-balls-and-fine-teeth-for-hair-care-7-ro-mx1z3pln"
+  ],
+  "theme": "teal",
+  "voice": "raunak",
+  "lang": "hi",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b0d1d56ccd88670286b185b",
+   "facebook": "6b0d1d573e3c74012224fcea",
+   "youtube": "6b0d1d57ccd88670286b18b0"
+  }
  }
 ]
