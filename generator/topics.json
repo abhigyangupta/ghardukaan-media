@@ -1984,110 +1984,77 @@
     "voice": "neha"
   },
   {
-    "id": "first-product-demo",
-    "format": "demo",
-    "theme": "teal",
-    "yt_title": "Pehla product kaise daalein (app demo)",
-    "caption": "Apni dukaan mein pehla product daalna hai? Dekho kitna aasaan hai! 📲\n\n• Photo lo ya gallery se chuno\n• Naam, daam aur stock likho\n• Size ya colour ho to options jodo\n\nSave karo aur aaj hi pehla product daalo!",
-    "hashtags": "#GharDukaan #AppDemo #OnlineDukaan #HomeBusiness #SmallBusinessIndia #ApniDukaanApnePhoneSe",
-    "scenes": [
-      {
-        "kind": "demo",
-        "clip": "t1b_add_first_product",
-        "from": 1,
-        "head": [
-          "Pehla product",
-          "daalo"
-        ],
-        "steps": [
-          "Photo lo ya chuno",
-          "Naam aur daam likho"
-        ],
-        "vo": "पहला प्रोडक्ट डालना बहुत आसान है। फ़ोटो लीजिए या गैलरी से चुनिए, फिर नाम और दाम लिखिए।",
-        "cap": "Pehla product daalna bahut aasaan. Photo lo ya gallery se chuno, phir naam aur daam likho."
-      },
-      {
-        "kind": "demo",
-        "clip": "t1b_add_first_product",
-        "from": 18,
-        "head": [
-          "Size ya colour?",
-          "Options jodo"
-        ],
-        "steps": [
-          "Option ka naam",
-          "Values likho",
-          "Save karo"
-        ],
-        "vo": "साइज़ या कलर हो, तो ऑप्शन जोड़िए, वैल्यू लिखिए, और सेव कीजिए।",
-        "cap": "Size ya colour ho, to options jodo, values likho, aur save karo."
-      }
-    ],
-    "voice": "muskaan"
-  },
-  {
-    "id": "delivery-time-batao",
+    "id": "christmas-decor",
     "format": "tips",
-    "theme": "night",
-    "yt_title": "\"When will it arrive?\" Answer before the customer asks",
-    "caption": "Every customer's first question: \"When will I get it?\" 📦\n\n• Share the delivery day as soon as you take the order\n• Running late? Message them before they ask\n• Send a quick update the moment it ships\n\nSave this, small habits build big trust!",
-    "hashtags": "#GharDukaan #Delivery #CustomerTrust #HomeBusiness #SmallBusinessIndia #SellerTips",
+    "theme": "light",
+    "voice": "neha",
+    "yt_title": "Christmas season: ghar se kya bechein (decor ideas)",
+    "caption": "Christmas aa raha hai! 🎄\n\nGhar se bechne ke decor ideas:\n• Handmade tree ornaments\n• Paper star lantern\n• Darwaze ka wreath\n• Christmas stocking\n\nAbhi se products dukaan mein daalo aur last order date likho. Save karo aur us dost ko bhejo jo craft banata hai!",
+    "hashtags": "#GharDukaan #ChristmasDecor #HandmadeInIndia #HomeBusiness #SmallBusinessIndia #Christmas",
     "scenes": [
       {
         "kind": "hook",
+        "vo": "क्रिसमस आने वाला है। लोग घर सजाने के लिए हाथ से बनी चीज़ें ढूँढते हैं।",
+        "cap": "Christmas aane wala hai. Log ghar sajane ke liye haath se bani cheezein dhoondhte hain.",
         "big": [
-          "Every customer's",
-          "FIRST question",
-          "When will it come?"
-        ],
-        "vo": "Every customer asks the same first question. When will my order arrive?",
-        "cap": "Every customer asks the same first question: when will my order arrive?"
+          "Christmas",
+          "DECOR",
+          "kya bechein?"
+        ]
       },
       {
         "kind": "list",
+        "vo": "ट्री के ऑर्नामेंट, पेपर स्टार लालटेन, दरवाज़े का रीथ, और क्रिसमस स्टॉकिंग।",
+        "cap": "Tree ke ornaments, paper star lantern, darwaze ka wreath, aur Christmas stocking.",
         "head": [
-          "3 messages that",
-          "build trust"
+          "Inhe",
+          "bechiye"
         ],
         "items": [
           [
             "1",
-            "Share the day at order"
+            "Tree ornaments",
+            "Felt, kapda ya lakdi"
           ],
           [
             "2",
-            "Late? Tell them first"
+            "Paper star lantern"
           ],
           [
             "3",
-            "Update when it ships"
-          ]
-        ],
-        "vo": "Share the delivery day when you take the order. If you are running late, tell them first. And send an update the moment it ships.",
-        "cap": "Share the delivery day at order time. Running late? Tell them first. Send an update when it ships."
-      },
-      {
-        "kind": "vs",
-        "head": [
-          "See the",
-          "difference"
-        ],
-        "rows": [
-          [
-            "Customer keeps asking",
-            "You tell them first"
+            "Darwaze ka wreath"
           ],
           [
-            "Complaints",
-            "Repeat orders"
+            "4",
+            "Christmas stocking",
+            "Naam likh kar bhi"
           ]
+        ]
+      },
+      {
+        "kind": "list",
+        "vo": "हर प्रोडक्ट पर साइज़ और दाम लिखिए, आख़िरी ऑर्डर की तारीख़ बताइए, और लिंक स्टेटस पर लगाइए।",
+        "cap": "Har product pe size aur daam likho, last order date batao, aur link status pe lagao.",
+        "head": [
+          "Ek zaroori",
+          "tip"
         ],
-        "vo": "When customers never have to chase you, complaints turn into repeat orders.",
-        "cap": "When customers never have to chase you, complaints turn into repeat orders."
+        "items": [
+          [
+            "1",
+            "Size aur daam"
+          ],
+          [
+            "2",
+            "Last order date"
+          ],
+          [
+            "3",
+            "Link status pe"
+          ]
+        ]
       }
-    ],
-    "voice": "muskaan",
-    "lang": "en"
+    ]
   },
   {
     "id": "bulk-order-skit",
@@ -2170,105 +2137,6 @@
       }
     ],
     "voice": "muskaan"
-  },
-  {
-    "id": "free-trial-quiz",
-    "format": "quiz",
-    "theme": "indigo",
-    "yt_title": "Quiz: 30 din FREE trial kis plan mein milta hai?",
-    "caption": "Quiz time! 🧠 30 din ka free trial kis plan mein milta hai?\n\nA) Dukaan Pro\nB) Dukaan Premium\n\nJawab video mein hai! Pro ka trial 30 din free, card ki zaroorat nahi.\n\nAapka jawab kya tha? Comment karo!",
-    "hashtags": "#GharDukaan #Quiz #FreeTrial #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
-    "scenes": [
-      {
-        "kind": "quiz",
-        "q": "30 din FREE trial kis plan mein?",
-        "opts": [
-          "Dukaan Pro",
-          "Dukaan Premium"
-        ],
-        "ans": 0,
-        "vo": "चलो एक क्विज़! तीस दिन का फ़्री ट्रायल किस प्लान में मिलता है? प्रो या प्रीमियम? सोचिए!",
-        "cap": "Quiz! 30 din ka free trial kis plan mein milta hai? Pro ya Premium? Socho!"
-      },
-      {
-        "kind": "quiz",
-        "reveal": true,
-        "q": "30 din FREE trial kis plan mein?",
-        "opts": [
-          "Dukaan Pro",
-          "Dukaan Premium"
-        ],
-        "ans": 0,
-        "why": "Pro ka trial 30 din free, card ki zaroorat nahi",
-        "vo": "सही जवाब, प्रो! प्रो प्लान पहले तीस दिन फ़्री, और कार्ड की ज़रूरत भी नहीं।",
-        "cap": "Sahi jawab, Pro! Pro plan pehle 30 din free, aur card ki zaroorat bhi nahi."
-      },
-      {
-        "kind": "stat",
-        "head": [
-          "Trial ke baad",
-          "Dukaan Pro"
-        ],
-        "stat": "₹99",
-        "sub": "har mahine",
-        "note": "Ya ₹999 saal ka",
-        "vo": "ट्रायल के बाद प्रो सिर्फ़ निन्यानवे रुपये महीना, या नौ सौ निन्यानवे रुपये साल का।",
-        "cap": "Trial ke baad Pro sirf ₹99 mahina, ya ₹999 saal ka."
-      }
-    ],
-    "voice": "muskaan"
-  },
-  {
-    "id": "online-dukaan-mehngi",
-    "format": "myth",
-    "theme": "leaf",
-    "yt_title": "Online dukaan banana mehnga hai? Myth ya Sach",
-    "caption": "\"Online dukaan banane mein to hazaaron lagte hain...\" Sach mein? 🤔\n\n• Dukaan Pro sirf ₹99 mahina\n• Pehle 30 din free, card nahi chahiye\n• Har bikri pe 0% commission\n\nYe video un dosto ko bhejo jo online bechna chahte hain!",
-    "hashtags": "#GharDukaan #MythVsFact #OnlineDukaan #HomeBusiness #SmallBusinessIndia #ApniDukaanApnePhoneSe",
-    "scenes": [
-      {
-        "kind": "myth",
-        "myth": "Online dukaan banane mein hazaaron rupaye lagte hain",
-        "fact": "Dukaan Pro sirf ₹99 mahina. Pehle 30 din free.",
-        "vo": "बहुत लोग सोचते हैं, ऑनलाइन दुकान बनाने में हज़ारों रुपये लगते हैं। ये गलत है! प्रो सिर्फ़ निन्यानवे रुपये महीना।",
-        "cap": "Online dukaan banane mein hazaaron lagte hain? Galat! Pro sirf ₹99 mahina."
-      },
-      {
-        "kind": "list",
-        "head": [
-          "Dukaan Pro mein",
-          "kya milta hai"
-        ],
-        "items": [
-          [
-            "1",
-            "Unlimited products"
-          ],
-          [
-            "2",
-            "Apna dukaan link"
-          ],
-          [
-            "%",
-            "0% commission"
-          ]
-        ],
-        "vo": "अनलिमिटेड प्रोडक्ट, अपना दुकान लिंक, और हर बिक्री पर ज़ीरो प्रतिशत कमीशन।",
-        "cap": "Unlimited products, apna dukaan link, aur har bikri pe 0% commission."
-      },
-      {
-        "kind": "stat",
-        "head": [
-          "Shuru karne ke liye",
-          "card chahiye?"
-        ],
-        "stat": "0",
-        "sub": "Pehle 30 din FREE",
-        "vo": "और शुरू करने के लिए कार्ड की ज़रूरत नहीं। पहले तीस दिन बिल्कुल फ़्री।",
-        "cap": "Aur shuru karne ke liye card ki zaroorat nahi. Pehle 30 din bilkul free."
-      }
-    ],
-    "voice": "neha"
   },
   {
     "id": "upi-delivery-demo",
@@ -2378,6 +2246,178 @@
     "voice": "muskaan"
   },
   {
+    "id": "online-dukaan-mehngi",
+    "format": "myth",
+    "theme": "leaf",
+    "yt_title": "Online dukaan banana mehnga hai? Myth ya Sach",
+    "caption": "\"Online dukaan banane mein to hazaaron lagte hain...\" Sach mein? 🤔\n\n• Dukaan Pro sirf ₹99 mahina\n• Pehle 30 din free, card nahi chahiye\n• Har bikri pe 0% commission\n\nYe video un dosto ko bhejo jo online bechna chahte hain!",
+    "hashtags": "#GharDukaan #MythVsFact #OnlineDukaan #HomeBusiness #SmallBusinessIndia #ApniDukaanApnePhoneSe",
+    "scenes": [
+      {
+        "kind": "myth",
+        "myth": "Online dukaan banane mein hazaaron rupaye lagte hain",
+        "fact": "Dukaan Pro sirf ₹99 mahina. Pehle 30 din free.",
+        "vo": "बहुत लोग सोचते हैं, ऑनलाइन दुकान बनाने में हज़ारों रुपये लगते हैं। ये गलत है! प्रो सिर्फ़ निन्यानवे रुपये महीना।",
+        "cap": "Online dukaan banane mein hazaaron lagte hain? Galat! Pro sirf ₹99 mahina."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Dukaan Pro mein",
+          "kya milta hai"
+        ],
+        "items": [
+          [
+            "1",
+            "Unlimited products"
+          ],
+          [
+            "2",
+            "Apna dukaan link"
+          ],
+          [
+            "%",
+            "0% commission"
+          ]
+        ],
+        "vo": "अनलिमिटेड प्रोडक्ट, अपना दुकान लिंक, और हर बिक्री पर ज़ीरो प्रतिशत कमीशन।",
+        "cap": "Unlimited products, apna dukaan link, aur har bikri pe 0% commission."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Shuru karne ke liye",
+          "card chahiye?"
+        ],
+        "stat": "0",
+        "sub": "Pehle 30 din FREE",
+        "vo": "और शुरू करने के लिए कार्ड की ज़रूरत नहीं। पहले तीस दिन बिल्कुल फ़्री।",
+        "cap": "Aur shuru karne ke liye card ki zaroorat nahi. Pehle 30 din bilkul free."
+      }
+    ],
+    "voice": "neha"
+  },
+  {
+    "id": "free-trial-quiz",
+    "format": "quiz",
+    "theme": "indigo",
+    "yt_title": "Quiz: 30 din FREE trial kis plan mein milta hai?",
+    "caption": "Quiz time! 🧠 30 din ka free trial kis plan mein milta hai?\n\nA) Dukaan Pro\nB) Dukaan Premium\n\nJawab video mein hai! Pro ka trial 30 din free, card ki zaroorat nahi.\n\nAapka jawab kya tha? Comment karo!",
+    "hashtags": "#GharDukaan #Quiz #FreeTrial #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "quiz",
+        "q": "30 din FREE trial kis plan mein?",
+        "opts": [
+          "Dukaan Pro",
+          "Dukaan Premium"
+        ],
+        "ans": 0,
+        "vo": "चलो एक क्विज़! तीस दिन का फ़्री ट्रायल किस प्लान में मिलता है? प्रो या प्रीमियम? सोचिए!",
+        "cap": "Quiz! 30 din ka free trial kis plan mein milta hai? Pro ya Premium? Socho!"
+      },
+      {
+        "kind": "quiz",
+        "reveal": true,
+        "q": "30 din FREE trial kis plan mein?",
+        "opts": [
+          "Dukaan Pro",
+          "Dukaan Premium"
+        ],
+        "ans": 0,
+        "why": "Pro ka trial 30 din free, card ki zaroorat nahi",
+        "vo": "सही जवाब, प्रो! प्रो प्लान पहले तीस दिन फ़्री, और कार्ड की ज़रूरत भी नहीं।",
+        "cap": "Sahi jawab, Pro! Pro plan pehle 30 din free, aur card ki zaroorat bhi nahi."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Trial ke baad",
+          "Dukaan Pro"
+        ],
+        "stat": "₹99",
+        "sub": "har mahine",
+        "note": "Ya ₹999 saal ka",
+        "vo": "ट्रायल के बाद प्रो सिर्फ़ निन्यानवे रुपये महीना, या नौ सौ निन्यानवे रुपये साल का।",
+        "cap": "Trial ke baad Pro sirf ₹99 mahina, ya ₹999 saal ka."
+      }
+    ],
+    "voice": "muskaan"
+  },
+  {
+    "id": "party-season-snacks",
+    "format": "tips",
+    "theme": "light",
+    "voice": "muskaan",
+    "yt_title": "Party season: ghar se kaunse snacks bechein",
+    "caption": "December mein party hi party! 🥳\n\nKitty party, office party aur get-together ke liye ideas:\n• Party snack box\n• Mathri aur namak pare ke jar\n• Ghar ki chutney aur dip\n• Mini dessert cups\n\nOrder kitne din pehle chahiye, yeh saaf likho. Aap kaunsa banaoge? Comment karo!",
+    "hashtags": "#GharDukaan #PartySnacks #HomeFood #KittyParty #HomeBusiness #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "hook",
+        "vo": "दिसंबर में किटी पार्टी, ऑफ़िस पार्टी और घर की गेट-टुगेदर। सबको अच्छे स्नैक्स चाहिए।",
+        "cap": "December mein kitty party, office party aur ghar ki get-together. Sabko achhe snacks chahiye.",
+        "big": [
+          "Party season",
+          "SNACKS",
+          "kya bechein?"
+        ]
+      },
+      {
+        "kind": "list",
+        "vo": "पार्टी स्नैक बॉक्स, मठरी और नमक पारे के जार, घर की चटनी, और मिनी डेज़र्ट कप।",
+        "cap": "Party snack box, mathri aur namak pare ke jar, ghar ki chutney, aur mini dessert cups.",
+        "head": [
+          "Inhe",
+          "bechiye"
+        ],
+        "items": [
+          [
+            "1",
+            "Party snack box",
+            "10 ya 20 logon ke liye"
+          ],
+          [
+            "2",
+            "Mathri, namak pare",
+            "Jar mein"
+          ],
+          [
+            "3",
+            "Ghar ki chutney, dip"
+          ],
+          [
+            "4",
+            "Mini dessert cups"
+          ]
+        ]
+      },
+      {
+        "kind": "list",
+        "vo": "बताइए कितने लोगों के लिए है, ऑर्डर कितने दिन पहले चाहिए, और डिलीवरी का समय क्या है।",
+        "cap": "Batao kitne logon ke liye hai, order kitne din pehle chahiye, aur delivery ka time kya hai.",
+        "head": [
+          "Ek zaroori",
+          "tip"
+        ],
+        "items": [
+          [
+            "1",
+            "Kitne logon ke liye"
+          ],
+          [
+            "2",
+            "Kitne din pehle order"
+          ],
+          [
+            "3",
+            "Delivery ka time"
+          ]
+        ]
+      }
+    ]
+  },
+  {
     "id": "custom-order-skit",
     "format": "skit",
     "theme": "night",
@@ -2458,5 +2498,111 @@
       }
     ],
     "voice": "neha"
+  },
+  {
+    "id": "first-product-demo",
+    "format": "demo",
+    "theme": "teal",
+    "yt_title": "Pehla product kaise daalein (app demo)",
+    "caption": "Apni dukaan mein pehla product daalna hai? Dekho kitna aasaan hai! 📲\n\n• Photo lo ya gallery se chuno\n• Naam, daam aur stock likho\n• Size ya colour ho to options jodo\n\nSave karo aur aaj hi pehla product daalo!",
+    "hashtags": "#GharDukaan #AppDemo #OnlineDukaan #HomeBusiness #SmallBusinessIndia #ApniDukaanApnePhoneSe",
+    "scenes": [
+      {
+        "kind": "demo",
+        "clip": "t1b_add_first_product",
+        "from": 1,
+        "head": [
+          "Pehla product",
+          "daalo"
+        ],
+        "steps": [
+          "Photo lo ya chuno",
+          "Naam aur daam likho"
+        ],
+        "vo": "पहला प्रोडक्ट डालना बहुत आसान है। फ़ोटो लीजिए या गैलरी से चुनिए, फिर नाम और दाम लिखिए।",
+        "cap": "Pehla product daalna bahut aasaan. Photo lo ya gallery se chuno, phir naam aur daam likho."
+      },
+      {
+        "kind": "demo",
+        "clip": "t1b_add_first_product",
+        "from": 18,
+        "head": [
+          "Size ya colour?",
+          "Options jodo"
+        ],
+        "steps": [
+          "Option ka naam",
+          "Values likho",
+          "Save karo"
+        ],
+        "vo": "साइज़ या कलर हो, तो ऑप्शन जोड़िए, वैल्यू लिखिए, और सेव कीजिए।",
+        "cap": "Size ya colour ho, to options jodo, values likho, aur save karo."
+      }
+    ],
+    "voice": "muskaan"
+  },
+  {
+    "id": "delivery-time-batao",
+    "format": "tips",
+    "theme": "night",
+    "yt_title": "\"When will it arrive?\" Answer before the customer asks",
+    "caption": "Every customer's first question: \"When will I get it?\" 📦\n\n• Share the delivery day as soon as you take the order\n• Running late? Message them before they ask\n• Send a quick update the moment it ships\n\nSave this, small habits build big trust!",
+    "hashtags": "#GharDukaan #Delivery #CustomerTrust #HomeBusiness #SmallBusinessIndia #SellerTips",
+    "scenes": [
+      {
+        "kind": "hook",
+        "big": [
+          "Every customer's",
+          "FIRST question",
+          "When will it come?"
+        ],
+        "vo": "Every customer asks the same first question. When will my order arrive?",
+        "cap": "Every customer asks the same first question: when will my order arrive?"
+      },
+      {
+        "kind": "list",
+        "head": [
+          "3 messages that",
+          "build trust"
+        ],
+        "items": [
+          [
+            "1",
+            "Share the day at order"
+          ],
+          [
+            "2",
+            "Late? Tell them first"
+          ],
+          [
+            "3",
+            "Update when it ships"
+          ]
+        ],
+        "vo": "Share the delivery day when you take the order. If you are running late, tell them first. And send an update the moment it ships.",
+        "cap": "Share the delivery day at order time. Running late? Tell them first. Send an update when it ships."
+      },
+      {
+        "kind": "vs",
+        "head": [
+          "See the",
+          "difference"
+        ],
+        "rows": [
+          [
+            "Customer keeps asking",
+            "You tell them first"
+          ],
+          [
+            "Complaints",
+            "Repeat orders"
+          ]
+        ],
+        "vo": "When customers never have to chase you, complaints turn into repeat orders.",
+        "cap": "When customers never have to chase you, complaints turn into repeat orders."
+      }
+    ],
+    "voice": "muskaan",
+    "lang": "en"
   }
 ]
