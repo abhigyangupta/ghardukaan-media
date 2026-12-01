@@ -75,5 +75,25 @@
    "facebook": "6b0d1d573e3c74012224fcea",
    "youtube": "6b0d1d57ccd88670286b18b0"
   }
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "am",
+  "format": "guess",
+  "hook": "QUIZ TIME: Guess the price, 3 huge drops",
+  "slugs": [
+   "angle-gold-a2-desi-buffalo-ghee-1000ml-bilona-churned-a2-protein-rich-mx1d513l",
+   "freecultr-men-s-bamboo-elastane-trunks-premium-soft-breathable-fabric-stretchabl-mwqi7ug8",
+   "walltron-rain-shield-elastomeric-exterior-wall-waterproof-coating-paint-4-litre--mwv18flx"
+  ],
+  "theme": "berry",
+  "voice": "neha",
+  "lang": "en",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b0e6fd2cf30ce2bf04ba29b",
+   "facebook": "6b0e6fd20da1630b29d03114",
+   "youtube": "6b0e6fd3ea667602cb967ed7"
+  }
  }
 ]
