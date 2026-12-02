@@ -35,6 +35,14 @@ def _aiawaaz(text, out):
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "generator"))
         from voice import _AiAwaaz
         _aw = _AiAwaaz(os.environ["AIAWAAZ_KEY"].strip()); _aw.start()
+        # The DNDTricks AI Awaaz plan allows only model v1 (AI Awaaz Fast); the API defaults to v2,
+        # which it refuses. Ask for v1 on every generate_speech call (override with AIAWAAZ_MODEL).
+        _rpc0 = _aw._rpc
+        def _rpc_model(method, params, _r=_rpc0):
+            if method == "tools/call" and params.get("name") == "generate_speech":
+                params["arguments"].setdefault("model", os.environ.get("AIAWAAZ_MODEL", "v1"))
+            return _r(method, params)
+        _aw._rpc = _rpc_model
     mp3 = out[:-4] + ".mp3"
     _aw.speak(text, mp3 + ".part", voice=AW_VOICE, title="DNDTricks reel", speed=AW_SPEED)
     os.replace(mp3 + ".part", mp3)
