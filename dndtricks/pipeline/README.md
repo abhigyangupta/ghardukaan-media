@@ -14,4 +14,5 @@ Twice-daily run (1 PM + 8 PM IST posts). Each run makes ONE reel and queues it t
 5. Copy to ../<YYYY-MM-DD>/<slot>.mp4, commit + push to main. URL:
    https://raw.githubusercontent.com/abhigyangupta/ghardukaan-media/main/dndtricks/<date>/<slot>.mp4
 6. `DND_BUFFER_KEY=... python3 buffer_post.py <url> <dueAt+05:30> caption.txt "<YT title>"`
+   (sets the Instagram reel cover to the hook frame at 1.5 s; override with env DND_COVER_MS)
 7. Append the slugs to ../posted.json, commit + push.

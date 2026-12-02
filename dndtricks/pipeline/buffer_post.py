@@ -4,6 +4,7 @@ Needs env DND_BUFFER_KEY."""
 import sys, json, os, urllib.request
 URL, DUE, CAP, TITLE = sys.argv[1], sys.argv[2], open(sys.argv[3]).read().strip(), sys.argv[4][:100]
 NOW = DUE == "now"  # pass "now" as dueAt to publish immediately
+COVER_MS = int(os.environ.get("DND_COVER_MS", "1500"))  # Instagram cover frame (ms); the hook is fully on screen by 1.5 s
 CH = {"instagram": "6a12f119c687a22dd41f8421", "facebook": "6a8b32d3ccaf649a67007b58", "youtube": "6a86fd1cccaf649a67e123da"}
 META = {"instagram": {"instagram": {"type": "reel", "shouldShareToFeed": True}},
         "facebook": {"facebook": {"type": "reel"}},
@@ -12,8 +13,11 @@ M = "mutation($input: CreatePostInput!) { createPost(input: $input) { __typename
 ok = True
 for svc, cid in CH.items():
     text = CAP + ("\n#shorts" if svc == "youtube" else "")
+    video = {"url": URL}
+    if svc == "instagram":  # IG reel cover: frame 0 is a blank background, so pick the fully drawn hook screen
+        video["metadata"] = {"thumbnailOffset": COVER_MS}
     inp = {"channelId": cid, "text": text, "mode": "shareNow" if NOW else "customScheduled", **({} if NOW else {"dueAt": DUE}), "schedulingType": "automatic",
-           "needsApproval": False, "assets": [{"video": {"url": URL}}], "metadata": META[svc]}
+           "needsApproval": False, "assets": [{"video": video}], "metadata": META[svc]}
     req = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": M, "variables": {"input": inp}}).encode(),
           headers={"Authorization": "Bearer " + os.environ["DND_BUFFER_KEY"], "Content-Type": "application/json"})
     r = json.load(urllib.request.urlopen(req, timeout=60))
