@@ -79,6 +79,8 @@ class _AiAwaaz:
     def speak(self, text, mp3, voice=None, title='GharDukaan reel', speed=None):
         args = {'text': text, 'voice': voice or AIAWAAZ_VOICE, 'title': title}
         if speed: args['speed'] = speed
+        # The Starter plan allows only model v1 (AI Awaaz Fast); the API defaults to v2 and refuses it.
+        args['model'] = os.environ.get('AIAWAAZ_MODEL', 'v1')
         res = self._rpc('tools/call', {'name': 'generate_speech', 'arguments': args})
         txt = ' '.join(c.get('text', '') for c in res.get('content', []))
         if res.get('isError'): raise RuntimeError('AI Awaaz: ' + txt[:200])
