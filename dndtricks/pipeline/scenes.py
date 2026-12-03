@@ -327,3 +327,55 @@ def guess_scene(deal, idx, total, dur, t0=0, ask_at=1.2, count_at=2.2, reveal_at
         d2.text((540, 1525), PRICE_NOTE, font=F(30, "Regular"), fill=(170, 205, 194), anchor="mm")
         return im
     return draw
+
+
+# ---------------- tip / hack card (format "tips") ----------------
+def tip_scene(tip, idx, total, dur, t0=0, label="TRICK"):
+    """tip = {"emoji", "title", "body", "chip" (optional highlight)}: numbered hack card that slides in/out."""
+    emo = emoji(tip["emoji"], 190)
+    def draw(t):
+        im = base(t0 + t); header(im, DATE_CHIP)
+        ein = out_cubic(prog(t, 0, .42)); eout = in_out(prog(t, dur - .28, .28))
+        dx = int((1 - ein) * 1100 - eout * 1150)
+        card = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        X0, Y0, X1, Y1 = 80, 300, 1000, 1330
+        shadow_card(card, (X0, Y0, X1, Y1)); d = ImageDraw.Draw(card)
+        # number pill
+        f = F(40); lab = f"{label} {idx+1}"; tw = d.textlength(lab, font=f)
+        d.rounded_rectangle([540-tw/2-40, Y0-36, 540+tw/2+40, Y0+36], radius=36, fill=AMBER)
+        d.text((540, Y0), lab, font=f, fill=(65, 36, 2), anchor="mm")
+        # emoji bubble
+        ep = out_back(prog(t, .15, .45))
+        d.ellipse([540-150, Y0+90, 540+150, Y0+390], fill=TINT)
+        paste_scaled(card, emo, 540, Y0+240 + 8*math.sin(t*2.4), max(.01, ep))
+        # title + body + chip, centred as one block below the emoji
+        ft = F(84); tl = wrap(d, tip["title"], ft, 820)
+        if len(tl) > 2: ft = F(68); tl = wrap(d, tip["title"], ft, 840)
+        tl = tl[:3]
+        fb = F(52, "Medium"); bl = wrap(d, tip.get("body", ""), fb, 820)[:4] if tip.get("body") else []
+        th = len(tl)*(ft.size + 16); bh = len(bl)*68; ch = 120 if tip.get("chip") else 0
+        top, bot = Y0 + 420, Y1 - 40
+        y = top + max(0, ((bot - top) - (th + 30 + bh + (40 + ch if ch else 0))) / 2) + ft.size/2
+        for i, ln in enumerate(tl):
+            text_rise(card, (540, y), ln, ft, INK, prog(t, .3 + i*.06, .35), dist=24); y += ft.size + 16
+        y += 30 - (ft.size + 16)/2 + 34
+        for i, ln in enumerate(bl):
+            text_rise(card, (540, y), ln, fb, GREY, prog(t, .55 + i*.08, .35), dist=18); y += 68
+        if tip.get("chip"):
+            sv = prog(t, 1.1, .3)
+            if sv > 0:
+                s2 = tip["chip"]; f2 = F(44)
+                chip = Image.new("RGBA", (960, 130), (0, 0, 0, 0)); cd = ImageDraw.Draw(chip); tw2 = cd.textlength(s2, font=f2)
+                cd.rounded_rectangle([480-tw2/2-40, 22, 480+tw2/2+40, 108], radius=43, fill=(253, 240, 219))
+                cd.text((480, 65), s2, font=f2, fill=(150, 85, 5), anchor="mm")
+                paste_scaled(card, chip, 540, y + 40, out_back(sv))
+        if abs(dx) < W:
+            if dx >= 0: im.alpha_composite(card.crop((0, 0, W-dx, H)), (dx, 0))
+            else: im.alpha_composite(card.crop((-dx, 0, W, H)), (0, 0))
+        d2 = ImageDraw.Draw(im)
+        pw, gap = 70, 18; x0 = 540 - (total*pw + (total-1)*gap)/2
+        for i in range(total):
+            x = x0 + i*(pw+gap)
+            d2.rounded_rectangle([x, 1446, x+pw, 1458], radius=6, fill=AMBER if i == idx else ((255, 255, 255) if i < idx else (60, 120, 104)))
+        return im
+    return draw

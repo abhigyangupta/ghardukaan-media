@@ -7,7 +7,9 @@ spec.json:
   "theme": "teal" (brand default) | "night" | "berry" | "ink"   (background colours; vary them between reels),
   "lang": "en" (default) | "hi"   (hi = Hindi VO written in Devanagari; needs the AI Awaaz voice),
   "voice": "muskaan" (default) | "neha" | "raunak"   (AI Awaaz voice; see tts.VOICES),
-  "format": "list" (default) or "guess" (quiz: per-deal VO must end with ask line, countdown line, reveal line),
+  "format": "list" (default) or "guess" (quiz: per-deal VO must end with ask line, countdown line, reveal line)
+            or "tips" (hack/explainer reel: "tips": [{"emoji","title","body","chip"?}] instead of "deals",
+            "vo": {"hook","tips":[[...] per tip],"outro"}, optional "tip_label" e.g. "TRICK" / "STEP" / "SIGN"),
   "hook": {"chip": "TODAY'S PICKS", "big": "5 deals", "big2": "under ₹500", "sub": "Amazon · picked by DNDTricks"},
   "outro": ["More deals like this,", "checked every day"],
   "deals": [ {"name": "Saffola Honey Active Pure Honey", "mrp": 570, "price": 224, "pct": 61,
@@ -64,8 +66,11 @@ def main(spec_path, out):
     if spec.get("lang") == "hi" and not tts.USE_AW:
         raise SystemExit("Hindi VO needs AI Awaaz (AIAWAAZ_KEY); the Kokoro fallback only speaks English")
     work = os.path.join(os.path.dirname(os.path.abspath(out)), "work"); os.makedirs(work, exist_ok=True)
-    deals = spec["deals"]; fetch(deals, os.path.join(work, "img"))
+    tips = spec.get("format") == "tips"
+    deals = spec["tips"] if tips else spec["deals"]
+    if not tips: fetch(deals, os.path.join(work, "img"))
     vo = spec["vo"]
+    if tips: vo["deals"] = vo.get("tips", vo.get("deals"))
     groups = [vo["hook"]] + vo["deals"] + [vo["outro"]]
     assert len(vo["deals"]) == len(deals), "need one VO entry per deal"
     try:
@@ -84,7 +89,7 @@ def main(spec_path, out):
         lead = 0.12 if si == 0 else 0.3
         starts, t = [], lead
         for c in cl: starts.append(t); t += len(c)/SR + GAP
-        dur = t - GAP + (0.9 if si == len(clips)-1 else (1.4 if spec.get("format") == "guess" and 0 < si < len(clips)-1 else 0.3))
+        dur = t - GAP + (0.9 if si == len(clips)-1 else (1.4 if spec.get("format") == "guess" and 0 < si < len(clips)-1 else (1.5 if spec.get("format") == "tips" and 0 < si < len(clips)-1 else 0.3)))
         lay.append((round(dur*FPS)/FPS, starts))
     total = sum(d for d, _ in lay)
     audio = np.zeros(int(total*SR) + SR)
@@ -95,7 +100,9 @@ def main(spec_path, out):
             i = int((t0+st)*SR); audio[i:i+len(c)] += c
         if si == 0: sc.append(hook_scene(h["chip"], h["big"], h["big2"], h["sub"], emojis=[d["emoji"] for d in deals], dur=dur, t0=t0))
         elif si <= len(deals):
-            if spec.get("format") == "guess":
+            if tips:
+                sc.append(tip_scene(deals[si-1], si-1, len(deals), dur, t0=t0, label=spec.get("tip_label", "TRICK")))
+            elif spec.get("format") == "guess":
                 # VO per deal: [intro..., "Guess the deal price!", "Three, two, one!", "Just <price>!"]
                 assert len(starts) >= 3, "guess format needs >=3 VO lines per deal: ..., ask, countdown, reveal"
                 sc.append(guess_scene(deals[si-1], si-1, len(deals), dur, t0=t0, ask_at=starts[-3], count_at=starts[-2], reveal_at=starts[-1]))
