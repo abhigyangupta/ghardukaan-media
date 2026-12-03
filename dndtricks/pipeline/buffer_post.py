@@ -1,6 +1,6 @@
 """Queue a hosted reel to DNDTricks Buffer (IG reel + FB reel + YouTube Short).
 python3 buffer_post.py <video_url> <dueAt ISO with +05:30 | now> caption.txt "<YouTube title>"
-Needs env DND_BUFFER_KEY."""
+Needs env DND_BUFFER_KEY. Optional env DND_CHANNELS=instagram,facebook to post to only some channels."""
 import sys, json, os, urllib.request
 URL, DUE, CAP, TITLE = sys.argv[1], sys.argv[2], open(sys.argv[3]).read().strip(), sys.argv[4][:100]
 NOW = DUE == "now"  # pass "now" as dueAt to publish immediately
@@ -10,8 +10,10 @@ META = {"instagram": {"instagram": {"type": "reel", "shouldShareToFeed": True}},
         "facebook": {"facebook": {"type": "reel"}},
         "youtube": {"youtube": {"type": "short", "title": TITLE, "categoryId": "22", "privacy": "public", "madeForKids": False, "notifySubscribers": True}}}
 M = "mutation($input: CreatePostInput!) { createPost(input: $input) { __typename ... on PostActionSuccess { post { id status dueAt } } ... on MutationError { message } } }"
+ONLY = [c for c in os.environ.get("DND_CHANNELS", "").split(",") if c]  # e.g. DND_CHANNELS=instagram,facebook
 ok = True
 for svc, cid in CH.items():
+    if ONLY and svc not in ONLY: continue
     text = CAP + ("\n#shorts" if svc == "youtube" else "")
     video = {"url": URL}
     if svc == "instagram":  # IG reel cover: frame 0 is a blank background, so pick the fully drawn hook screen

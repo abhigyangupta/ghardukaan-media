@@ -1,0 +1,68 @@
+{
+ "date_chip": "3 DEC",
+ "price_note": "",
+ "format": "tips",
+ "theme": "teal",
+ "voice": "muskaan",
+ "lang": "en",
+ "tip_label": "TRICK",
+ "hook": {
+  "chip": "SHOPPING HACKS",
+  "big": "4 Amazon tricks",
+  "big2": "most people skip",
+  "sub": "Save more on every order"
+ },
+ "outro": [
+  "Save this for",
+  "your next order"
+ ],
+ "tips": [
+  {
+   "emoji": "🏷️",
+   "title": "Tick the coupon box",
+   "body": "Many listings have a coupon right under the price. Tick it before you add to cart.",
+   "chip": "Extra off, zero effort"
+  },
+  {
+   "emoji": "🛒",
+   "title": "Check other sellers",
+   "body": "Scroll to 'Other sellers on Amazon'. The same item is often cheaper there."
+  },
+  {
+   "emoji": "🔁",
+   "title": "Use Subscribe & Save",
+   "body": "On daily-use items like detergent and diapers it adds an extra discount.",
+   "chip": "Cancel any time"
+  },
+  {
+   "emoji": "📈",
+   "title": "Check the price history",
+   "body": "A big MRP cut means nothing if the price was lower last week.",
+   "chip": "DNDTricks tracks prices daily"
+  }
+ ],
+ "vo": {
+  "hook": [
+   "Four Amazon tricks most people skip.",
+   "Number four saves the most!"
+  ],
+  "tips": [
+   [
+    "One. Tick the coupon box under the price. Free extra discount."
+   ],
+   [
+    "Two. Check other sellers. Same product, often cheaper."
+   ],
+   [
+    "Three. Subscribe and Save on daily stuff. Extra off, cancel any time."
+   ],
+   [
+    "Four. Check the price history before you buy. A big M R P cut can be fake."
+   ]
+  ],
+  "outro": [
+   "Save this for your next order!",
+   "Daily checked deals on D N D Tricks dot com."
+  ]
+ }
+}

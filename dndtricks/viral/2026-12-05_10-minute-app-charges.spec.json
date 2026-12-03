@@ -1,0 +1,67 @@
+{
+ "date_chip": "3 DEC",
+ "price_note": "",
+ "format": "tips",
+ "theme": "night",
+ "voice": "neha",
+ "lang": "hi",
+ "tip_label": "CHARGE",
+ "hook": {
+  "chip": "TRENDING",
+  "big": "10-minute apps",
+  "big2": "hidden charges",
+  "sub": "Check your bill before you pay"
+ },
+ "outro": [
+  "Send this to your",
+  "daily-order friend"
+ ],
+ "tips": [
+  {
+   "emoji": "🧾",
+   "title": "Handling fee",
+   "body": "A small fee added to many orders. Look for it on the bill screen."
+  },
+  {
+   "emoji": "🛍️",
+   "title": "Small cart fee",
+   "body": "Order below the minimum and an extra fee appears. Add one useful item instead.",
+   "chip": "Plan one bigger order"
+  },
+  {
+   "emoji": "🌧️",
+   "title": "Late-night & rain fee",
+   "body": "Some apps charge more at night or in bad weather. Stock up on staples ahead."
+  },
+  {
+   "emoji": "💡",
+   "title": "Compare before you pay",
+   "body": "For big monthly stock, check Amazon and Flipkart prices too.",
+   "chip": "Deals on dndtricks.com"
+  }
+ ],
+ "vo": {
+  "hook": [
+   "दस मिनट डिलीवरी ऐप्स के छुपे चार्जेस!",
+   "पेमेंट से पहले ये ज़रूर देखो।"
+  ],
+  "tips": [
+   [
+    "एक. हैंडलिंग फ़ीस. कई ऑर्डर पर चुपचाप जुड़ जाती है।"
+   ],
+   [
+    "दो. स्मॉल कार्ट फ़ीस. मिनिमम से कम ऑर्डर पर एक्स्ट्रा पैसे।"
+   ],
+   [
+    "तीन. रात या बारिश में ज़्यादा चार्ज. ज़रूरी सामान पहले से मंगाओ।"
+   ],
+   [
+    "चार. महीने का बड़ा सामान? Amazon और Flipkart पर भी दाम चेक करो।"
+   ]
+  ],
+  "outro": [
+   "इसे उस दोस्त को भेजो जो रोज़ ऑर्डर करता है!",
+   "असली डील्स, D N D Tricks डॉट कॉम पर।"
+  ]
+ }
+}

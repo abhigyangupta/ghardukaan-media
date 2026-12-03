@@ -1,0 +1,67 @@
+{
+ "date_chip": "3 DEC",
+ "price_note": "",
+ "format": "tips",
+ "theme": "berry",
+ "voice": "raunak",
+ "lang": "en",
+ "tip_label": "STEP",
+ "hook": {
+  "chip": "SALE SEASON",
+  "big": "Before the",
+  "big2": "year-end sale",
+  "sub": "Do these 4 things today"
+ },
+ "outro": [
+  "Share with your",
+  "shopping buddy"
+ ],
+ "tips": [
+  {
+   "emoji": "📝",
+   "title": "Wishlist it now",
+   "body": "Add what you actually need to your cart or wishlist today, not on sale day."
+  },
+  {
+   "emoji": "📸",
+   "title": "Screenshot today's price",
+   "body": "Some prices go up just before a sale. Now you will know a real drop.",
+   "chip": "Beat fake discounts"
+  },
+  {
+   "emoji": "💳",
+   "title": "Check your bank card offers",
+   "body": "Sale offers usually work only on select bank cards. See which one you have."
+  },
+  {
+   "emoji": "🎯",
+   "title": "Set your budget first",
+   "body": "Decide your limit before the sale. Timers are built to rush you.",
+   "chip": "No panic buying"
+  }
+ ],
+ "vo": {
+  "hook": [
+   "Year-end sales are coming.",
+   "Do these four things today!"
+  ],
+  "tips": [
+   [
+    "One. Wishlist what you need now, not on sale day."
+   ],
+   [
+    "Two. Screenshot today's price. Then you can spot a fake discount."
+   ],
+   [
+    "Three. Check which bank card gets the sale offer."
+   ],
+   [
+    "Four. Set a budget. Sale timers are built to rush you."
+   ]
+  ],
+  "outro": [
+   "Share this with your shopping buddy!",
+   "Real deals on D N D Tricks dot com."
+  ]
+ }
+}
