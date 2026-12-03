@@ -2,6 +2,11 @@
 
 python3 make_rr.py spec.json out.mp4 [--dry]      (--dry = silent placeholder audio, spends no AI Awaaz characters)
 python3 make_rr.py spec.json out.mp4 --stills     (draws 2 frames per scene into ./stills for checking; uses --dry timing)
+python3 make_rr.py spec.json out.mp4 --audio-dir DIR   (use DIR/s1.mp3..sN.mp3 made beforehand, one per scene; the LAST
+                                                        file must include end_vo. Make them with the AI Awaaz connector:
+                                                        generate_speech voice_id AIA-STFX-F2JT-6HWQ, model v1, speed 1.05,
+                                                        language en-IN, text = each line printed by --print-vo)
+python3 make_rr.py spec.json - --print-vo          (prints the exact VO line per scene, as JSON)
 
 Needs env AIAWAAZ_KEY for the voice (AI Awaaz "Suresh", Indian-English narrator, model v1). No fallback voice:
 if AI Awaaz fails the render stops (the brand voice must stay consistent).
@@ -272,8 +277,17 @@ def vo_lines(spec):
     if spec.get("end_vo"): subs[-1] = subs[-1] + " " + spec["end_vo"].replace("...", "…").strip()
     return lines, subs
 
-def tts(lines, work, dry):
+def tts(lines, work, dry, audio_dir=None):
     outs = []
+    if audio_dir:  # voice made beforehand (e.g. with the AI Awaaz connector): <audio_dir>/s1.mp3 ... sN.mp3, one per scene
+        for i in range(len(lines)):
+            src = os.path.join(audio_dir, f"s{i+1}.mp3"); wav = os.path.join(work, f"v{i}.wav")
+            if not os.path.exists(src): raise SystemExit("missing " + src)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af",
+                            "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                            f"atempo={TEMPO}", "-ar", "48000", "-ac", "1", wav], check=True)
+            outs.append(wav)
+        return outs
     if not dry:
         sys.path.insert(0, os.path.join(HERE, "..", "..", "generator"))
         from voice import _AiAwaaz
@@ -333,8 +347,11 @@ def main():
         if s["type"] not in SCENES: raise SystemExit("unknown scene type " + s["type"])
     work = tempfile.mkdtemp(prefix="rr_")
     lines, subs = vo_lines(spec)
+    if "--print-vo" in sys.argv:
+        print(json.dumps(lines, ensure_ascii=False, indent=1)); return
     print("VO characters:", sum(len(l) for l in lines))
-    wavs = tts(lines, work, dry)
+    ad = sys.argv[sys.argv.index("--audio-dir") + 1] if "--audio-dir" in sys.argv else None
+    wavs = tts(lines, work, dry and not ad, ad)
     d = [dur(w) for w in wavs]; starts, t = [], LEAD
     for x in d: starts.append(t); t += x + GAP
     end = starts[-1] + d[-1] + TAIL
