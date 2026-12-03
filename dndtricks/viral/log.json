@@ -1,0 +1,8 @@
+[
+ {"date": "2026-12-03", "time": "18:00", "topic": "amazon-tricks", "format": "tips", "theme": "teal", "voice": "muskaan", "lang": "en", "engine": "aiawaaz",
+  "buffer": {"instagram": "6b10b8216297915fd3d17214", "facebook": "6b10b822cc18dc552b8a2048"}},
+ {"date": "2026-12-04", "time": "18:00", "topic": "year-end-sale-prep", "format": "tips", "theme": "berry", "voice": "raunak", "lang": "en", "engine": "aiawaaz",
+  "buffer": {"instagram": "6b10b82331ce307e3671406d", "facebook": "6b10b82431ce307e36714142"}},
+ {"date": "2026-12-05", "time": "18:00", "topic": "10-minute-app-charges", "format": "tips", "theme": "night", "voice": "neha", "lang": "hi", "engine": "aiawaaz",
+  "buffer": {"instagram": "6b10b8256297915fd3d1753f", "facebook": "6b10b8266297915fd3d1782b"}}
+]
