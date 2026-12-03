@@ -1,0 +1,8 @@
+{"id":"mars-jellyfish","pillar":"myth",
+"scenes":[
+{"type":"title","headline":["A JELLYFISH","ON MARS?"],"accent":"THE INTERNET SAYS YES","vo":"The internet is sharing a photo of a jellyfish floating on Mars. Here's what it actually is."},
+{"type":"card","headline":["THE PHOTO"],"rows":[["ROVER","CURIOSITY"],["CAMERA","NAVCAM"],["TAKEN","20 AUG 2023"]],"vo":"The image came from NASA's Curiosity rover, from one of its navigation cameras, back in August 2023."},
+{"type":"timeline","headline":["THREE PHOTOS,","ONE JELLYFISH"],"nodes":[["-25 s","nothing there"],["-13 s","nothing there"],["0 s","the jellyfish"]],"vo":"Here's the giveaway. Two photos taken thirteen and twenty-five seconds earlier show nothing there. It appears in just one frame.","sub":"Here's the giveaway. Two photos taken 13 and 25 seconds earlier show nothing there. It appears in just one frame."},
+{"type":"verdict","headline":["THE VERDICT"],"claim":"A jellyfish floating on Mars","verdict":"FALSE","note":"most likely a cosmic ray hitting the camera sensor","vo":"The most likely answer? A particle from space, probably a cosmic ray, hit the camera's sensor and left a jellyfish-shaped mark. It was never floating on Mars."}
+],
+"end_vo":"Random... or relevant?"}

@@ -1,0 +1,102 @@
+{
+ "ready": [
+  {
+   "id": "mars-jellyfish",
+   "pillar": "myth",
+   "spec": "randomly-relevant/specs/mars-jellyfish.json",
+   "sources": [
+    "https://www.sciencealert.com/nasa-spotted-a-bizarre-jellyfish-floating-on-mars-heres-what-we-know"
+   ],
+   "caption": "No, NASA didn't find a jellyfish on Mars 🪼❌\n\nThe viral photo is real: Curiosity's navigation camera took it in August 2023. But the \"jellyfish\" shows up in just ONE frame. Photos taken 13 and 25 seconds earlier show nothing there. The most likely culprit: a cosmic ray hitting the camera sensor.\n\nDid you believe it at first? Be honest 👇\n\n#Mars #NASA #Curiosity #MythBusting #FactCheck #SpaceFacts #ScienceFacts #DidYouKnow #ExplorePage #RandomlyRelevant"
+  }
+ ],
+ "prerendered": [
+  {
+   "id": "geminids-rock-comet",
+   "pillar": "space",
+   "video": "randomly-relevant/2026-12-03/geminids.mp4",
+   "post_date": "2026-12-10",
+   "slot": "pm",
+   "cover_ms": 3200,
+   "caption": "The best meteor shower of the year doesn't come from a comet ☄️❌\n\nIt comes from a 5.8 km rock called Phaethon, which flies closer to the Sun than any other named asteroid. And scientists still can't fully explain it.\n\n📍 Peak night: 13–14 Dec. Best around 2 a.m., away from city lights. No telescope needed.\n\nSave this for the night and send it to whoever you'd stargaze with ✨\n\n#Geminids #MeteorShower #GeminidMeteorShower #Astronomy #SpaceFacts #NightSky #ScienceFacts #ExplorePage #ReelsIndia #RandomlyRelevant"
+  }
+ ],
+ "ideas": [
+  {
+   "id": "welopoai-triple-star",
+   "pillar": "space",
+   "angle": "A triple-star system 28 light-years away that 'should not exist' (Welopōʻai: a red dwarf + 2 white dwarfs; found while hunting planets)",
+   "sources": [
+    "https://popsci.com/science/rare-triple-star-system-near-earth",
+    "https://nautil.us/astronomers-have-found-a-star-system-that-should-not-exist-1287107"
+   ]
+  },
+  {
+   "id": "gold-spot-returns",
+   "pillar": "india",
+   "angle": "Gold Spot is back after 26 years: launched by Parle in 1952, bought by Coca-Cola in 1993 with Thums Up/Limca/Maaza for $40M, dropped in 2000 for Fanta, relaunched 25 Nov 2026 in cans on quick-commerce. Business history, not an advert; no taste/health claims.",
+   "sources": [
+    "https://theprint.in/feature/coca-cola-gold-spot-low-sugar-no-sugar/3106393/",
+    "https://www.deccanherald.com/business/gold-spot-to-make-a-comeback-after-26-years-as-coca-cola-plans-re-launch-4228573"
+   ]
+  },
+  {
+   "id": "gaia-closest-black-hole",
+   "pillar": "space",
+   "angle": "Gaia DR4 (2 Dec 2026): closest known black hole Gaia BH21 ~650 light-years away; 23 hidden dormant black holes found by star wobble",
+   "sources": [
+    "https://www.sciencealert.com/most-detailed-map-of-the-milky-way-ever-made-reveals-earths-closest-known-black-hole"
+   ]
+  },
+  {
+   "id": "super-ice-habakkuk",
+   "pillar": "science",
+   "angle": "WWII Britain explored an aircraft carrier made of ice (Pykrete); 2026 'BioPykrete' from Hebrew University is ~10x stronger than ice (close to concrete) and absorbs ~70x more energy. Say 'close to concrete', small lab proof of concept.",
+   "sources": [
+    "https://newatlas.com/engineering/super-ice-new-material/",
+    "https://interestingengineering.com/innovation/super-ice-created-rivals-concrete-in-strength"
+   ]
+  },
+  {
+   "id": "hanle-dark-sky",
+   "pillar": "india",
+   "angle": "Hanle, Ladakh: India's first dark-sky reserve (Dec 2022); villagers trained as astronomy ambassadors with telescopes; homes use thick curtains",
+   "sources": [
+    "https://www.businesstoday.in/science/photo/up-to-150-meteors-an-hour-when-to-watch-the-geminids-from-delhi-mumbai-and-chennai-570309-2026-11-30"
+   ]
+  },
+  {
+   "id": "mars-boulder-rows",
+   "pillar": "space",
+   "angle": "Neat curving rows of boulders in Daedalia Planum, Mars (HiRISE); freeze-thaw sorting vs marsquake shaking — unexplained",
+   "sources": [
+    "https://www.sciencealert.com/nasa-spots-bizarrely-neat-rows-of-boulders-on-mars-scientists-cant-explain-them"
+   ]
+  },
+  {
+   "id": "hera-dart-crater",
+   "pillar": "space",
+   "angle": "ESA Hera's first close-ups of the asteroid NASA hit (DART, 2022): stadium-sized crater, asteroid now tumbling, swarm of boulders",
+   "sources": [
+    "https://www.sciencealert.com/nasa-crashed-a-spacecraft-into-an-asteroid-4-years-later-we-can-finally-see-the-carnage"
+   ]
+  },
+  {
+   "id": "maryborough-meteorite",
+   "pillar": "science",
+   "angle": "Man kept a 'gold' rock for years; it was a 4.6-billion-year-old meteorite (found 2015, studied 2019) — say clearly it's an older story",
+   "sources": [
+    "https://www.sciencealert.com/man-keeps-a-rock-for-years-hoping-its-gold-it-turned-out-to-be-even-more-valuable"
+   ]
+  },
+  {
+   "id": "feel-the-jail",
+   "pillar": "india",
+   "angle": "Pay ₹1,000/₹2,000 to spend 12/24 hours in jail: Hyderabad's 'Feel the Jail' at Chanchalguda (launched 2026); Sangareddy did it first in 2016 for ₹500",
+   "sources": [
+    "https://www.barandbench.com/news/be-a-prisoner-for-2k-a-day-hyderabad-jail-launches-prison-tourism-for-citizens",
+    "https://deccanchronicle.com/southern-states/telangana/from-high-security-barracks-to-dark-cells-experience-life-behind-bars-for-rs-1000-1956299"
+   ]
+  }
+ ]
+}
