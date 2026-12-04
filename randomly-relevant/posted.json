@@ -1,4 +1,5 @@
 [
   {"date": "2026-12-03", "slot": "pm", "id": "mini-moon-2026qq8", "pillar": "space", "format": "custom", "video": "randomly-relevant/2026-12-03/minimoon.mp4", "buffer": {"instagram": "6b1195321f076fa3d5d66896"}},
+  {"date": "2026-12-04", "slot": "am", "id": "mars-jellyfish", "pillar": "myth", "format": ["title", "card", "timeline", "verdict"], "video": "randomly-relevant/2026-12-04/am.mp4", "sources": ["https://www.sciencealert.com/nasa-spotted-a-bizarre-jellyfish-floating-on-mars-heres-what-we-know"], "buffer": {"instagram": "6b12bfdf52f78f3bb223285c"}, "note": "posted late, 4 Dec ~18:58 IST, after the Buffer key was added"},
   {"date": "2026-12-04", "slot": "pm", "id": "super-ice-habakkuk", "pillar": "science", "format": ["title", "compare", "bars", "stat", "card"], "video": "randomly-relevant/2026-12-04/pm.mp4", "sources": ["https://newatlas.com/engineering/super-ice-new-material/", "https://interestingengineering.com/innovation/super-ice-created-rivals-concrete-in-strength"], "buffer": {"instagram": "6b12bfb79968a0dd8697d905"}}
 ]

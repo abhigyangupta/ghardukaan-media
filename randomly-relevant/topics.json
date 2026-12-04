@@ -1,15 +1,5 @@
 {
- "ready": [
-  {
-   "id": "mars-jellyfish",
-   "pillar": "myth",
-   "spec": "randomly-relevant/specs/mars-jellyfish.json",
-   "sources": [
-    "https://www.sciencealert.com/nasa-spotted-a-bizarre-jellyfish-floating-on-mars-heres-what-we-know"
-   ],
-   "caption": "No, NASA didn't find a jellyfish on Mars 🪼❌\n\nThe viral photo is real: Curiosity's navigation camera took it in August 2023. But the \"jellyfish\" shows up in just ONE frame. Photos taken 13 and 25 seconds earlier show nothing there. The most likely culprit: a cosmic ray hitting the camera sensor.\n\nDid you believe it at first? Be honest 👇\n\n#Mars #NASA #Curiosity #MythBusting #FactCheck #SpaceFacts #ScienceFacts #DidYouKnow #ExplorePage #RandomlyRelevant"
-  }
- ],
+ "ready": [],
  "prerendered": [
   {
    "id": "geminids-rock-comet",
