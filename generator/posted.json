@@ -358,5 +358,15 @@
    "status": "scheduled"
   },
   "slot": "pm"
+ },
+ {
+  "id": "bulk-order-skit",
+  "date": "2026-12-04",
+  "posts": {
+   "instagram": "6b12ade8e611dfba031e912f",
+   "facebook": "6b12ade9cb86ad79094e14bc",
+   "youtube": "6b12adeaa62369c6f2dd495d"
+  },
+  "slot": "pm"
  }
 ]
