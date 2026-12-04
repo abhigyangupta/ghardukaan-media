@@ -183,7 +183,11 @@ def sc_bars(d, s, t, T, acc, lay):
         d.text((110, y), lab, font=font(INTER_SB, 38), fill=rgba(WHITE, a))
         wbar = max(14, 860 * val / mx) * g
         d.rounded_rectangle([110, y + 56, 110 + wbar, y + 120], radius=12, fill=rgba(acc if i == len(bars) - 1 else (120, 130, 160), a))
-        d.text((130 + wbar, y + 56), disp, font=font(ANTON, 58), fill=rgba(acc if i == len(bars) - 1 else WHITE, ease(ramp(t, st + 1.0, st + 1.3))))
+        fl = font(ANTON, 58); la = ease(ramp(t, st + 1.0, st + 1.3)); lw = d.textlength(disp, font=fl)
+        if 130 + wbar + lw > W - 40:  # label would leave the frame: draw it inside the bar's end instead
+            d.text((110 + wbar - 20, y + 56), disp, font=fl, fill=rgba(NAVY, la), anchor="ra")
+        else:
+            d.text((130 + wbar, y + 56), disp, font=fl, fill=rgba(acc if i == len(bars) - 1 else WHITE, la))
 
 def sc_card(d, s, t, T, acc, lay):
     rows = s["rows"][:5]

@@ -1,0 +1,82 @@
+{
+ "id": "super-ice-habakkuk",
+ "pillar": "science",
+ "scenes": [
+  {
+   "type": "title",
+   "headline": [
+    "AN AIRCRAFT",
+    "CARRIER OF ICE"
+   ],
+   "accent": "THEY WERE SERIOUS",
+   "glyph": "?",
+   "vo": "In World War Two, the Allies seriously considered building the biggest aircraft carrier ever. Out of ice.",
+   "sub": "In World War II, the Allies seriously considered building the biggest aircraft carrier ever. Out of ice."
+  },
+  {
+   "type": "compare",
+   "headline": [
+    "THE TRICK"
+   ],
+   "left": [
+    "ICEBERGS",
+    "not stable enough"
+   ],
+   "right": [
+    "PYKRETE",
+    "ice + wood pulp"
+   ],
+   "vo": "Inventor Geoffrey Pyke's trick: mix wood pulp into the ice. Cheap, easy to shape. But costs kept climbing, and the plan was dropped."
+  },
+  {
+   "type": "bars",
+   "headline": [
+    "NOW: SUPER ICE"
+   ],
+   "bars": [
+    [
+     "Pure ice",
+     1,
+     "1X"
+    ],
+    [
+     "BioPykrete",
+     10,
+     "~10X"
+    ]
+   ],
+   "vo": "This year, Hebrew University scientists went further: ice, tiny cellulose crystals and a protein glue. Squeezed, it's about ten times stronger than pure ice, close to concrete.",
+   "sub": "This year, Hebrew University scientists went further: ice, tiny cellulose crystals and a protein glue. Squeezed, it's about 10× stronger than pure ice, close to concrete."
+  },
+  {
+   "type": "stat",
+   "headline": [
+    "AND IT BENDS"
+   ],
+   "value": "70×",
+   "label": "more energy before it breaks",
+   "count": true,
+   "vo": "It also absorbs about seventy times more energy before failing. It doesn't shatter, it gives way slowly.",
+   "sub": "It also absorbs about 70 times more energy before failing. It doesn't shatter, it gives way slowly."
+  },
+  {
+   "type": "card",
+   "headline": [
+    "STILL A",
+    "LAB TEST"
+   ],
+   "rows": [
+    [
+     "STATUS",
+     "PROOF OF CONCEPT"
+    ],
+    [
+     "COULD HELP",
+     "ARCTIC & ANTARCTIC"
+    ]
+   ],
+   "vo": "Still a lab test, but it could help build in the Arctic and Antarctic, where hauling concrete is costly."
+  }
+ ],
+ "end_vo": "Random... or relevant?"
+}
