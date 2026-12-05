@@ -4,9 +4,19 @@ python3 make_rr.py spec.json out.mp4 [--dry]      (--dry = silent placeholder au
 python3 make_rr.py spec.json out.mp4 --stills     (draws 2 frames per scene into ./stills for checking; uses --dry timing)
 python3 make_rr.py spec.json out.mp4 --audio-dir DIR   (use DIR/s1.mp3..sN.mp3 made beforehand, one per scene; the LAST
                                                         file must include end_vo. Make them with the AI Awaaz connector:
-                                                        generate_speech voice_id AIA-STFX-F2JT-6HWQ, model v1, speed 1.05,
-                                                        language en-IN, text = each line printed by --print-vo)
-python3 make_rr.py spec.json - --print-vo          (prints the exact VO line per scene, as JSON)
+                                                        generate_speech with the voice_id + language that --print-vo
+                                                        shows for the spec's "lang", model v1, speed 1.05,
+                                                        text = each line printed by --print-vo)
+python3 make_rr.py spec.json - --print-vo          (prints the exact VO line per scene, as JSON; voice settings go to stderr)
+
+Languages ("lang", default "en"), from 6 Dec 2026:
+  "en"       English VO, voice "Suresh" AIA-STFX-F2JT-6HWQ, language en-IN.
+  "hinglish" Everyday Hindi-English mix, voice "Mohit" AIA-R4HQ-HV3J-XPQP (calm Hindi narrator), language hi-IN.
+  "hi"       Simple spoken Hindi (no heavy Sanskrit words), same voice and language as "hinglish".
+  For "hinglish" and "hi", write every "vo" (and "end_vo") in DEVANAGARI so the voice reads it right (English words
+  too: "साइंटिस्ट्स", numbers as Hindi words), and write every "sub", "end_sub", headline and on-screen text in ROMAN
+  letters (Hinglish), because the fonts are Latin-only. The renderer refuses Devanagari on screen.
+  Suggested ending: "end_vo": "रैंडम... या रेलेवेंट?", "end_sub": "Random… ya relevant?".
 
 Needs env AIAWAAZ_KEY for the voice (AI Awaaz "Suresh", Indian-English narrator, model v1). No fallback voice:
 if AI Awaaz fails the render stops (the brand voice must stay consistent).
@@ -25,7 +35,10 @@ spec.json
     {"type": "verdict",  "headline": [".."], "claim": "A jellyfish floating on Mars", "verdict": "FALSE", "note": "a cosmic ray hit the camera", "vo": "..."},
     {"type": "quote",    "headline": [".."], "text": "The system should not exist.", "who": "Patrick Dufour, astrophysicist", "vo": "..."}
   ],
-  "end_vo": "Random... or relevant?"            # spoken at the end of the last scene; the end card is automatic
+  "end_vo": "Random... or relevant?",           # spoken at the end of the last scene; the end card is automatic
+  "end_sub": "Random… or relevant?",            # optional: subtitle for end_vo (required when end_vo is Devanagari)
+  "lang": "en" | "hinglish" | "hi",             # optional, default "en" (see Languages above)
+  "format": "story"                              # optional label for posted.json (story, quiz, top3, myth, vs, rapid...)
 }
 Optional per scene: "sub" = on-screen subtitle text when it should differ from "vo" (numerals, °C, ₹...).
 Headlines: 1-2 short lines, UPPERCASE, max ~18 characters per line. Every claim must be sourced (see README).
@@ -47,6 +60,9 @@ PILLARS = {  # top colour, bottom colour, accent, particle colour
 }
 GREEN, RED = (90, 210, 130), (255, 95, 80)
 VOICE, SPEED, TEMPO = "AIA-STFX-F2JT-6HWQ", 1.05, 1.07
+LANGS = {"en": ("AIA-STFX-F2JT-6HWQ", "en-IN", "Suresh"), "hinglish": ("AIA-R4HQ-HV3J-XPQP", "hi-IN", "Mohit"),
+         "hi": ("AIA-R4HQ-HV3J-XPQP", "hi-IN", "Mohit")}
+DEVA = re.compile("[\u0900-\u097F]")
 LEAD, GAP, TAIL = 0.4, 0.3, 1.6
 
 _fc = {}
@@ -278,7 +294,7 @@ def vo_lines(spec):
     lines = [s["vo"].strip() for s in spec["scenes"]]
     if spec.get("end_vo"): lines[-1] = lines[-1] + " " + spec["end_vo"].strip()
     subs = [s.get("sub", s["vo"]).strip() for s in spec["scenes"]]
-    if spec.get("end_vo"): subs[-1] = subs[-1] + " " + spec["end_vo"].replace("...", "…").strip()
+    if spec.get("end_vo"): subs[-1] = subs[-1] + " " + spec.get("end_sub", spec["end_vo"]).replace("...", "…").strip()
     return lines, subs
 
 def tts(lines, work, dry, audio_dir=None):
@@ -350,8 +366,14 @@ def main():
     for s in spec["scenes"]:
         if s["type"] not in SCENES: raise SystemExit("unknown scene type " + s["type"])
     work = tempfile.mkdtemp(prefix="rr_")
+    lang = spec.get("lang", "en")
+    if lang not in LANGS: raise SystemExit("unknown lang " + lang + " (use en, hinglish or hi)")
     lines, subs = vo_lines(spec)
+    onscreen = json.dumps([{k: v for k, v in s.items() if k != "vo"} for s in spec["scenes"]], ensure_ascii=False) + " ".join(subs)
+    if DEVA.search(onscreen): raise SystemExit("Devanagari found in on-screen text/subtitles: write sub/end_sub/headlines in Roman letters")
     if "--print-vo" in sys.argv:
+        v = LANGS[lang]
+        print(f"voice: {v[2]} voice_id {v[0]}, language {v[1]}, model v1, speed {SPEED}", file=sys.stderr)
         print(json.dumps(lines, ensure_ascii=False, indent=1)); return
     print("VO characters:", sum(len(l) for l in lines))
     ad = sys.argv[sys.argv.index("--audio-dir") + 1] if "--audio-dir" in sys.argv else None
