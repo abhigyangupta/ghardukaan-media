@@ -1,0 +1,100 @@
+{
+ "id": "gold-spot-returns",
+ "pillar": "india",
+ "lang": "en",
+ "format": "story",
+ "scenes": [
+  {
+   "type": "title",
+   "headline": [
+    "BOUGHT IT.",
+    "THEN KILLED IT."
+   ],
+   "accent": "GOLD SPOT IS COMING BACK",
+   "glyph": "?",
+   "vo": "Coca-Cola once bought India's own orange soda, Gold Spot, then killed it. Now it's bringing it back."
+  },
+  {
+   "type": "timeline",
+   "headline": [
+    "HOW IT",
+    "HAPPENED"
+   ],
+   "nodes": [
+    [
+     "1977",
+     "Coke exits India"
+    ],
+    [
+     "1993",
+     "Coke buys Parle drinks"
+    ],
+    [
+     "2000",
+     "Gold Spot dropped"
+    ]
+   ],
+   "vo": "Coca-Cola left India in nineteen seventy-seven, and Parle's sodas like Gold Spot and Thums Up filled the gap.",
+   "sub": "Coca-Cola left India in 1977, and Parle's sodas like Gold Spot and Thums Up filled the gap."
+  },
+  {
+   "type": "card",
+   "headline": [
+    "1993: COKE",
+    "RETURNS"
+   ],
+   "rows": [
+    [
+     "BOUGHT",
+     "PARLE'S DRINKS"
+    ],
+    [
+     "INCLUDING",
+     "THUMS UP"
+    ],
+    [
+     "AND",
+     "GOLD SPOT"
+    ]
+   ],
+   "vo": "In nineteen ninety-three, Coke came back and bought Parle's drinks, Gold Spot included.",
+   "sub": "In 1993, Coke came back and bought Parle's drinks, Gold Spot included."
+  },
+  {
+   "type": "compare",
+   "headline": [
+    "TWO FATES"
+   ],
+   "left": [
+    "THUMS UP",
+    "~$2 billion brand"
+   ],
+   "right": [
+    "GOLD SPOT",
+    "gone by 2000"
+   ],
+   "vo": "Thums Up is now nearly a two-billion-dollar brand. Gold Spot was dropped by two thousand, to avoid competing with Fanta.",
+   "sub": "Thums Up is now nearly a $2 billion brand. Gold Spot was dropped by 2000, to avoid competing with Fanta."
+  },
+  {
+   "type": "card",
+   "headline": [
+    "26 YEARS",
+    "LATER"
+   ],
+   "rows": [
+    [
+     "BACK AFTER",
+     "26 YEARS"
+    ],
+    [
+     "NEW RECIPE",
+     "LOW / NO SUGAR"
+    ]
+   ],
+   "vo": "After twenty-six years, it returns with low or no sugar. Send this to the friend who misses old desi sodas.",
+   "sub": "After 26 years, it returns with low or no sugar. Send this to the friend who misses old desi sodas."
+  }
+ ],
+ "end_vo": "Random... or relevant?"
+}
