@@ -153,5 +153,23 @@
       "youtube": "6b13b51a7dfe7571aa37bb3b"
     },
     "note": "no new deals since 30 Nov; these 3 were last used 28 Nov (7 days ago)"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "pm",
+    "format": "spotlight",
+    "hook": "DEAL OF THE DAY: Pond's face wash just ₹413",
+    "slugs": [
+      "pond-s-bright-beauty-anti-dullness-brightening-facewash-with-niacinamide-for-bri-mwxvmnq7"
+    ],
+    "theme": "teal",
+    "voice": "neha",
+    "lang": "hi",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b1415eaad82c0e4501e9201",
+      "facebook": "6b1415eba0f36ef161e05532",
+      "youtube": "6b1415eb13cbf22499f218c7"
+    }
   }
 ]
