@@ -132,5 +132,26 @@
       "youtube": "6b0fc01c587c7033f5a0de62"
     },
     "note": "only 1 unposted eligible deal in 12-day window, so spotlight repeated; AI Awaaz needed model v1 (local patch, not committed)"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "am",
+    "format": "guess",
+    "hook": "QUIZ TIME: Guess the price!",
+    "slugs": [
+      "treo-by-milton-opalware-aurelia-lunis-dinner-set-of-6-serving-for-2-microwave-di-mwz2is2m",
+      "lakme-eyeconic-regime-kit-kajal-0-35g-eyeliner-4-5-ml-mascara-9-ml-pack-of-3-wit-mwxoiqiq",
+      "saffola-honey-active-pure-honey-mwu62psn"
+    ],
+    "theme": "ink",
+    "voice": "raunak",
+    "lang": "en",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b13b5197dfe7571aa37baee",
+      "facebook": "6b13b51a553e4aa09cf72349",
+      "youtube": "6b13b51a7dfe7571aa37bb3b"
+    },
+    "note": "no new deals since 30 Nov; these 3 were last used 28 Nov (7 days ago)"
   }
 ]
