@@ -1,0 +1,19 @@
+{
+ "id": "welopoai-triple-star",
+ "pillar": "space",
+ "scenes": [
+  {"type": "title", "headline": ["IT SHOULD NOT", "EXIST"], "accent": "28 LIGHT-YEARS AWAY", "glyph": "?",
+   "vo": "Just twenty-eight light-years from us, astronomers have found a star system that, they say, should not exist.",
+   "sub": "Just 28 light-years from us, astronomers have found a star system that, they say, should not exist."},
+  {"type": "card", "headline": ["THEY WANTED", "PLANETS"], "rows": [["LOOKING FOR", "PLANETS"], ["THE STAR", "WOBBLED TOO MUCH"]],
+   "vo": "A University of Montreal team was hunting for planets around a little red dwarf. But the star wobbled far too much for a planet."},
+  {"type": "compare", "headline": ["THE HIDDEN PULL"], "left": ["SUSPECTS", "black hole?"], "right": ["FOUND", "white dwarf"],
+   "vo": "Something heavier than half our Sun was pulling on it, yet it was almost dark. Telescopes in Hawaii confirmed it: a white dwarf, the core of a dead star."},
+  {"type": "card", "headline": ["A FAMILY", "OF THREE"], "rows": [["RED DWARF", "ALIVE"], ["WHITE DWARF", "CLOSE"], ["WHITE DWARF", "FAR"]],
+   "vo": "So it's one living star and two dead ones. Nothing like it is known within a hundred light-years of Earth.",
+   "sub": "So it's one living star and two dead ones. Nothing like it is known within 100 light-years of Earth."},
+  {"type": "quote", "headline": ["THE MYSTERY"], "text": "The system should not exist.", "who": "Patrick Dufour, astrophysicist",
+   "vo": "Before dying, the inner star should have swollen and swallowed the red dwarf. It didn't, and the team has no clean explanation yet."}
+ ],
+ "end_vo": "Random... or relevant?"
+}
