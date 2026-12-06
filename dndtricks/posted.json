@@ -171,5 +171,27 @@
       "facebook": "6b1415eba0f36ef161e05532",
       "youtube": "6b1415eb13cbf22499f218c7"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "am",
+    "format": "list",
+    "hook": "SUNDAY STEALS: 4 deals under ₹700",
+    "slugs": [
+      "homedy-quilt-cover-double-bed-with-zipper-blanket-cover-rajai-cover-comforter-co-mwxpk75l",
+      "yamuna-mart-2-in-1-winter-cap-with-scarf-set-woolen-beanie-with-attached-neck-wr-mx0itygt",
+      "cello-modulock-pet-storage-container-for-kitchen-set-of-6-pcs-black-1000ml-x-2-6-mx19ud7b",
+      "nature-purify-mixed-nuts-1kg-almond-cashew-nuts-green-raisins-apricots-black-rai-mwxtk01z"
+    ],
+    "theme": "night",
+    "voice": "muskaan",
+    "lang": "en",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b150633b4760ec00e53165c",
+      "facebook": "6b150633b4760ec00e531686",
+      "youtube": "6b1506341c202fc1dc5f9794"
+    },
+    "note": "slugs last used 29 Nov (7 days ago); no unused deals newer than that"
   }
 ]
