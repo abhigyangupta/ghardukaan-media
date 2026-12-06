@@ -1,0 +1,98 @@
+{
+ "id": "gaia-closest-black-hole",
+ "pillar": "space",
+ "lang": "hinglish",
+ "format": "quiz",
+ "scenes": [
+  {
+   "type": "title",
+   "headline": [
+    "CLOSEST KNOWN",
+    "BLACK HOLE?"
+   ],
+   "accent": "GUESS KARO",
+   "glyph": "?",
+   "vo": "धरती के सबसे पास जो ब्लैक होल मिला है, वो कितनी दूर है? गेस करो।",
+   "sub": "Earth ke sabse paas jo black hole mila hai, woh kitni door hai? Guess karo."
+  },
+  {
+   "type": "card",
+   "headline": [
+    "KITNI DOOR?"
+   ],
+   "rows": [
+    [
+     "PICK ONE",
+     "A / B / C"
+    ],
+    [
+     "A",
+     "65 LIGHT-YEARS"
+    ],
+    [
+     "B",
+     "650 LIGHT-YEARS"
+    ],
+    [
+     "C",
+     "6,500 LIGHT-YEARS"
+    ]
+   ],
+   "vo": "ए, पैंसठ। बी, छह सौ पचास। सी, छह हज़ार पाँच सौ लाइट-ईयर्स। कमेंट में जवाब लिखो... तीन, दो, एक।",
+   "sub": "A: 65, B: 650, C: 6,500 light-years. Comment mein answer likho… 3, 2, 1."
+  },
+  {
+   "type": "stat",
+   "headline": [
+    "ANSWER: B"
+   ],
+   "value": "650",
+   "label": "light-years away",
+   "count": true,
+   "vo": "जवाब है बी, सिर्फ़ छह सौ पचास लाइट-ईयर्स। नाम है गाया बी एच इक्कीस, और एक व्हाइट ड्वार्फ इसके चक्कर लगाता है।",
+   "sub": "Answer hai B, sirf 650 light-years. Naam hai Gaia BH21, aur ek white dwarf iske chakkar lagata hai."
+  },
+  {
+   "type": "bars",
+   "headline": [
+    "OLD RECORD",
+    "VS NEW"
+   ],
+   "bars": [
+    [
+     "Gaia BH1 (old)",
+     1560,
+     "1,560 ly"
+    ],
+    [
+     "Gaia BH21 (new)",
+     650,
+     "650 ly"
+    ]
+   ],
+   "vo": "पिछला रिकॉर्ड, गाया बी एच वन, पंद्रह सौ साठ लाइट-ईयर्स दूर था।",
+   "sub": "Pichhla record, Gaia BH1, 1,560 light-years door tha."
+  },
+  {
+   "type": "card",
+   "headline": [
+    "23 NEW",
+    "HIDDEN ONES"
+   ],
+   "rows": [
+    [
+     "FOUND BY",
+     "STAR WOBBLE"
+    ],
+    [
+     "EACH",
+     "5X+ SUN'S MASS"
+    ]
+   ],
+   "vo": "यूरोप के गाया मिशन ने तारों की हल्की डगमगाहट से तेईस नए छुपे ब्लैक होल ढूंढे। ये उस दोस्त को भेजो जो कहता है स्पेस बोरिंग है।",
+   "sub": "Europe ke Gaia mission ne taaron ki halki wobble se 23 naye chhupe black holes dhoondhe. Ye us dost ko bhejo jo kehta hai space boring hai."
+  }
+ ],
+ "end_vo": "रैंडम... या रेलेवेंट?",
+ "end_sub": "Random… ya relevant?"
+}
