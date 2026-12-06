@@ -10,19 +10,35 @@ W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
 FD = '/home/claude/scratch/fonts/'
 P = '/home/claude/ghardukaan-media/seller-photos/glowkraftbysaumya/glowkraftbysaumya--'
-LOGO = '/home/claude/ghardukaan-media/generator/assets/wordmark.png'
+GD_ICON = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gd-icon.png')).convert('RGB')
+GK_LOGO = Image.open('/mnt/user-data/uploads/84e7d0dc-image.jpg').convert('RGB').crop((330, 30, 570, 215))
+
+def tile(src, size, radius):
+    t = src.resize(size, Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1.5, percent=80)).convert('RGBA')
+    m = Image.new('L', size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, size[0] - 1, size[1] - 1], radius, fill=255)
+    t.putalpha(m); return t
+def fade(im, a):
+    im = im.copy(); im.putalpha(im.getchannel('A').point(lambda p: int(p * a))); return im
 f = lambda n, s: ImageFont.truetype(FD + n, s)
 PINK, DEEP, INK, CREAM, TERRA = (236, 120, 150), (158, 40, 74), (40, 26, 30), (255, 246, 240), (158, 61, 0)
 
+from PIL import ImageEnhance
+U = '/mnt/user-data/uploads/'
+SRC = {'peony-rose-1': '59c759e9', 'peony-rose-2': '8fc5698e', 'lotus-candle': '84e7d0dc', 'rose-gel-glass': 'ac348639',
+       'petite-gift-box': '8494698b', 'festive-gift-box': 'a6e19ecb', 'floral-platter': 'f38788d8',
+       'mini-bubble-red-white': 'cc7ceaa1', 'mini-bubble-green-white': '8890996c', 'mini-bubble-christmas': 'ef7fe827'}
 def load(name, crop=None):
-    im = ImageOps.exif_transpose(Image.open(P + name + '.jpg')).convert('RGB')
-    return im.crop(crop) if crop else im
+    im = ImageOps.exif_transpose(Image.open(U + SRC[name] + '-image.jpg')).convert('RGB')
+    if crop: im = im.crop(crop)
+    im = ImageEnhance.Color(im).enhance(1.08); im = ImageEnhance.Contrast(im).enhance(1.04)
+    return im
+COVER = {'peony1', 'peony2', 'platter', 'gel', 'mini_rw', 'mini_gw', 'mini_x', 'petite', 'festive'}
 
 IM = {
-    'peony1': load('peony-rose-1', (0, 250, 1200, 1600)),
-    'peony2': load('peony-rose-2', (0, 200, 1200, 1600)),
+    'peony1': load('peony-rose-1'),
+    'peony2': load('peony-rose-2'),
     'platter': load('floral-platter'),
-    'gel': load('rose-gel-glass', (0, 150, 1200, 1600)),
+    'gel': load('rose-gel-glass'),
     'lotus': load('lotus-candle', (0, 520, 900, 1320)),
     'mini_rw': load('mini-bubble-red-white'),
     'mini_gw': load('mini-bubble-green-white'),
@@ -34,6 +50,13 @@ _bg = {}
 def frame_of(key, t, zoom_dir=1):
     """Photo filling a 1080x1920 frame: blurred cover behind, photo fit-to-width, slow zoom."""
     im = IM[key]
+    if key in COVER:
+        z = 1.0 + 0.07 * (t if zoom_dir > 0 else 1 - t)
+        tw, th = int(W * z), int(H * z)
+        ph = ImageOps.fit(im, (tw, th), Image.LANCZOS, centering=(0.5, 0.45))
+        ph = ph.crop(((tw - W) // 2, (th - H) // 2, (tw - W) // 2 + W, (th - H) // 2 + H))
+        ph = ph.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+        return ph.convert('RGBA')
     if key not in _bg:
         _bg[key] = ImageOps.fit(im, (W // 4, H // 4)).filter(ImageFilter.GaussianBlur(12)).resize((W, H))
     base = _bg[key].copy()
@@ -91,11 +114,16 @@ def pill(img, s, y, a=1.0, bg=DEEP, fg=(255, 255, 255), size=40):
     dtext(d, (W / 2, y), s, f('pj800.ttf', int(size * sc)), fg + (int(255 * a),))
     img.alpha_composite(lay)
 
+_TB = None
 def topbar(img):
-    lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    d.rounded_rectangle([170, 70, 910, 150], 40, fill=(255, 255, 255, 230))
-    d.text((W / 2, 110), 'GharDukaan  ×  Glowkraft by Saumya', font=f('pj700.ttf', 34), fill=INK + (255,), anchor='mm')
-    img.alpha_composite(lay)
+    global _TB
+    if _TB is None:
+        _TB = Image.new('RGBA', (W, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(_TB)
+        d.rounded_rectangle([250, 50, 830, 230], 40, fill=(255, 255, 255, 235))
+        _TB.alpha_composite(tile(GD_ICON, (150, 150), 28), (285, 65))
+        d.text((W / 2 - 5, 140), '×', font=f('pj700.ttf', 56), fill=(120, 80, 90, 255), anchor='mm')
+        _TB.alpha_composite(tile(GK_LOGO, (200, 154), 28), (595, 63))
+    img.alpha_composite(_TB, (0, 30))
 
 # ---------- timeline from voice lines ----------
 VO = [os.path.join(HERE, f'l{i}.mp3') for i in range(1, 8)]
@@ -123,10 +151,11 @@ def scene(i, lt, L):
         topbar(img)
         lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
         a = ease(lt / 0.5)
-        d.rounded_rectangle([90, 1330, 990, 1700], 40, fill=CREAM + (int(245 * a),))
-        d.text((W / 2, 1400), 'MEET SAUMYA  ·  GHAZIABAD', font=f('pj700.ttf', 34), fill=(120, 80, 90, int(255 * a)), anchor='mm')
-        d.text((W / 2, 1520), 'Glowkraft', font=GV, fill=DEEP + (int(255 * a),), anchor='mm')
-        d.text((W / 2, 1640), 'Handmade soy wax candles', font=B, fill=INK + (int(255 * a),), anchor='mm')
+        d.rounded_rectangle([90, 1310, 990, 1720], 40, fill=CREAM + (int(245 * a),))
+        d.text((W / 2, 1375), 'MEET SAUMYA  ·  GHAZIABAD', font=f('pj700.ttf', 34), fill=(120, 80, 90, int(255 * a)), anchor='mm')
+        img.alpha_composite(lay); lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        img.alpha_composite(fade(tile(GK_LOGO, (240, 185), 24), a), (420, 1428))
+        d.text((W / 2, 1665), 'Handmade soy wax candles', font=B, fill=INK + (int(255 * a),), anchor='mm')
         img.alpha_composite(lay)
     elif i == 2:
         img = frame_of('peony1' if u < 0.5 else 'peony2', (u * 2) % 1)
@@ -163,28 +192,26 @@ def scene(i, lt, L):
             m = Image.new('L', th.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, 299, 379], 28, fill=int(255 * a))
             img.paste(th, (60 + j * 330, 300 + int((1 - a) * 50)), m)
         lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-        d.text((W / 2, 860), 'Glowkraft', font=f('gv.ttf', 150), fill=DEEP + (int(255 * a),), anchor='mm')
-        d.text((W / 2, 980), 'BY SAUMYA', font=f('pj700.ttf', 38), fill=(120, 80, 90, int(255 * a)), anchor='mm')
+        img.alpha_composite(fade(tile(GK_LOGO, (480, 370), 36), a), (300, 735))
         b = ease((lt - 0.5) / 0.5)
-        d.rounded_rectangle([70, 1090, 1010, 1260], 40, fill=(255, 255, 255, int(250 * b)))
-        d.text((W / 2, 1140), 'Order online', font=f('pj700.ttf', 36), fill=(120, 80, 90, int(255 * b)), anchor='mm')
-        d.text((W / 2, 1205), 'glowkraftbysaumya.ghardukaan.shop', font=f('pj800.ttf', 44), fill=DEEP + (int(255 * b),), anchor='mm')
-        d.text((W / 2, 1330), 'Link in caption', font=f('pj700.ttf', 40), fill=INK + (int(255 * b),), anchor='mm')
+        d.rounded_rectangle([70, 1150, 1010, 1320], 40, fill=(255, 255, 255, int(250 * b)))
+        d.text((W / 2, 1200), 'Order online', font=f('pj700.ttf', 36), fill=(120, 80, 90, int(255 * b)), anchor='mm')
+        d.text((W / 2, 1265), 'glowkraftbysaumya.ghardukaan.shop', font=f('pj800.ttf', 44), fill=DEEP + (int(255 * b),), anchor='mm')
+        d.text((W / 2, 1375), 'Link in caption', font=f('pj700.ttf', 40), fill=INK + (int(255 * b),), anchor='mm')
         img.alpha_composite(lay)
         c = ease((lt - 1.2) / 0.5)
         if c > 0:
-            logo = Image.open(LOGO).convert('RGBA'); logo.thumbnail((420, 140))
-            lg = logo.copy(); lg.putalpha(lg.getchannel('A').point(lambda p: int(p * c)))
-            img.alpha_composite(lg, ((W - lg.width) // 2, 1560))
+            img.alpha_composite(fade(tile(GD_ICON, (170, 170), 32), c), (290, 1450))
             d2 = ImageDraw.Draw(img)
-            d2.text((W / 2, 1560 + lg.height + 50), 'Apni Dukaan, Ab Online!', font=f('pj700.ttf', 38), fill=TERRA + (int(255 * c),), anchor='mm')
+            d2.text((490, 1505), 'GharDukaan', font=f('pj800.ttf', 60), fill=TERRA + (int(255 * c),), anchor='lm')
+            d2.text((490, 1580), 'Apni Dukaan, Ab Online!', font=f('pj700.ttf', 34), fill=(120, 80, 90, int(255 * c)), anchor='lm')
     return img
 
 def render(out_mp4):
     tmp = os.path.join(HERE, 'frames'); os.makedirs(tmp, exist_ok=True)
     N = int(TOTAL * FPS)
     proc = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', os.path.join(HERE, 'video.mp4')], stdin=subprocess.PIPE)
+                             '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', os.path.join(HERE, 'video.mp4')], stdin=subprocess.PIPE)
     prev, fade = None, 6
     for n in range(N):
         t = n / FPS
@@ -197,13 +224,13 @@ def render(out_mp4):
     filt, inputs = [], []
     for k, v in enumerate(VO):
         inputs += ['-i', v]
-        filt.append(f'[{k}:a]adelay={int(starts[k]*1000)}|{int(starts[k]*1000)},aresample=44100[v{k}]')
-    make_music(os.path.join(HERE, 'music.wav'), TOTAL, cues=[s for s in starts[1:]], seed=11, bpm=104)
+        filt.append(f'[{k}:a]aresample=44100,highpass=f=70,loudnorm=I=-16:TP=-2:LRA=7,aresample=44100,apad=pad_dur=0.3,adelay={int(starts[k]*1000)}|{int(starts[k]*1000)}[v{k}]')
+    make_music(os.path.join(HERE, 'music.wav'), TOTAL, cues=[s for s in starts[1:-1]], seed=11, bpm=104)
     inputs += ['-i', os.path.join(HERE, 'music.wav'), '-i', os.path.join(HERE, 'video.mp4')]
     mix = ''.join(f'[v{k}]' for k in range(7))
-    filt.append(f'{mix}amix=inputs=7:normalize=0,highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=7[vo]')
-    filt.append(f'[7:a]volume=0.22,afade=t=out:st={TOTAL-1.2}:d=1.2[mu]')
-    filt.append('[vo][mu]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.95[a]')
+    filt.append(f'{mix}amix=inputs=7:normalize=0[vo]')
+    filt.append(f'[7:a]volume=0.16,afade=t=out:st={TOTAL-1.2}:d=1.2[mu]')
+    filt.append('[vo][mu]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.89:attack=5:release=80[a]')
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', *inputs, '-filter_complex', ';'.join(filt), '-map', '8:v', '-map', '[a]',
                     '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', f'{TOTAL:.2f}', '-movflags', '+faststart', out_mp4], check=True)
 
