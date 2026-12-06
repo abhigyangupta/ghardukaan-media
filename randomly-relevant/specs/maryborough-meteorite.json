@@ -1,0 +1,25 @@
+{
+  "id": "maryborough-meteorite",
+  "pillar": "science",
+  "lang": "hi",
+  "format": "story",
+  "scenes": [
+    {"type": "title", "headline": ["SONA SAMJHA..."], "accent": "NIKLA METEORITE", "glyph": "?",
+     "vo": "एक आदमी ने सोचा उसे सोना मिला है... पर ये पत्थर अंतरिक्ष से आया था।",
+     "sub": "Ek aadmi ne socha use sona mila hai... par ye pathar antriksh se aaya tha."},
+    {"type": "timeline", "headline": ["AUSTRALIA, 2015"], "nodes": [["2015", "pathar mila"], ["SAALON TAK", "todne ki koshish"], ["MUSEUM", "sach pata chala"]],
+     "vo": "ये दो हज़ार पंद्रह की कहानी है। ऑस्ट्रेलिया में सोना ढूंढते हुए एक आदमी को सत्रह किलो का भारी लाल पत्थर मिला।",
+     "sub": "Ye 2015 ki kahani hai. Australia mein sona dhoondhte hue ek aadmi ko 17 kg ka bhaari laal pathar mila."},
+    {"type": "card", "headline": ["TOOTA HI NAHI"], "rows": [["ROCK SAW", "FAIL"], ["GRINDER, DRILL", "FAIL"], ["ACID, HATHODA", "FAIL"]],
+     "vo": "आरी, ग्राइंडर, ड्रिल, एसिड, यहाँ तक कि हथौड़ा भी... पत्थर टूटा ही नहीं।",
+     "sub": "Aari, grinder, drill, acid, yahan tak ki hathoda bhi... pathar toota hi nahi."},
+    {"type": "stat", "headline": ["MUSEUM NE BATAYA"], "value": "4.6 BILLION", "label": "saal purana meteorite", "count": false,
+     "vo": "सालों बाद म्यूज़ियम ने बताया: ये करीब चार सौ साठ करोड़ साल पुराना उल्कापिंड है, शायद मंगल और बृहस्पति के बीच से आया।",
+     "sub": "Saalon baad museum ne bataya: ye kareeb 4.6 billion saal purana meteorite hai, shayad Mars aur Jupiter ke beech se aaya."},
+    {"type": "compare", "headline": ["SONE SE BHI RARE"], "left": ["SONE KE TUKDE", "hazaaron mile"], "right": ["METEORITE", "sirf 17th"],
+     "vo": "विक्टोरिया राज्य में हज़ारों सोने के टुकड़े मिले हैं, पर ये सिर्फ़ सत्रहवाँ उल्कापिंड है। ये उस दोस्त को भेजो जो हर चमकता पत्थर उठा लेता है।",
+     "sub": "Victoria state mein hazaaron sone ke tukde mile hain, par ye sirf 17th meteorite hai. Ye us dost ko bhejo jo har chamakta pathar utha leta hai."}
+  ],
+  "end_vo": "रैंडम... या रेलेवेंट?",
+  "end_sub": "Random… ya relevant?"
+}
