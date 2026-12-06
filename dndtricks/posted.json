@@ -193,5 +193,25 @@
       "youtube": "6b1506341c202fc1dc5f9794"
     },
     "note": "slugs last used 29 Nov (7 days ago); no unused deals newer than that"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "pm",
+    "format": "guess",
+    "hook": "QUIZ TIME: Can you guess these 3 prices?",
+    "slugs": [
+      "boroplus-frommaa-gentle-baby-shampoo-200-ml-with-mamra-almonds-kashmiri-kesar-an-mx0ksu8z",
+      "protoner-cricket-tennis-bat-mww34bvu",
+      "parachute-advansed-protein-shampoo-with-coconut-milk-rosemary-up-to-96-hair-fall-mwzwpks7"
+    ],
+    "theme": "berry",
+    "voice": "raunak",
+    "lang": "en",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b1568ce917a597febc908be",
+      "facebook": "6b1568ce8f3fff7d72fa83e5",
+      "youtube": "6b1568cf8f3fff7d72fa843d"
+    }
   }
 ]
