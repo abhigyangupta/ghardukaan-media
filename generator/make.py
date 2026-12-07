@@ -68,7 +68,7 @@ def build(t, date, preview=False):
     lines = [s['vo'] for s in t['scenes']] + [OUTRO['vo']]
     # A quiz question gets 3.2 s of silence after it for the on-screen 3-2-1 countdown.
     pauses = [3.2 if s.get('kind') == 'quiz' and not s.get('reveal') else 0 for s in t['scenes']] + [0]
-    vo = os.path.join(work, 'vo.wav'); marks, total = make_voiceover(lines, vo, pauses, voice=t.get('voice'), lang=t.get('lang', 'hi'))
+    vo = os.path.join(work, 'vo.wav'); marks, total = make_voiceover(lines, vo, pauses, voice=os.environ.get('GHARDUKAAN_VOICE', 'tara'), lang=t.get('lang', 'hi'))
     silent = os.path.join(work, 'video.mp4'); engine = 'v2'
     times = [round((m['start'] + m['end']) / 2 + 0.6, 2) for m in marks]
     # v2 = animated presenter (v2/engine.py). Falls back to the old Pillow renderer if it cannot run.

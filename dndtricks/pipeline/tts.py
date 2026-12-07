@@ -1,6 +1,7 @@
 """DNDTricks voice-over.
 
 Primary: AI Awaaz voice "Muskaan" (platform:5309, Indian-English female), chosen by the owner on 2026-11-29.
+Model v2 (AI Awaaz Studio): VO lines may start with an emotion tag like [excited]; Kokoro strips tags.
 Used when the AIAWAAZ_KEY environment variable holds an AI Awaaz API key; each line costs its length in
 AI Awaaz plan characters. The client lives in ../../generator/voice.py (shared with GharDukaan reels).
 
@@ -35,12 +36,11 @@ def _aiawaaz(text, out):
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "generator"))
         from voice import _AiAwaaz
         _aw = _AiAwaaz(os.environ["AIAWAAZ_KEY"].strip()); _aw.start()
-        # The DNDTricks AI Awaaz plan allows only model v1 (AI Awaaz Fast); the API defaults to v2,
-        # which it refuses. Ask for v1 on every generate_speech call (override with AIAWAAZ_MODEL).
+        # Model v2 (AI Awaaz Studio, emotion tags) on the Clone Pro plan; override with AIAWAAZ_MODEL.
         _rpc0 = _aw._rpc
         def _rpc_model(method, params, _r=_rpc0):
             if method == "tools/call" and params.get("name") == "generate_speech":
-                params["arguments"].setdefault("model", os.environ.get("AIAWAAZ_MODEL", "v1"))
+                params["arguments"].setdefault("model", os.environ.get("AIAWAAZ_MODEL", "v2"))
             return _r(method, params)
         _aw._rpc = _rpc_model
     mp3 = out[:-4] + ".mp3"
@@ -52,6 +52,8 @@ def _aiawaaz(text, out):
 
 def _kokoro(text, out, voice="af_heart", speed=1.08):
     global _k
+    import re
+    text = re.sub(r"\s+", " ", re.sub(r"\[[a-zA-Z ]{2,20}\]|<break[^>]*/>", " ", text)).strip()  # v2 tags
     from kokoro_onnx import Kokoro
     if _k is None:
         if not os.path.exists(NPZ):

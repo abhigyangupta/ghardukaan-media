@@ -1,9 +1,13 @@
 """Hindi voice-over + studio polish via ffmpeg.
 
-Primary voice: AI Awaaz (app.aiawaaz.io), voice "Neha" (platform:5282), chosen by the owner on 2026-11-29.
+Primary voice: AI Awaaz (app.aiawaaz.io), model v2 (AI Awaaz Studio, emotion tags + pauses). GharDukaan voice:
+"Tara" (AIA-93NF-GQ4P-2MWM, Hindi reels explainer), chosen by the owner on 2026-12-07 (was Neha).
+Lines may carry v2 emotion tags like [excited] / [warm] and pauses like <break time="0.5s"/>; tags are not
+charged, and they are stripped for the Kokoro fallback.
 It is used when the AIAWAAZ_KEY environment variable holds an AI Awaaz API key (create one at
-app.aiawaaz.io -> Connect your AI tool). Each line costs its length in plan characters (Starter plan:
-30,000/month), so lines are cached by text in .cache/aiawaaz/ and a re-render never pays twice.
+app.aiawaaz.io -> Connect your AI tool). Each line costs its length in plan characters (Clone Pro plan:
+150,000/month, models v1/v2/v3), so lines are cached by voice+model+text in .cache/aiawaaz/ and a re-render
+never pays twice.
 
 Fallback: Kokoro hf_alpha (offline ONNX) when no key is set or AI Awaaz fails for any line, so a daily
 run never breaks. The whole video then uses Kokoro, never a mix of two voices.
@@ -17,10 +21,12 @@ VOICE, SPEED, SR = 'hf_alpha', 1.0, 24000
 LEAD, GAP = 0.35, 0.3
 
 AIAWAAZ_URL = 'https://app.aiawaaz.io/api/mcp'
-AIAWAAZ_VOICE = os.environ.get('AIAWAAZ_VOICE', 'platform:5282')  # Neha (default)
-# Indian AI Awaaz voices to vary between reels (topic field "voice"). GharDukaan uses only the female
-# voices because the presenter character is a woman; raunak (male) is here for DNDTricks.
-VOICES = {'neha': 'platform:5282', 'muskaan': 'platform:5309', 'raunak': 'platform:5306'}
+AIAWAAZ_VOICE = os.environ.get('AIAWAAZ_VOICE', 'AIA-93NF-GQ4P-2MWM')  # Tara (GharDukaan default)
+AIAWAAZ_MODEL = os.environ.get('AIAWAAZ_MODEL', 'v2')  # v2 = AI Awaaz Studio (emotion tags)
+# Indian AI Awaaz voices. GharDukaan always uses Tara (owner's choice, 2026-12-07); the others are for DNDTricks.
+VOICES = {'tara': 'AIA-93NF-GQ4P-2MWM', 'neha': 'platform:5282', 'muskaan': 'platform:5309',
+          'raunak': 'platform:5306'}
+TAGS = re.compile(r'\[[a-zA-Z ]{2,20}\]|<break[^>]*/>')  # v2 emotion tags and pauses
 LAST_ENGINE = None  # 'aiawaaz' or 'kokoro', set by make_voiceover
 
 # Pronunciation fixes applied to every line before synthesis (needed for Kokoro).
@@ -79,8 +85,7 @@ class _AiAwaaz:
     def speak(self, text, mp3, voice=None, title='GharDukaan reel', speed=None):
         args = {'text': text, 'voice': voice or AIAWAAZ_VOICE, 'title': title}
         if speed: args['speed'] = speed
-        # The Starter plan allows only model v1 (AI Awaaz Fast); the API defaults to v2 and refuses it.
-        args['model'] = os.environ.get('AIAWAAZ_MODEL', 'v1')
+        args['model'] = AIAWAAZ_MODEL  # v2 Studio by default (Clone Pro plan allows v1/v2/v3)
         res = self._rpc('tools/call', {'name': 'generate_speech', 'arguments': args})
         txt = ' '.join(c.get('text', '') for c in res.get('content', []))
         if res.get('isError'): raise RuntimeError('AI Awaaz: ' + txt[:200])
@@ -96,7 +101,7 @@ def _aiawaaz_lines(lines, key, voice=None):
     cli, out = None, []
     for line in lines:
         text = _clean(line, AW_FIXES).strip()
-        h = hashlib.sha1(((voice or AIAWAAZ_VOICE) + '|' + text).encode()).hexdigest()[:16]
+        h = hashlib.sha1(((voice or AIAWAAZ_VOICE) + '|' + AIAWAAZ_MODEL + '|' + text).encode()).hexdigest()[:16]
         mp3 = os.path.join(d, h + '.mp3')
         if not os.path.exists(mp3) or os.path.getsize(mp3) < 1000:
             if cli is None: cli = _AiAwaaz(key); cli.start()
@@ -111,6 +116,7 @@ def _aiawaaz_lines(lines, key, voice=None):
 def _kokoro_lines(lines, lang='hi'):
     from kokoro_onnx import Kokoro
     k = Kokoro(os.path.join(CACHE, 'kokoro-v1.0.onnx'), os.path.join(CACHE, 'voices-v1.0.bin'))
+    lines = [re.sub(r'\s+', ' ', TAGS.sub(' ', line)).strip() for line in lines]
     if lang == 'en':
         return [k.create(line, voice='af_heart', speed=1.05, lang='en-us')[0].astype(np.float32) for line in lines]
     return [k.create(_clean(line), voice=VOICE, speed=SPEED, lang='hi')[0].astype(np.float32) for line in lines]
@@ -119,7 +125,7 @@ def _kokoro_lines(lines, lang='hi'):
 def make_voiceover(lines, out_wav, pauses=None, voice=None, lang='hi'):
     """Synthesize lines in order; returns marks [{start,end}] in seconds and total length.
     pauses: optional extra silence (seconds) after each line, e.g. for a quiz countdown.
-    voice: a VOICES name (neha/muskaan/raunak) or an AI Awaaz voice id; lang: 'hi' (Devanagari) or 'en'.
+    voice: a VOICES name (tara/neha/muskaan/raunak) or an AI Awaaz voice id; lang: 'hi' (Devanagari) or 'en'.
     Sets voice.LAST_ENGINE to 'aiawaaz' or 'kokoro'."""
     global LAST_ENGINE
     pauses = pauses or [0] * len(lines)

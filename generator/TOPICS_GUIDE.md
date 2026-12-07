@@ -56,9 +56,12 @@ New scene kinds:
 - List items appear one by one while the line is spoken, so order them the way the voice says them.
 
 ## Voice and language (vary them too)
-Voices come from AI Awaaz (`voice.py`). Each topic may set:
-- `"voice"`: `"neha"` (default) or `"muskaan"`. Both are female, to match the female presenter character; never use
-  a male voice here. Alternate them so neighbouring topics differ, and prefer `"muskaan"` for `"en"` topics.
+Voices come from AI Awaaz (`voice.py`), model v2 (AI Awaaz Studio). Every GharDukaan reel uses the voice "Tara"
+(owner's choice, 2026-12-07), so a topic's `"voice"` field is ignored. Use v2's delivery tools in `vo` (only there,
+never in `cap`): start a line with ONE emotion tag where it fits — `[excited]` for hooks, `[warm]` for the offer,
+`[curious]` for questions, `[happy]` for the outro — and add `<break time="0.4s"/>` before a reveal or a quiz answer.
+At most one tag per line; most lines need none. Tags are not charged and are stripped for the Kokoro fallback.
+Each topic may set:
 - `"lang"`: `"hi"` (default) or `"en"`. Most reels stay Hindi. Make about 1 in every 4 topics `"en"`.
   For an `"en"` topic, `vo` is simple Indian English (no Devanagari), `cap`, `caption` and `yt_title` are English,
   and the outro and on-screen labels switch to English by themselves. Write the brand as "GharDukaan" and prices as words

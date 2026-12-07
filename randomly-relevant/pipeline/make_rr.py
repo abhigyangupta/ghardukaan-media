@@ -5,7 +5,7 @@ python3 make_rr.py spec.json out.mp4 --stills     (draws 2 frames per scene into
 python3 make_rr.py spec.json out.mp4 --audio-dir DIR   (use DIR/s1.mp3..sN.mp3 made beforehand, one per scene; the LAST
                                                         file must include end_vo. Make them with the AI Awaaz connector:
                                                         generate_speech with the voice_id + language that --print-vo
-                                                        shows for the spec's "lang", model v1, speed 1.05,
+                                                        shows for the spec's "lang", model v2, speed 1.05,
                                                         text = each line printed by --print-vo)
 python3 make_rr.py spec.json - --print-vo          (prints the exact VO line per scene, as JSON; voice settings go to stderr)
 
@@ -18,7 +18,7 @@ Languages ("lang", default "en"), from 6 Dec 2026:
   letters (Hinglish), because the fonts are Latin-only. The renderer refuses Devanagari on screen.
   Suggested ending: "end_vo": "रैंडम... या रेलेवेंट?", "end_sub": "Random… ya relevant?".
 
-Needs env AIAWAAZ_KEY for the voice (AI Awaaz "Suresh", Indian-English narrator, model v1). No fallback voice:
+Needs env AIAWAAZ_KEY for the voice (AI Awaaz "Suresh", Indian-English narrator, model v2 Studio). No fallback voice:
 if AI Awaaz fails the render stops (the brand voice must stay consistent).
 
 spec.json
@@ -373,7 +373,7 @@ def main():
     if DEVA.search(onscreen): raise SystemExit("Devanagari found in on-screen text/subtitles: write sub/end_sub/headlines in Roman letters")
     if "--print-vo" in sys.argv:
         v = LANGS[lang]
-        print(f"voice: {v[2]} voice_id {v[0]}, language {v[1]}, model v1, speed {SPEED}", file=sys.stderr)
+        print(f"voice: {v[2]} voice_id {v[0]}, language {v[1]}, model v2, speed {SPEED}", file=sys.stderr)
         print(json.dumps(lines, ensure_ascii=False, indent=1)); return
     print("VO characters:", sum(len(l) for l in lines))
     ad = sys.argv[sys.argv.index("--audio-dir") + 1] if "--audio-dir" in sys.argv else None
