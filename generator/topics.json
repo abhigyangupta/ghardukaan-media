@@ -2437,120 +2437,86 @@
     "voice": "neha"
   },
   {
-    "id": "new-year-offer",
-    "format": "tips",
-    "theme": "light",
-    "yt_title": "New Year pe offer kaise do (bina ghaata)",
-    "caption": "Naya saal = naye customer ka mauka! 🎉\n\n• 2-3 cheezon ka combo banao\n• Offer ki aakhri tareekh likho\n• WhatsApp status pe roz dikhao\n\nSave karo aur abhi se plan karo!",
-    "hashtags": "#GharDukaan #NewYearOffer #HomeBusiness #FestiveSale #SmallBusinessIndia #SellerTips",
+    "id": "order-cancel-skit",
+    "format": "skit",
+    "theme": "teal",
+    "voice": "neha",
+    "yt_title": "Order bana, phir cancel? Ye 3 kaam pehle karo",
+    "caption": "Order bana liya, aur customer ne cancel kar diya? 😓\n\n• Cancel ki aakhri tareekh batao\n• Ek din pehle yaad dilao\n• Apni policy dukaan pe likho\n\nComment karo, aapke saath kabhi aisa hua hai?",
+    "hashtags": "#GharDukaan #OrderCancel #HomeBusiness #HomeBaker #SmallBusinessIndia #SellerTips",
     "scenes": [
       {
-        "kind": "hook",
-        "big": [
-          "Naya saal",
-          "NAYE customer",
-          "ka mauka"
+        "kind": "chat",
+        "head": [
+          "Last minute",
+          "cancel!"
         ],
-        "vo": "नया साल नए ग्राहकों का मौका है। ऑफ़र दीजिए, पर बिना घाटे के।",
-        "cap": "Naya saal naye customers ka mauka hai. Offer do, par bina ghaate ke."
+        "who": "Customer",
+        "msgs": [
+          [
+            "c",
+            "Sorry, kal ka order cancel karna hai"
+          ],
+          [
+            "s",
+            "Par cake to ban chuka hai!"
+          ],
+          [
+            "c",
+            "Mujhe pata nahi tha, sorry"
+          ]
+        ],
+        "vo": "केक बन चुका था, और ग्राहक ने आख़िरी वक़्त पर ऑर्डर कैंसल कर दिया। नुकसान आपका।",
+        "cap": "Cake ban chuka tha, aur customer ne aakhri waqt pe order cancel kar diya. Nuksaan aapka."
       },
       {
         "kind": "list",
         "head": [
-          "New Year offer",
-          "3 tarike"
+          "Cancel se bachne",
+          "ke 3 tarike"
         ],
         "items": [
           [
             "1",
-            "Combo banao",
-            "2-3 cheezein saath"
+            "Cancel ki aakhri tareekh"
           ],
           [
             "2",
-            "Aakhri tareekh likho"
+            "Ek din pehle yaad dilao"
           ],
           [
             "3",
-            "Roz status pe dikhao"
+            "Policy dukaan pe likho"
           ]
         ],
-        "vo": "दो तीन चीज़ों का कॉम्बो बनाइए, ऑफ़र की आखिरी तारीख लिखिए, और रोज़ स्टेटस पर दिखाइए।",
-        "cap": "2-3 cheezon ka combo banao, offer ki aakhri tareekh likho, aur roz status pe dikhao."
+        "vo": "कैंसल की आख़िरी तारीख़ बताइए, एक दिन पहले याद दिलाइए, और अपनी पॉलिसी दुकान पर लिखिए।",
+        "cap": "Cancel ki aakhri tareekh batao, ek din pehle yaad dilao, aur apni policy dukaan pe likho."
       },
       {
-        "kind": "vs",
+        "kind": "chat",
         "head": [
-          "Ghaata",
-          "mat karo"
+          "Ab order",
+          "pakka"
         ],
-        "rows": [
+        "who": "Customer",
+        "msgs": [
           [
-            "Sab pe bhaari discount",
-            "Combo pe chhota offer"
+            "s",
+            "Kal ka order pakka hai na?"
           ],
           [
-            "Kabhi bhi khatam",
-            "Tareekh tay"
+            "c",
+            "Haan, shaam 5 baje le jaungi"
+          ],
+          [
+            "c",
+            "Policy padh li thi, thanks!"
           ]
         ],
-        "vo": "हर चीज़ पर भारी डिस्काउंट मत दीजिए। कॉम्बो पर छोटा ऑफ़र, और तारीख तय।",
-        "cap": "Har cheez pe bhaari discount mat do. Combo pe chhota offer, aur tareekh tay."
+        "vo": "पहले से सब साफ़ हो, तो ग्राहक भी वादा निभाता है, और नुकसान का डर कम हो जाता है।",
+        "cap": "Pehle se sab saaf ho, to customer bhi vaada nibhata hai, aur nuksaan ka darr kam ho jaata hai."
       }
-    ],
-    "voice": "muskaan"
-  },
-  {
-    "id": "online-dukaan-mehngi",
-    "format": "myth",
-    "theme": "leaf",
-    "yt_title": "Online dukaan banana mehnga hai? Myth ya Sach",
-    "caption": "\"Online dukaan banane mein to hazaaron lagte hain...\" Sach mein? 🤔\n\n• Dukaan Pro sirf ₹99 mahina\n• Pehle 30 din free, card nahi chahiye\n• Har bikri pe 0% commission\n\nYe video un dosto ko bhejo jo online bechna chahte hain!",
-    "hashtags": "#GharDukaan #MythVsFact #OnlineDukaan #HomeBusiness #SmallBusinessIndia #ApniDukaanApnePhoneSe",
-    "scenes": [
-      {
-        "kind": "myth",
-        "myth": "Online dukaan banane mein hazaaron rupaye lagte hain",
-        "fact": "Dukaan Pro sirf ₹99 mahina. Pehle 30 din free.",
-        "vo": "बहुत लोग सोचते हैं, ऑनलाइन दुकान बनाने में हज़ारों रुपये लगते हैं। ये गलत है! प्रो सिर्फ़ निन्यानवे रुपये महीना।",
-        "cap": "Online dukaan banane mein hazaaron lagte hain? Galat! Pro sirf ₹99 mahina."
-      },
-      {
-        "kind": "list",
-        "head": [
-          "Dukaan Pro mein",
-          "kya milta hai"
-        ],
-        "items": [
-          [
-            "1",
-            "Unlimited products"
-          ],
-          [
-            "2",
-            "Apna dukaan link"
-          ],
-          [
-            "%",
-            "0% commission"
-          ]
-        ],
-        "vo": "अनलिमिटेड प्रोडक्ट, अपना दुकान लिंक, और हर बिक्री पर ज़ीरो प्रतिशत कमीशन।",
-        "cap": "Unlimited products, apna dukaan link, aur har bikri pe 0% commission."
-      },
-      {
-        "kind": "stat",
-        "head": [
-          "Shuru karne ke liye",
-          "card chahiye?"
-        ],
-        "stat": "0",
-        "sub": "Pehle 30 din FREE",
-        "vo": "और शुरू करने के लिए कार्ड की ज़रूरत नहीं। पहले तीस दिन बिल्कुल फ़्री।",
-        "cap": "Aur shuru karne ke liye card ki zaroorat nahi. Pehle 30 din bilkul free."
-      }
-    ],
-    "voice": "neha"
+    ]
   },
   {
     "id": "free-trial-quiz",
@@ -2795,6 +2761,205 @@
       }
     ],
     "voice": "muskaan"
+  },
+  {
+    "id": "new-year-offer",
+    "format": "tips",
+    "theme": "light",
+    "yt_title": "New Year pe offer kaise do (bina ghaata)",
+    "caption": "Naya saal = naye customer ka mauka! 🎉\n\n• 2-3 cheezon ka combo banao\n• Offer ki aakhri tareekh likho\n• WhatsApp status pe roz dikhao\n\nSave karo aur abhi se plan karo!",
+    "hashtags": "#GharDukaan #NewYearOffer #HomeBusiness #FestiveSale #SmallBusinessIndia #SellerTips",
+    "scenes": [
+      {
+        "kind": "hook",
+        "big": [
+          "Naya saal",
+          "NAYE customer",
+          "ka mauka"
+        ],
+        "vo": "नया साल नए ग्राहकों का मौका है। ऑफ़र दीजिए, पर बिना घाटे के।",
+        "cap": "Naya saal naye customers ka mauka hai. Offer do, par bina ghaate ke."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "New Year offer",
+          "3 tarike"
+        ],
+        "items": [
+          [
+            "1",
+            "Combo banao",
+            "2-3 cheezein saath"
+          ],
+          [
+            "2",
+            "Aakhri tareekh likho"
+          ],
+          [
+            "3",
+            "Roz status pe dikhao"
+          ]
+        ],
+        "vo": "दो तीन चीज़ों का कॉम्बो बनाइए, ऑफ़र की आखिरी तारीख लिखिए, और रोज़ स्टेटस पर दिखाइए।",
+        "cap": "2-3 cheezon ka combo banao, offer ki aakhri tareekh likho, aur roz status pe dikhao."
+      },
+      {
+        "kind": "vs",
+        "head": [
+          "Ghaata",
+          "mat karo"
+        ],
+        "rows": [
+          [
+            "Sab pe bhaari discount",
+            "Combo pe chhota offer"
+          ],
+          [
+            "Kabhi bhi khatam",
+            "Tareekh tay"
+          ]
+        ],
+        "vo": "हर चीज़ पर भारी डिस्काउंट मत दीजिए। कॉम्बो पर छोटा ऑफ़र, और तारीख तय।",
+        "cap": "Har cheez pe bhaari discount mat do. Combo pe chhota offer, aur tareekh tay."
+      }
+    ],
+    "voice": "muskaan"
+  },
+  {
+    "id": "online-dukaan-mehngi",
+    "format": "myth",
+    "theme": "leaf",
+    "yt_title": "Online dukaan banana mehnga hai? Myth ya Sach",
+    "caption": "\"Online dukaan banane mein to hazaaron lagte hain...\" Sach mein? 🤔\n\n• Dukaan Pro sirf ₹99 mahina\n• Pehle 30 din free, card nahi chahiye\n• Har bikri pe 0% commission\n\nYe video un dosto ko bhejo jo online bechna chahte hain!",
+    "hashtags": "#GharDukaan #MythVsFact #OnlineDukaan #HomeBusiness #SmallBusinessIndia #ApniDukaanApnePhoneSe",
+    "scenes": [
+      {
+        "kind": "myth",
+        "myth": "Online dukaan banane mein hazaaron rupaye lagte hain",
+        "fact": "Dukaan Pro sirf ₹99 mahina. Pehle 30 din free.",
+        "vo": "बहुत लोग सोचते हैं, ऑनलाइन दुकान बनाने में हज़ारों रुपये लगते हैं। ये गलत है! प्रो सिर्फ़ निन्यानवे रुपये महीना।",
+        "cap": "Online dukaan banane mein hazaaron lagte hain? Galat! Pro sirf ₹99 mahina."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Dukaan Pro mein",
+          "kya milta hai"
+        ],
+        "items": [
+          [
+            "1",
+            "Unlimited products"
+          ],
+          [
+            "2",
+            "Apna dukaan link"
+          ],
+          [
+            "%",
+            "0% commission"
+          ]
+        ],
+        "vo": "अनलिमिटेड प्रोडक्ट, अपना दुकान लिंक, और हर बिक्री पर ज़ीरो प्रतिशत कमीशन।",
+        "cap": "Unlimited products, apna dukaan link, aur har bikri pe 0% commission."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Shuru karne ke liye",
+          "card chahiye?"
+        ],
+        "stat": "0",
+        "sub": "Pehle 30 din FREE",
+        "vo": "और शुरू करने के लिए कार्ड की ज़रूरत नहीं। पहले तीस दिन बिल्कुल फ़्री।",
+        "cap": "Aur shuru karne ke liye card ki zaroorat nahi. Pehle 30 din bilkul free."
+      }
+    ],
+    "voice": "neha"
+  },
+  {
+    "id": "price-bargain-skit-en",
+    "format": "skit",
+    "theme": "teal",
+    "voice": "muskaan",
+    "lang": "en",
+    "yt_title": "Customer wants a discount? Reply like this",
+    "caption": "Customer asking for a discount? 💬\n\n• Explain what goes into your product\n• Offer a combo, not a price cut\n• Keep one fixed price list\n\nComment: how do you handle bargaining?",
+    "hashtags": "#GharDukaan #PricingTips #HomeBusiness #SmallBusinessIndia #SellerTips #WhatsAppBusiness",
+    "scenes": [
+      {
+        "kind": "chat",
+        "head": [
+          "Can you",
+          "reduce it?"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "c",
+            "Can you make it 200 less?"
+          ],
+          [
+            "s",
+            "Okay... fine, take it"
+          ],
+          [
+            "c",
+            "Great! And free delivery too?"
+          ]
+        ],
+        "vo": "A customer asked for a discount, the seller gave in, and now she wants free delivery too.",
+        "cap": "A customer asked for a discount, the seller gave in, and now she wants free delivery too."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Instead of",
+          "a discount"
+        ],
+        "items": [
+          [
+            "1",
+            "Explain what goes into it"
+          ],
+          [
+            "2",
+            "Offer a combo, not a cut"
+          ],
+          [
+            "3",
+            "Keep one fixed price list"
+          ]
+        ],
+        "vo": "Explain what goes into your product, offer a combo instead of a price cut, and keep one fixed price list.",
+        "cap": "Explain what goes into your product, offer a combo instead of a price cut, and keep one fixed price list."
+      },
+      {
+        "kind": "chat",
+        "head": [
+          "Value",
+          "understood"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "s",
+            "Handmade, pure ghee, fresh batch"
+          ],
+          [
+            "c",
+            "Oh, that's why. Any combo?"
+          ],
+          [
+            "s",
+            "Add a second box at combo price"
+          ]
+        ],
+        "vo": "When the customer sees the value, the bargaining usually stops, and you keep your margin.",
+        "cap": "When the customer sees the value, the bargaining usually stops, and you keep your margin."
+      }
+    ]
   },
   {
     "id": "delivery-time-batao",
