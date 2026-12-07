@@ -1,0 +1,48 @@
+{
+ "id": "hanle-dark-sky",
+ "pillar": "india",
+ "lang": "hinglish",
+ "format": "quiz",
+ "scenes": [
+  {
+   "type": "title",
+   "headline": ["INDIA KA PEHLA", "DARK SKY RESERVE"],
+   "accent": "HANLE, LADAKH",
+   "glyph": "?",
+   "vo": "लद्दाख का एक गाँव, जहाँ रात को रोशनी कम रखने के नियम हैं।",
+   "sub": "Ladakh ka ek gaon, jahan raat ko roshni kam rakhne ke rules hain."
+  },
+  {
+   "type": "card",
+   "headline": ["HANLE DARK", "SKY RESERVE"],
+   "rows": [["BANA", "DEC 2022"], ["DAYRA", "~22 KM RADIUS"], ["RECORD", "INDIA KA PEHLA"]],
+   "vo": "ये है हानले डार्क स्काई रिज़र्व। दिसंबर दो हज़ार बाईस में बना, लगभग बाईस किलोमीटर के दायरे में, इंडिया का पहला।",
+   "sub": "Ye hai Hanle Dark Sky Reserve. Dec 2022 mein bana, lagbhag 22 km ke daayre mein, India ka pehla."
+  },
+  {
+   "type": "card",
+   "headline": ["GUESS KARO:", "HAR GHAR KO?"],
+   "rows": [["PICK ONE", "A / B / C"], ["A", "SOLAR LAMPS"], ["B", "MOTE PARDE"], ["C", "GENERATORS"]],
+   "vo": "रोशनी बाहर ना जाए, इसलिए हर घर को क्या मिला? ए, सोलर लैंप्स। बी, मोटे पर्दे। सी, जनरेटर्स। कमेंट में जवाब लिखो... तीन, दो, एक।",
+   "sub": "Roshni bahar na jaaye, isliye har ghar ko kya mila? A: solar lamps, B: mote parde, C: generators. Comment mein answer likho… 3, 2, 1."
+  },
+  {
+   "type": "card",
+   "headline": ["ANSWER: B"],
+   "rows": [["MOTE PARDE", "YES"], ["WARM BULBS", "YES"], ["LAMP SHADES", "YES"]],
+   "vo": "जवाब है बी! मोटे पर्दे, वॉर्म बल्ब्स और लैंप शेड्स, ताकि आसमान अँधेरा रहे।",
+   "sub": "Answer hai B! Mote parde, warm bulbs aur lamp shades, taaki aasmaan andhera rahe."
+  },
+  {
+   "type": "stat",
+   "headline": ["GAON KE", "ASTRO GUIDES"],
+   "value": "24",
+   "label": "astronomy ambassadors",
+   "count": true,
+   "vo": "और गाँव के चौबीस लोग अब एस्ट्रोनॉमी एम्बेसडर्स हैं, ज़्यादातर औरतें, हर एक के पास आठ इंच का टेलिस्कोप। ये उस दोस्त को भेजो जो तारे देखने का प्लान टालता है।",
+   "sub": "Aur gaon ke 24 log ab astronomy ambassadors hain, zyaadatar auratein, har ek ke paas 8-inch telescope. Ye us dost ko bhejo jo star-gazing ka plan taalta hai."
+  }
+ ],
+ "end_vo": "रैंडम... या रेलेवेंट?",
+ "end_sub": "Random… ya relevant?"
+}
