@@ -1,0 +1,24 @@
+{
+  "id": "hera-dart-crater",
+  "pillar": "space",
+  "lang": "en",
+  "format": "rapid",
+  "scenes": [
+    {"type": "title", "headline": ["NASA HIT AN", "ASTEROID IN 2022"], "accent": "NOW WE SEE THE DAMAGE", "glyph": "",
+     "vo": "NASA crashed a spacecraft into an asteroid in 2022. Europe's Hera probe just arrived to see the damage. Three wild finds.",
+     "sub": "NASA crashed a spacecraft into an asteroid in 2022. Europe's Hera probe just arrived to see the damage. 3 wild finds."},
+    {"type": "card", "headline": ["1. A STADIUM-", "SIZED CRATER"], "rows": [["ASTEROID", "~151 m wide"], ["CRATER", "stadium-sized"], ["SPANS", "its whole width"]],
+     "vo": "One: a crater the size of a sports stadium, across the asteroid's entire width.",
+     "sub": "1: a crater the size of a sports stadium, across the asteroid's entire width."},
+    {"type": "compare", "headline": ["2. IT'S NOW", "TUMBLING"], "left": ["BEFORE", "one face to its partner"], "right": ["NOW", "tumbling wildly"],
+     "vo": "Two: scientists thought it kept one face toward its partner. Now it's tumbling wildly.",
+     "sub": "2: scientists thought it kept one face toward its partner. Now it's tumbling wildly."},
+    {"type": "card", "headline": ["3. A SWARM OF", "BOULDERS"], "rows": [["HUBBLE, 2023", "37 boulders"], ["HERA, 2026", "hundreds"], ["EACH", "a few metres"]],
+     "vo": "Three: hundreds of boulders, a few metres each, now orbit the pair. Hubble had spotted thirty-seven.",
+     "sub": "3: hundreds of boulders, a few metres each, now orbit the pair. Hubble had spotted 37."},
+    {"type": "stat", "headline": ["ITS ORBIT", "GOT SHORTER BY"], "value": "33 MIN", "label": "the goal was 73 seconds",
+     "vo": "And its orbit now takes thirty-three minutes less. The goal was seventy-three seconds. Send this to your space-nerd friend.",
+     "sub": "And its orbit now takes 33 minutes less. The goal was 73 seconds. Send this to your space-nerd friend."}
+  ],
+  "end_vo": "Random... or relevant?"
+}
