@@ -213,5 +213,24 @@
       "facebook": "6b1568ce8f3fff7d72fa83e5",
       "youtube": "6b1568cf8f3fff7d72fa843d"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "am",
+    "format": "spotlight",
+    "hook": "DEAL OF THE DAY: Steel lunch box just ₹427",
+    "slugs": [
+      "grab-fast-milton-steel-smart-lunch-box-mx2w3vjz"
+    ],
+    "theme": "teal",
+    "voice": "muskaan",
+    "lang": "hi",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b16579185735df213a01371",
+      "facebook": "6b16579134ef1bbed70736de",
+      "youtube": "6b16579285735df213a0140a"
+    },
+    "note": "no new deals since 30 Nov; only 2 deals not used in last 7 days, so spotlight"
   }
 ]
