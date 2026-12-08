@@ -58,7 +58,11 @@ def font(p, s):
     return _fc[k]
 def ease(x): x = min(1, max(0, x)); return 1 - (1 - x) ** 3
 def back(x): x = min(1, max(0, x)); c = 1.9; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
-def rp(p): return p if (p.startswith('http') or os.path.isabs(p)) else os.path.join(REPO, p)
+def rp(p):
+    if p.startswith('http') or os.path.isabs(p): return p
+    if os.path.exists(p): return os.path.abspath(p)  # relative to the current folder
+    q = os.path.join(REPO, p)
+    return q if os.path.exists(q) else os.path.join(REPO, p.lstrip('./').replace('../', ''))
 def wav_len(p):
     with wave.open(p) as w: return w.getnframes() / w.getframerate()
 def load_wav(p):
