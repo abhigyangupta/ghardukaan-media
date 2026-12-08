@@ -1,0 +1,104 @@
+{
+ "id": "blue-sucker-130",
+ "pillar": "science",
+ "lang": "en",
+ "format": "quiz",
+ "scenes": [
+  {
+   "type": "title",
+   "headline": [
+    "BORN IN THE 1800s",
+    "STILL SWIMMING"
+   ],
+   "accent": "A FISH IN MONTANA",
+   "glyph": "?",
+   "vo": "Some fish in an American river today hatched in the late eighteen hundreds.",
+   "sub": "Some fish in an American river today hatched in the late 1800s."
+  },
+  {
+   "type": "card",
+   "headline": [
+    "MEET THE",
+    "BLUE SUCKER"
+   ],
+   "rows": [
+    [
+     "RIVER",
+     "UPPER MISSOURI"
+    ],
+    [
+     "STUDIED",
+     "~50 FISH"
+    ],
+    [
+     "OLD ESTIMATE",
+     "~40 YEARS"
+    ]
+   ],
+   "vo": "Meet the blue sucker, from Montana's Missouri River. The old estimate said it lives about forty years.",
+   "sub": "Meet the blue sucker, from Montana's Missouri River. The old estimate said it lives about 40 years."
+  },
+  {
+   "type": "card",
+   "headline": [
+    "GUESS:",
+    "THE OLDEST ONE?"
+   ],
+   "rows": [
+    [
+     "PICK ONE",
+     "A / B / C"
+    ],
+    [
+     "A",
+     "60 YEARS"
+    ],
+    [
+     "B",
+     "95 YEARS"
+    ],
+    [
+     "C",
+     "130 YEARS"
+    ]
+   ],
+   "vo": "So how old was the oldest? A, sixty. B, ninety-five. C, one hundred and thirty. Comment... three, two, one.",
+   "sub": "So how old was the oldest? A: 60, B: 95, C: 130. Comment… 3, 2, 1."
+  },
+  {
+   "type": "stat",
+   "headline": [
+    "ANSWER: C"
+   ],
+   "value": "130",
+   "label": "years old, the oldest",
+   "count": true,
+   "vo": "It's C. Up to one hundred and thirty years!",
+   "sub": "It's C. Up to 130 years!"
+  },
+  {
+   "type": "card",
+   "headline": [
+    "HOW THEY",
+    "KNOW"
+   ],
+   "rows": [
+    [
+     "EAR STONES",
+     "YEARLY RINGS"
+    ],
+    [
+     "CHECKED BY",
+     "BOMB CARBON"
+    ],
+    [
+     "OVER 90 YRS",
+     "60%+ OF FISH"
+    ]
+   ],
+   "vo": "Scientists counted yearly rings in their ear stones. Over sixty percent were older than ninety. Send this to the friend who says they're getting old.",
+   "sub": "Scientists counted yearly rings in their ear stones. Over 60% were older than 90. Send this to the friend who says they're getting old."
+  }
+ ],
+ "end_vo": "Random... or relevant?"
+}
