@@ -1,0 +1,171 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "beats": [
+  {
+   "vo": "[curious] मंगल पर एक फिंगरप्रिंट मिला है।",
+   "cap": "Mangal par ek *FINGERPRINT* mila hai",
+   "hero": "MARS PAR FINGERPRINT?",
+   "bg": {
+    "img": "fastcut/assets/mars/mars18.jpg",
+    "z": [
+     1.35,
+     1.1
+    ]
+   }
+  },
+  {
+   "vo": "पत्थरों से बना।",
+   "cap": "*Pattharon* se bana",
+   "bg": {
+    "img": "fastcut/assets/mars/mars19.jpg",
+    "z": [
+     1.0,
+     1.25
+    ]
+   }
+  },
+  {
+   "vo": "और साइंटिस्ट्स नहीं जानते, ये बना कैसे।",
+   "cap": "Aur scientists *nahi jaante* ye bana kaise",
+   "bg": {
+    "img": "fastcut/assets/mars/mars20.jpg",
+    "z": [
+     1.1,
+     1.3
+    ],
+    "pan": [
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "नासा के हाईराइज़ कैमरे ने इसे ऊपर से देखा,",
+   "cap": "NASA ke *HiRISE* camera ne ise upar se dekha",
+   "bg": {
+    "img": "fastcut/assets/mars/mars21.jpg",
+    "z": [
+     1.3,
+     1.05
+    ],
+    "pan": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "डेडेलिया प्लेनम में।",
+   "cap": "*Daedalia Planum* mein",
+   "hero": "DAEDALIA PLANUM",
+   "bg": {
+    "img": "fastcut/assets/mars/mars22.jpg",
+    "z": [
+     1.0,
+     1.2
+    ]
+   }
+  },
+  {
+   "vo": "चमकीले पत्थर, मुड़ी हुई कतारों में।",
+   "cap": "Chamkeele patthar, *mudi hui kataaron* mein",
+   "bg": {
+    "img": "fastcut/assets/mars/mars23.jpg",
+    "z": [
+     1.0,
+     1.3
+    ],
+    "pan": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "vo": "हर कतार के बीच पाँच से दस मीटर।",
+   "cap": "Har kataar ke beech *5–10 meter*",
+   "hero": "5–10 m",
+   "flash": true,
+   "bg": {
+    "img": "fastcut/assets/mars/mars24.jpg",
+    "z": [
+     1.25,
+     1.0
+    ]
+   }
+  },
+  {
+   "vo": "[excited] और मंगल पर ऐसा पैटर्न कहीं और नहीं दिखा।",
+   "cap": "Mars par aisa pattern *kahin aur nahi* dikha",
+   "bg": {
+    "img": "fastcut/assets/mars/mars18.jpg",
+    "z": [
+     1.0,
+     1.4
+    ],
+    "pan": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "vo": "वजह? शायद बार-बार जमना और पिघलना।",
+   "cap": "Wajah? Shayad baar-baar *jamna* aur *pighalna*",
+   "hero": "THEORY #1",
+   "bg": {
+    "img": "fastcut/assets/mars/mars25.jpg",
+    "z": [
+     1.0,
+     1.25
+    ]
+   }
+  },
+  {
+   "vo": "या मार्सक्वेक्स!",
+   "cap": "Ya *MARSQUAKES!*",
+   "hero": "THEORY #2",
+   "flash": true,
+   "shake": true,
+   "bg": {
+    "img": "fastcut/assets/mars/mars26.jpg",
+    "z": [
+     1.3,
+     1.1
+    ]
+   }
+  },
+  {
+   "vo": "पर पक्का कोई नहीं जानता।",
+   "cap": "Par *pakka* koi nahi jaanta",
+   "bg": {
+    "kinetic": "PAKKA?"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जिसे हर पहेली सुलझानी होती है।",
+   "cap": "Ye us dost ko bhejo jise har *paheli* suljhaani hoti hai",
+   "bg": {
+    "img": "fastcut/assets/mars/mars22.jpg",
+    "z": [
+     1.0,
+     1.15
+    ]
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "hero": "RANDOM… YA RELEVANT?",
+   "bg": {
+    "img": "fastcut/assets/mars/mars18.jpg",
+    "z": [
+     1.2,
+     1.3
+    ]
+   }
+  }
+ ]
+}

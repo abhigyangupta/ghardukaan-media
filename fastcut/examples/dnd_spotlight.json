@@ -1,0 +1,118 @@
+{
+ "brand": "dnd",
+ "voice": "platform:5306",
+ "speed": 1.1,
+ "beats": [
+  {
+   "vo": "[excited] One litre of A2 ghee...",
+   "cap": "*1 litre A2 ghee…*",
+   "bg": {
+    "z": [
+     1.9,
+     1.25
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "prod": "https://m.media-amazon.com/images/I/61BfHDX+xLL._SL1254_.jpg"
+   }
+  },
+  {
+   "vo": "for under a thousand rupees?",
+   "cap": "for *under ₹1000?*",
+   "hero": "UNDER ₹1000?",
+   "flash": true,
+   "bg": {
+    "z": [
+     1.0,
+     0.92
+    ],
+    "spin": true,
+    "prod": "https://m.media-amazon.com/images/I/61BfHDX+xLL._SL1254_.jpg"
+   }
+  },
+  {
+   "vo": "Angle Gold A2 Desi Buffalo Ghee.",
+   "cap": "*Angle Gold* A2 Desi Buffalo Ghee",
+   "bg": {
+    "z": [
+     2.3,
+     2.1
+    ],
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "tilt": -6,
+    "prod": "https://m.media-amazon.com/images/I/61BfHDX+xLL._SL1254_.jpg"
+   }
+  },
+  {
+   "vo": "M R P? Thirty-nine ninety-nine.",
+   "cap": "MRP? *₹3,999*",
+   "hero": "MRP ₹3,999",
+   "strike": true,
+   "bg": {
+    "z": [
+     0.8,
+     0.85
+    ],
+    "tilt": 8,
+    "prod": "https://m.media-amazon.com/images/I/61BfHDX+xLL._SL1254_.jpg"
+   }
+  },
+  {
+   "vo": "[excited] Today on Amazon... just nine seventy-eight!",
+   "cap": "Today on Amazon: just *₹978!*",
+   "hero": "₹978",
+   "flash": true,
+   "shake": true,
+   "cash": true,
+   "bg": {
+    "z": [
+     1.1,
+     0.9
+    ],
+    "prod": "https://m.media-amazon.com/images/I/61BfHDX+xLL._SL1254_.jpg"
+   }
+  },
+  {
+   "vo": "That's three thousand and twenty-one rupees saved.",
+   "cap": "That's *₹3,021* saved",
+   "hero": "76% OFF",
+   "bg": {
+    "z": [
+     0.85,
+     0.95
+    ],
+    "tilt": -5,
+    "prod": "https://m.media-amazon.com/images/I/61BfHDX+xLL._SL1254_.jpg"
+   }
+  },
+  {
+   "vo": "[happy] Tag the ghee lover in your family!",
+   "cap": "Tag the *ghee lover* in your family!",
+   "bg": {
+    "z": [
+     1.0,
+     1.2
+    ],
+    "prod": "https://m.media-amazon.com/images/I/61BfHDX+xLL._SL1254_.jpg"
+   }
+  },
+  {
+   "vo": "Grab it on D N D Tricks dot com.",
+   "cap": "",
+   "hero": "dndtricks.com",
+   "bg": {
+    "z": [
+     0.7,
+     0.75
+    ],
+    "prod": "https://m.media-amazon.com/images/I/61BfHDX+xLL._SL1254_.jpg"
+   }
+  }
+ ],
+ "credit": "Prices as on 8 Dec 2026 · may change"
+}
