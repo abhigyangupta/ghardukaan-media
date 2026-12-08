@@ -112,7 +112,14 @@ def fetch(url):
 
 def cutout(path):
     """Remove a plain white/near-white studio background. Returns RGBA or None if the photo isn't a clean packshot."""
-    import cv2
+    try:
+        import cv2
+    except ImportError:
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '--break-system-packages', 'opencv-python-headless'], capture_output=True)
+        try:
+            import cv2
+        except ImportError:
+            return None
     im = cv2.imread(path)
     if im is None: return None
     h, w = im.shape[:2]; mask = np.zeros((h + 2, w + 2), np.uint8)
