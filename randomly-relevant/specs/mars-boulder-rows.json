@@ -1,0 +1,49 @@
+{
+ "id": "mars-boulder-rows",
+ "pillar": "space",
+ "lang": "hi",
+ "format": "story",
+ "scenes": [
+  {
+   "type": "title",
+   "headline": ["MARS PAR", "FINGERPRINT?"],
+   "accent": "PATTHARON SE BANA",
+   "glyph": "?",
+   "vo": "मंगल की ज़मीन पर पत्थरों से बना एक फिंगरप्रिंट... और साइंटिस्ट्स नहीं जानते ये बना कैसे।",
+   "sub": "Mangal ki zameen par pattharon se bana ek fingerprint… aur scientists nahi jaante ye bana kaise."
+  },
+  {
+   "type": "card",
+   "headline": ["NASA KI", "TASVEER"],
+   "rows": [["KAMERA", "HiRISE, NASA MRO"], ["JAGAH", "DAEDALIA PLANUM"], ["ILAAKA", "~5 x 15 KM"]],
+   "vo": "ये तस्वीर नासा के हाईराइज़ कैमरे ने ली। जगह है डेडेलिया प्लेनम, लगभग पाँच गुणा पंद्रह किलोमीटर का इलाका।",
+   "sub": "Ye tasveer NASA ke HiRISE camera ne li. Jagah hai Daedalia Planum, lagbhag 5 x 15 km ka ilaaka."
+  },
+  {
+   "type": "stat",
+   "headline": ["KATAARON KE", "BEECH FAASLA"],
+   "value": "5–10 m",
+   "label": "between the rows",
+   "count": false,
+   "vo": "चमकीले पत्थर लंबी, मुड़ी हुई कतारों में लगे हैं, हर कतार के बीच पाँच से दस मीटर। और मंगल पर ऐसा पैटर्न कहीं और नहीं दिखा।",
+   "sub": "Chamkeele patthar lambi, mudi hui kataaron mein lage hain, har kataar ke beech 5 se 10 meter. Aur Mars par aisa pattern kahin aur nahi dikha."
+  },
+  {
+   "type": "compare",
+   "headline": ["DO THEORIES"],
+   "left": ["FREEZE-THAW", "jamna-pighalna"],
+   "right": ["MARSQUAKES", "zameen hili"],
+   "vo": "धरती पर बार-बार जमने और पिघलने से पत्थर ऐसे छँट जाते हैं। या शायद मार्सक्वेक्स ने ज़मीन हिलाई। पर पक्का कोई नहीं कह सकता।",
+   "sub": "Dharti par baar-baar jamne aur pighalne se patthar aise chhant jaate hain. Ya shayad marsquakes ne zameen hilayi. Par pakka koi nahi keh sakta."
+  },
+  {
+   "type": "timeline",
+   "headline": ["RAAZ ABHI", "BAAKI HAI"],
+   "nodes": [["2002", "saada maidan"], ["AUG 2024", "pattern dikha"], ["AAJ", "unsolved"]],
+   "vo": "पुरानी तस्वीरों में ये जगह सादी लगती थी। ये उस दोस्त को भेजो जिसे हर पहेली सुलझानी होती है।",
+   "sub": "Purani tasveeron mein ye jagah saadi lagti thi. Ye us dost ko bhejo jise har paheli suljhaani hoti hai."
+  }
+ ],
+ "end_vo": "रैंडम... या रेलेवेंट?",
+ "end_sub": "Random… ya relevant?"
+}
