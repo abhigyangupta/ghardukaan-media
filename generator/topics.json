@@ -2534,7 +2534,7 @@
           "Dukaan Premium"
         ],
         "ans": 0,
-        "vo": "चलो एक क्विज़! तीस दिन का फ़्री ट्रायल किस प्लान में मिलता है? प्रो या प्रीमियम? सोचिए!",
+        "vo": "[excited] चलो एक क्विज़! तीस दिन का फ़्री ट्रायल किस प्लान में मिलता है? प्रो या प्रीमियम? सोचिए!",
         "cap": "Quiz! 30 din ka free trial kis plan mein milta hai? Pro ya Premium? Socho!"
       },
       {
@@ -2547,7 +2547,7 @@
         ],
         "ans": 0,
         "why": "Pro ka trial 30 din free, card ki zaroorat nahi",
-        "vo": "सही जवाब, प्रो! प्रो प्लान पहले तीस दिन फ़्री, और कार्ड की ज़रूरत भी नहीं।",
+        "vo": "सही जवाब, <break time=\"0.4s\"/> प्रो! प्रो प्लान पहले तीस दिन फ़्री, और कार्ड की ज़रूरत भी नहीं।",
         "cap": "Sahi jawab, Pro! Pro plan pehle 30 din free, aur card ki zaroorat bhi nahi."
       },
       {
@@ -2559,7 +2559,7 @@
         "stat": "₹99",
         "sub": "har mahine",
         "note": "Ya ₹999 saal ka",
-        "vo": "ट्रायल के बाद प्रो सिर्फ़ निन्यानवे रुपये महीना, या नौ सौ निन्यानवे रुपये साल का।",
+        "vo": "[warm] ट्रायल के बाद प्रो सिर्फ़ निन्यानवे रुपये महीना, या नौ सौ निन्यानवे रुपये साल का।",
         "cap": "Trial ke baad Pro sirf ₹99 mahina, ya ₹999 saal ka."
       }
     ],
