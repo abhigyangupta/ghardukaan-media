@@ -269,5 +269,26 @@
       "facebook": "6b17a8b1e9a01f6c1caa087b",
       "youtube": "6b17a8b1ee2d0d48821be20b"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "pm",
+    "format": "list",
+    "hook": "4 deals UNDER ₹200",
+    "slugs": [
+      "dabur-herb-l-activated-charcoal-toothpaste-360g-120g-x3-pack-of-3-whitening-blac-mw0cfwda",
+      "the-derma-co-sali-cinamide-anti-acne-face-wash-with-2-salicylic-acid-2-niacinami-mv3ldgdd",
+      "parachute-advansed-coco-nourish-body-lotion-with-pure-coconut-milk-100-natural-d-mvdsd0b4",
+      "fiama-shower-gel-body-wash-blackcurrant-bearberry-750ml-moisturizing-body-wash-w-mvaok2w8"
+    ],
+    "voice": "muskaan",
+    "lang": "hi",
+    "style": "fastcut",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b180a8b82c10b8bada5b94d",
+      "facebook": "6b180a8c6c6615a05d7aab45",
+      "youtube": "6b180a8c4a6c874807e96150"
+    }
   }
 ]
