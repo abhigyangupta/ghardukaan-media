@@ -251,5 +251,23 @@
       "youtube": "6b16b9094389feb8550920c5"
     },
     "note": "spotlight repeated: only 1 eligible deal not used in last 7 days (new deals since 1 Dec have no MRP); slug last used 30 Nov"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "am",
+    "format": "spotlight",
+    "hook": "DEAL OF THE DAY: 1 litre A2 ghee just ₹978",
+    "slugs": [
+      "angle-gold-a2-desi-buffalo-ghee-1000ml-bilona-churned-a2-protein-rich-mx1d513l"
+    ],
+    "theme": "berry",
+    "voice": "raunak",
+    "lang": "en",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b17a8b0eec48920d0f2fccc",
+      "facebook": "6b17a8b1e9a01f6c1caa087b",
+      "youtube": "6b17a8b1ee2d0d48821be20b"
+    }
   }
 ]
