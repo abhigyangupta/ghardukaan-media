@@ -310,5 +310,26 @@
    "facebook": "6b18faade4418da6b9f564fd",
    "youtube": "6b18faade863bd92c5ff1571"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "pm",
+  "format": "list",
+  "hook": "KITCHEN DEALS UNDER ₹999",
+  "slugs": [
+   "bombay-kookware-stainless-steel-triply-kadai-26-cm-with-lid-2-5-litre-deep-cooki-mwuawvpn",
+   "borosil-27-cm-hard-anodized-flat-tawa-aluminium-grade-3003-glossy-exterior-matt--mwd46kfc",
+   "crystal-tripro-triply-stainless-steel-saucepan-with-lid-14-cm-induction-bottom-mwchwn4m",
+   "signoraware-shake-n-shake-bpa-free-plastic-bottle-500mlx2-setof2-black-mwpxserh"
+  ],
+  "voice": "raunak",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b195c259bb0b979dd0d7808",
+   "facebook": "6b195c269bb0b979dd0d7847",
+   "youtube": "6b195c26356f3c99d6fc26ac"
+  }
  }
 ]
