@@ -1,0 +1,21 @@
+{
+ "brand": "rr", "voice": "AIA-R4HQ-HV3J-XPQP", "speed": 1.05,
+ "lang": "hi", "format": "quiz", "pillar": "science",
+ "sources": ["https://www.sciencedaily.com/releases/2026/11/261130075010.htm", "http://dx.doi.org/10.1007/s10329-026-01297-6"],
+ "credit": "Source: Tel Aviv University, journal Primates (2026)",
+ "beats": [
+  {"vo": "[curious] बिजली की बाड़ से कैसे जीते गोरिल्ला?", "cap": "Bijli ki baad se kaise jeete *gorilla?*", "hero": "GORILLA vs FENCE?", "bg": {"kinetic": "FENCE"}},
+  {"vo": "दो गोरिल्ला बहनें, अमेलिया और लीशा।", "cap": "Do gorilla behnein, *Amelia* aur *Lisha*", "bg": {"kinetic": "SISTERS"}},
+  {"vo": "ऊपर पेड़ पर पत्ते।", "cap": "Upar ped par *patte*", "bg": {"kinetic": "UPAR"}},
+  {"vo": "पर तने के चारों ओर बिजली की बाड़।", "cap": "Par tane ke chaaron ore *bijli ki baad*", "flash": true, "bg": {"kinetic": "ZZZT"}},
+  {"vo": "गेस करो, उन्होंने क्या किया?", "cap": "*Guess karo*, unhone kya kiya?", "hero": "QUIZ", "bg": {"kinetic": "QUIZ?"}},
+  {"vo": "ए, डंडा। बी, पत्थर। सी, सीढ़ी।", "cap": "A) *Danda* B) *Patthar* C) *Seedhi*", "hero": "A / B / C?", "bg": {"kinetic": "A B C"}},
+  {"vo": "कमेंट में जवाब दो। तीन, दो, एक।", "cap": "Comment mein jawab do... *3, 2, 1*", "count": true, "bg": {"kinetic": "3 2 1"}},
+  {"vo": "[excited] <break time=\"0.4s\"/> सी! वो खुद सीढ़ी बन गईं।", "cap": "C! Wo *khud seedhi* ban gayin", "hero": "LIVING LADDER", "shake": true, "bg": {"kinetic": "SEEDHI"}},
+  {"vo": "लीशा पत्थर पर झुकी, अमेलिया उसकी पीठ पर चढ़ी,", "cap": "*Lisha* jhuki, *Amelia* uski peeth par chadhi", "bg": {"kinetic": "PEETH"}},
+  {"vo": "और करीब साढ़े चार मीटर ऊपर से डाल तोड़ ली।", "cap": "Aur karib *4.5 meter* upar se daal tod li", "hero": "4.5 m", "flash": true, "bg": {"kinetic": "4.5 M"}},
+  {"vo": "और ये किसी ने सिखाया नहीं था।", "cap": "Aur ye kisi ne *sikhaya nahi* tha", "bg": {"kinetic": "KHUD"}},
+  {"vo": "[warm] ये उस दोस्त को भेजो, जो हर मुश्किल में तुम्हारी सीढ़ी बनता है।", "cap": "Ye us dost ko bhejo jo har mushkil mein tumhari *seedhi* banta hai", "bg": {"kinetic": "DOST"}},
+  {"vo": "रैंडम... या रेलेवेंट?", "cap": "", "hero": "RANDOM… YA RELEVANT?", "bg": {"kinetic": "FENCE"}}
+ ]
+}
