@@ -1,0 +1,293 @@
+{
+ "brand": "gd",
+ "voice": "AIA-93NF-GQ4P-2MWM",
+ "speed": 1.05,
+ "beats": [
+  {
+   "vo": "[excited] पार्टी सीज़न में क्या बेचें?",
+   "cap": "Party season mein *kya bechein?*",
+   "hero": "PARTY SNACKS?",
+   "flash": true,
+   "bg": {
+    "clip": "tutorials/t3c_categories_new_product.mp4",
+    "t": 6.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      820,
+      760
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "दिसंबर में किटी पार्टी, ऑफ़िस पार्टी,",
+   "cap": "*December* mein *kitty party*, office party",
+   "bg": {
+    "clip": "tutorials/t2b_upi_qr_delivery.mp4",
+    "t": 12.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      900,
+      780
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "और घर की गेट-टुगेदर।",
+   "cap": "aur ghar ki *get-together*",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 16.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      570,
+      1100,
+      820
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "सबको अच्छे स्नैक्स चाहिए।",
+   "cap": "Sabko achhe *snacks* chahiye",
+   "bg": {
+    "clip": "tutorials/t3c_categories_new_product.mp4",
+    "t": 8.0,
+    "box": [
+     [
+      540,
+      960,
+      1000
+     ],
+     [
+      460,
+      1000,
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "नंबर एक: पार्टी स्नैक बॉक्स,",
+   "cap": "*1.* Party *snack box*",
+   "hero": "SNACK BOX",
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 2.0,
+    "box": [
+     [
+      540,
+      800,
+      900
+     ],
+     [
+      540,
+      580,
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "दस या बीस लोगों के लिए।",
+   "cap": "*10* ya *20* logon ke liye",
+   "hero": "10 ya 20 LOG",
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 26.0,
+    "box": [
+     [
+      540,
+      900,
+      900
+     ],
+     [
+      540,
+      720,
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "दो: मठरी और नमक पारे के जार,",
+   "cap": "*2.* Mathri aur *namak pare* ke jar",
+   "bg": {
+    "clip": "tutorials/t3c_categories_new_product.mp4",
+    "t": 2.0,
+    "box": [
+     [
+      540,
+      900,
+      900
+     ],
+     [
+      540,
+      720,
+      720
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "तीन: घर की चटनी और डिप,",
+   "cap": "*3.* Ghar ki *chutney* aur dip",
+   "bg": {
+    "clip": "tutorials/t3c_categories_new_product.mp4",
+    "t": 10.0,
+    "box": [
+     [
+      540,
+      960,
+      1000
+     ],
+     [
+      540,
+      1000,
+      720
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "चार: मिनी डेज़र्ट कप।",
+   "cap": "*4.* Mini *dessert cups*",
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 16.0,
+    "box": [
+     [
+      540,
+      960,
+      1000
+     ],
+     [
+      540,
+      900,
+      720
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "[warm] ज़रूरी टिप: साफ़ लिखो,",
+   "cap": "Zaroori tip: *saaf likho*",
+   "hero": "ZAROORI TIP",
+   "flash": true,
+   "bg": {
+    "clip": "tutorials/t3c_categories_new_product.mp4",
+    "t": 14.0,
+    "box": [
+     [
+      540,
+      960,
+      1000
+     ],
+     [
+      540,
+      1150,
+      720
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "कितने लोगों के लिए, ऑर्डर कितने दिन पहले,",
+   "cap": "Kitne log, order *kitne din pehle*",
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 17.0,
+    "box": [
+     [
+      540,
+      900,
+      900
+     ],
+     [
+      540,
+      1080,
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "और डिलीवरी का टाइम।",
+   "cap": "aur *delivery* ka time",
+   "bg": {
+    "clip": "tutorials/t2b_upi_qr_delivery.mp4",
+    "t": 24.0,
+    "box": [
+     [
+      540,
+      1200,
+      1000
+     ],
+     [
+      540,
+      1550,
+      760
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "ये उस दोस्त को भेजो जो घर से बिज़नेस करती है।",
+   "cap": "Us *dost* ko bhejo jo ghar se *business* karti hai",
+   "bg": {
+    "clip": "tutorials/t2b_upi_qr_delivery.mp4",
+    "t": 14.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      620,
+      800,
+      760
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "घरदुकान डॉट शॉप",
+   "cap": "",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 30.5,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      960,
+      1080
+     ]
+    ]
+   }
+  }
+ ]
+}
