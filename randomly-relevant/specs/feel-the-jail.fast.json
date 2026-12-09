@@ -1,0 +1,19 @@
+{
+ "brand": "rr", "voice": "AIA-R4HQ-HV3J-XPQP", "speed": 1.05,
+ "lang": "hinglish", "format": "story", "pillar": "india",
+ "sources": ["https://www.barandbench.com/news/be-a-prisoner-for-2k-a-day-hyderabad-jail-launches-prison-tourism-for-citizens", "https://telanganatoday.com/walk-into-a-prison-live-like-an-inmate-and-experience-jail-life-in-telangana"],
+ "beats": [
+  {"vo": "[curious] जेल जाने के लिए पैसे दोगे?", "cap": "Jail jaane ke liye *paise* doge?", "hero": "JAIL KA TICKET?", "bg": {"kinetic": "JAIL?"}},
+  {"vo": "हैदराबाद में ये सच है।", "cap": "Hyderabad mein ye *sach* hai", "bg": {"kinetic": "HYDERABAD"}},
+  {"vo": "चंचलगुड़ा जेल का फील द जेल प्रोग्राम।", "cap": "Chanchalguda jail ka *Feel the Jail* programme", "hero": "FEEL THE JAIL", "bg": {"kinetic": "SACH"}},
+  {"vo": "बारह घंटे के लिए, एक हज़ार रुपये।", "cap": "*12 ghante* ke liye *₹1,000*", "hero": "₹1,000 = 12 HRS", "flash": true, "bg": {"kinetic": "₹1000"}},
+  {"vo": "फ़ोन बाहर जमा।", "cap": "*Phone* bahar jama", "bg": {"kinetic": "NO PHONE"}},
+  {"vo": "पहनो जेल की यूनिफ़ॉर्म।", "cap": "Pehno jail ki *uniform*", "bg": {"kinetic": "UNIFORM"}},
+  {"vo": "खाओ वही खाना, जो कैदी खाते हैं।", "cap": "Khao wahi khaana jo *qaidi* khaate hain", "bg": {"kinetic": "THALI"}},
+  {"vo": "सुबह छह बजे से परेड, योगा, और काम।", "cap": "Subah *6 baje* se parade, yoga aur *kaam*", "hero": "6 AM", "bg": {"kinetic": "PARADE"}},
+  {"vo": "[excited] और ये आइडिया नया भी नहीं।", "cap": "Aur ye idea *naya bhi nahi*", "bg": {"kinetic": "PEHLE?"}},
+  {"vo": "संगारेड्डी की दो सौ बाईस साल पुरानी जेल, ये पहले कर चुकी है।", "cap": "Sangareddy ki *222 saal* purani jail ye pehle kar chuki hai", "hero": "222 SAAL", "shake": true, "bg": {"kinetic": "222"}},
+  {"vo": "[warm] ये उस दोस्त को भेजो, जो कहता है, मैं तो जेल में भी रह लूँगा।", "cap": "Ye us dost ko bhejo jo kehta hai *main jail mein bhi reh lunga*", "bg": {"kinetic": "BHEJO"}},
+  {"vo": "रैंडम... या रेलेवेंट?", "cap": "", "hero": "RANDOM… YA RELEVANT?", "bg": {"kinetic": "JAIL?"}}
+ ]
+}
