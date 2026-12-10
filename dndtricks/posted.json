@@ -352,5 +352,26 @@
    "youtube": "6b1a4c48563a660e27a2556b"
   },
   "note": "no deals newer than 12 days usable; used 30-day window"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "pm",
+  "format": "list",
+  "hook": "4 STEALS UNDER ₹250",
+  "slugs": [
+   "philips-joy-vision-coral-rush-0-5w-led-night-lamp-soft-white-glow-energy-efficie-mwen3ifr",
+   "santoor-moisturizing-shower-gel-with-natural-sandalwood-gardenia-extracts-for-me-mwg97y2z",
+   "wild-stone-ultra-sensual-forest-spice-and-musk-soaps-for-bath-pack-of-6-100gm-ea-mwtg8cie",
+   "parachute-advansed-honey-soft-body-lotion-with-pure-coconut-milk-honey-10-layer--mwqrbznr"
+  ],
+  "voice": "neha",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b1aad5bc25757311ffd23d8",
+   "facebook": "6b1aad5bba910e99380ed4a4",
+   "youtube": "6b1aad5c619aa8b764fe01da"
+  }
  }
 ]
