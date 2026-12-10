@@ -1,0 +1,25 @@
+{
+ "brand": "rr",
+ "voice": "AIA-STFX-F2JT-6HWQ",
+ "speed": 1.05,
+ "lang": "en",
+ "format": "story",
+ "pillar": "space",
+ "sources": ["https://www.sciencedaily.com/releases/2026/12/261201005903.htm", "http://dx.doi.org/10.1038/s41526-026-00668-z"],
+ "credit": "Source: Oregon State University, npj Microgravity 2026",
+ "beats": [
+  {"vo": "[curious] Can you grow potatoes on the Moon?", "cap": "Can you grow *potatoes* on the *Moon*?", "hero": "MOON POTATOES?", "bg": {"kinetic": "MOON"}},
+  {"vo": "Scientists just tried.", "cap": "Scientists just *tried*", "bg": {"kinetic": "TRIED"}},
+  {"vo": "In fake Moon soil, made in a lab.", "cap": "In *fake Moon soil*, made in a lab", "bg": {"kinetic": "LAB"}},
+  {"vo": "Five different kinds of it.", "cap": "*5* different kinds of it", "hero": "5 MOON SOILS", "bg": {"kinetic": "FIVE"}},
+  {"vo": "On its own? The plants came out stunted.", "cap": "On its own? The plants came out *stunted*", "bg": {"kinetic": "STUNTED"}},
+  {"vo": "Moon soil has almost no organic matter, and lots of heavy metals.", "cap": "Almost *no organic matter*, lots of *heavy metals*", "bg": {"kinetic": "METALS"}},
+  {"vo": "Then they mixed in worm compost.", "cap": "Then they mixed in *worm compost*", "bg": {"kinetic": "WORMS"}},
+  {"vo": "[excited] <break time=\"0.4s\"/> Thirty percent of it.", "cap": "*30%* of it", "hero": "30% COMPOST", "flash": true, "bg": {"kinetic": "BOOST"}},
+  {"vo": "And the potatoes grew as well as in real Earth soil.", "cap": "They grew as well as in *Earth soil*", "hero": "SAME AS EARTH", "bg": {"kinetic": "EARTH"}},
+  {"vo": "With no significant rise in natural potato toxins.", "cap": "*No* significant rise in *potato toxins*", "bg": {"kinetic": "SAFE"}},
+  {"vo": "So astronauts may only pack a little compost, and make the rest from food scraps.", "cap": "Pack a *little compost*, make the rest from *scraps*", "bg": {"kinetic": "SCRAPS"}},
+  {"vo": "[warm] Send this to the friend who can't live without aloo.", "cap": "Send this to the friend who *can't live without aloo*", "bg": {"kinetic": "ALOO"}},
+  {"vo": "Random... or relevant?", "cap": "", "hero": "RANDOM… OR RELEVANT?", "bg": {"kinetic": "MOON"}}
+ ]
+}
