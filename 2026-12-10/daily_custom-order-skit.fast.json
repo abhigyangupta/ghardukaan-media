@@ -1,0 +1,255 @@
+{
+ "brand": "gd",
+ "voice": "AIA-93NF-GQ4P-2MWM",
+ "speed": 1.05,
+ "beats": [
+  {
+   "vo": "[excited] केक पर नाम गलत लिख दिया!",
+   "cap": "Cake pe *naam galat* likh diya!",
+   "hero": "NAAM GALAT!",
+   "flash": true,
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 2.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      700,
+      760
+     ]
+    ],
+    "blur": 6
+   }
+  },
+  {
+   "vo": "और ग्राहक नाराज़।",
+   "cap": "Aur customer *naraaz*",
+   "bg": {
+    "clip": "tutorials/t2c_help_ticket.mp4",
+    "t": 2.0,
+    "box": [
+     [
+      540,
+      900,
+      900
+     ],
+     [
+      540,
+      730,
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "गलती छोटी, पर नुकसान बड़ा।",
+   "cap": "Galti *chhoti*, par nuksaan *bada*",
+   "hero": "NUKSAAN BADA",
+   "shake": true,
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 0.5,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      1000,
+      900
+     ]
+    ],
+    "blur": 10
+   }
+  },
+  {
+   "vo": "तो कस्टम ऑर्डर पर, पहले पूछिए।",
+   "cap": "Custom order pe *pehle poochho*",
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 0.5,
+    "box": [
+     [
+      540,
+      1100,
+      800
+     ],
+     [
+      540,
+      1150,
+      640
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "एक: नाम या डिज़ाइन लिखकर मँगवाइए।",
+   "cap": "*1.* Naam ya design *likhwa* ke lo",
+   "hero": "1. LIKHWAO",
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 2.0,
+    "box": [
+     [
+      540,
+      1100,
+      800
+     ],
+     [
+      540,
+      1100,
+      640
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "दो: साइज़ और रंग कन्फ़र्म कीजिए।",
+   "cap": "*2.* Size aur rang *confirm* karo",
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 26.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      530,
+      1000,
+      760
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "तीन: दिन पक्का कीजिए।",
+   "cap": "*3.* Din *pakka* karo",
+   "bg": {
+    "clip": "tutorials/t2b_upi_qr_delivery.mp4",
+    "t": 22.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      820,
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "सब पहले से लिखा हो,",
+   "cap": "Sab *pehle se* likha ho",
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 20.0,
+    "box": [
+     [
+      540,
+      800,
+      900
+     ],
+     [
+      540,
+      740,
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "तो ऑर्डर एकदम सही बनता है,",
+   "cap": "To order *ekdum sahi* banta hai",
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 30.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      1150,
+      760
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "[excited] और ग्राहक खुश!",
+   "cap": "Aur customer *khush!*",
+   "hero": "CUSTOMER KHUSH",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 16.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      570,
+      1100,
+      820
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "ये उस दोस्त को भेजो जो घर से बिज़नेस करती है।",
+   "cap": "Ye us *dost* ko bhejo jo ghar se *business* karti hai",
+   "bg": {
+    "clip": "tutorials/t2b_upi_qr_delivery.mp4",
+    "t": 14.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      700,
+      760,
+      720
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "घरदुकान डॉट शॉप",
+   "cap": "",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 30.5,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      1000,
+      1000
+     ]
+    ]
+   }
+  }
+ ]
+}
