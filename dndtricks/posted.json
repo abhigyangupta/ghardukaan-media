@@ -331,5 +331,26 @@
    "facebook": "6b195c269bb0b979dd0d7847",
    "youtube": "6b195c26356f3c99d6fc26ac"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "am",
+  "format": "guess",
+  "hook": "QUIZ TIME: Guess these 3 skincare deal prices",
+  "slugs": [
+   "livon-professional-hydrating-serum-for-women-men-mwqs6uwn",
+   "vaseline-cloud-soft-light-moisturiser-300-ml-for-plump-soft-skin-with-ceramides--mwgqapmb",
+   "wild-stone-7-essentials-grooming-kit-with-ultra-sensual-after-shave-lotion-50ml--mwtlzpks"
+  ],
+  "voice": "muskaan",
+  "lang": "hi",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b1a4c47ea9a707d394b79e2",
+   "facebook": "6b1a4c48ea9a707d394b79e3",
+   "youtube": "6b1a4c48563a660e27a2556b"
+  },
+  "note": "no deals newer than 12 days usable; used 30-day window"
  }
 ]
