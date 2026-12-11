@@ -428,5 +428,16 @@
    "youtube": "6b1a977b25fb81ff393bb202"
   },
   "slot": "pm"
+ },
+ {
+  "id": "first-product-demo",
+  "date": "2026-12-11",
+  "posts": {
+   "instagram": "6b1be93e640e74ab1bc616b9",
+   "facebook": "6b1be9483cb2c55640dad886",
+   "youtube": "6b1be94aa2410f7c1706ffd2",
+   "status": "scheduled"
+  },
+  "slot": "pm"
  }
 ]
