@@ -1,0 +1,15 @@
+{"brand":"gd","voice":"AIA-93NF-GQ4P-2MWM","speed":1.05,"beats":[
+{"vo":"[excited] पहला प्रोडक्ट डालना है?","cap":"Pehla *product* daalna hai?","hero":"PEHLA PRODUCT?","flash":true,
+ "bg":{"clip":"tutorials/t1b_add_first_product.mp4","t":0.5,"box":[[540,960,1080],[540,1300,860]]}},
+{"vo":"बहुत आसान है, देखिए।","cap":"Bahut *aasaan* hai, dekho","bg":{"clip":"tutorials/t1b_add_first_product.mp4","t":2.5,"box":[[540,960,1080],[540,900,820]]}},
+{"vo":"फ़ोटो लीजिए,","cap":"*Photo* lo","bg":{"clip":"tutorials/t1b_add_first_product.mp4","t":8.5,"box":[[540,1300,900],[540,1500,700]]}},
+{"vo":"या गैलरी से चुनिए।","cap":"ya *gallery* se chuno","bg":{"clip":"tutorials/t1b_add_first_product.mp4","t":4.5,"box":[[540,1100,1080],[540,1100,820]]}},
+{"vo":"फिर नाम लिखिए,","cap":"Phir *naam* likho","bg":{"clip":"tutorials/t1b_add_first_product.mp4","t":14.5,"box":[[540,760,900],[540,620,700]]}},
+{"vo":"और दाम लिखिए।","cap":"Aur *daam* likho","hero":"NAAM + DAAM","bg":{"clip":"tutorials/t1b_add_first_product.mp4","t":17.0,"box":[[540,960,900],[420,1000,640]]}},
+{"vo":"साइज़ या कलर हो?","cap":"*Size* ya *colour* ho?","hero":"SIZE? COLOUR?","bg":{"clip":"tutorials/t1b_add_first_product.mp4","t":26.5,"box":[[540,960,1000],[540,900,760]]}},
+{"vo":"तो ऑप्शन जोड़िए,","cap":"To *options* jodo","bg":{"clip":"tutorials/t1b_add_first_product.mp4","t":28.5,"box":[[540,960,1080],[540,850,800]]}},
+{"vo":"वैल्यू लिखिए,","cap":"*Values* likho","bg":{"clip":"tutorials/t1b_add_first_product.mp4","t":20.5,"box":[[540,900,900],[460,760,680]]}},
+{"vo":"[excited] और सेव कीजिए!","cap":"Aur *save* karo!","hero":"SAVE!","shake":true,"bg":{"clip":"tutorials/t1b_add_first_product.mp4","t":30.5,"box":[[540,1300,1000],[540,1580,800]]}},
+{"vo":"[warm] ये उस दोस्त को भेजो जो घर से बिज़नेस करती है","cap":"Us *dost* ko bhejo jo ghar se *business* karti hai","bg":{"clip":"tutorials/t1b_add_first_product.mp4","t":10.5,"box":[[540,960,1080],[540,1000,900]]}},
+{"vo":"घरदुकान डॉट शॉप","cap":"","bg":{"clip":"tutorials/t1c_upi_and_approval.mp4","t":30.5,"box":[[540,960,1080],[540,1000,1000]]}}
+]}
