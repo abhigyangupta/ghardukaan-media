@@ -1,0 +1,113 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hinglish",
+ "format": "quiz",
+ "pillar": "science",
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+  "https://doi.org/10.1002/njz2.70061"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] ये कीड़ा बस एक आइलैंड पर बचा था?",
+   "cap": "Ye keeda bas *1 island* par bacha tha?",
+   "hero": "SIRF 1 ISLAND?",
+   "bg": {
+    "kinetic": "1 ISLAND"
+   }
+  },
+  {
+   "vo": "नाम है वेटापुंगा, न्यूज़ीलैंड का जायंट वेटा।",
+   "cap": "*Wetapunga*, New Zealand ka *giant weta*",
+   "bg": {
+    "kinetic": "WETAPUNGA"
+   }
+  },
+  {
+   "vo": "झींगुर वाली फैमिली का सबसे भारी कीड़ा।",
+   "cap": "Jhingur wali family ka *sabse bhaari* keeda",
+   "hero": "HEAVYWEIGHT",
+   "bg": {
+    "kinetic": "BHAARI"
+   }
+  },
+  {
+   "vo": "फिर चूहे और स्टोट्स आए,",
+   "cap": "Phir *chuhe* aur *stoats* aaye",
+   "bg": {
+    "kinetic": "RATS"
+   }
+  },
+  {
+   "vo": "जंगल कटे,",
+   "cap": "Jungle *kate*",
+   "bg": {
+    "kinetic": "JUNGLE"
+   }
+  },
+  {
+   "vo": "और ये बस लिटिल बैरियर आइलैंड पर बचा।",
+   "cap": "Aur ye bas *Little Barrier Island* par bacha",
+   "bg": {
+    "kinetic": "AKELA"
+   }
+  },
+  {
+   "vo": "[curious] अब ये कितनी जगह रहता है? कमेंट करो!",
+   "cap": "Ab ye kitni jagah rehta hai? *Comment karo!*",
+   "hero": "2? 10? 50?",
+   "bg": {
+    "kinetic": "GUESS"
+   }
+  },
+  {
+   "vo": "तीन, दो, एक।",
+   "cap": "*3... 2... 1*",
+   "count": true,
+   "bg": {
+    "kinetic": "3-2-1"
+   }
+  },
+  {
+   "vo": "[excited] दस नई जगह! आठ आइलैंड, दो सैंक्चुअरी।",
+   "cap": "*10 nayi jagah!* 8 islands, 2 sanctuaries",
+   "hero": "10 JAGAH",
+   "flash": true,
+   "bg": {
+    "kinetic": "10"
+   }
+  },
+  {
+   "vo": "ग्यारह हज़ार से ज़्यादा वेटा छोड़े गए,",
+   "cap": "*11,000+* weta chhode gaye",
+   "hero": "11,000+",
+   "bg": {
+    "kinetic": "11,000"
+   }
+  },
+  {
+   "vo": "पंद्रह साल की मेहनत से।",
+   "cap": "*15 saal* ki mehnat se",
+   "bg": {
+    "kinetic": "15 SAAL"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जो कीड़ों से डरता है।",
+   "cap": "Ye us dost ko bhejo jo *keedon* se darta hai",
+   "bg": {
+    "kinetic": "BHEJO"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "hero": "RANDOM… YA RELEVANT?",
+   "bg": {
+    "kinetic": "1 ISLAND"
+   }
+  }
+ ]
+}
