@@ -1,0 +1,21 @@
+{
+ "brand": "rr", "voice": "AIA-R4HQ-HV3J-XPQP", "speed": 1.05,
+ "lang": "hi", "format": "story", "pillar": "space",
+ "sources": ["https://www.sciencedaily.com/releases/2026/12/261209060225.htm", "https://doi.org/10.3847/2041-8213/aeb4a4"],
+ "credit": "Source: UCLA / Astrophysical Journal Letters, 2026",
+ "beats": [
+  {"vo": "[curious] एक ग्रह गायब हो गया?", "cap": "Ek grah *GAAYAB* ho gaya?", "hero": "GRAH GAAYAB?", "bg": {"kinetic": "GAAYAB?"}},
+  {"vo": "नाम है, टी ओ आई पच्चीस पैंतीस बी।", "cap": "Naam hai *TOI-2535 b*", "bg": {"kinetic": "PLANET"}},
+  {"vo": "धरती से करीब एक हज़ार लाइट ईयर दूर।", "cap": "Dharti se kareeb *1,000 light-year* door", "hero": "1,000 LY", "bg": {"kinetic": "DOOR"}},
+  {"vo": "जुपिटर जितना बड़ा, और बहुत गरम।", "cap": "*Jupiter* jitna bada, aur bahut *garam*", "bg": {"kinetic": "GARAM"}},
+  {"vo": "अपने तारे का एक चक्कर, सिर्फ़ सवा आठ दिन में।", "cap": "Taare ka ek chakkar, sirf *8.25 din* mein", "hero": "8.25 DIN", "bg": {"kinetic": "TEZ"}},
+  {"vo": "सात साल, नासा का टेस इसे तारे के आगे से गुज़रते देखता रहा।", "cap": "*7 saal* NASA ka *TESS* ise dekhta raha", "bg": {"kinetic": "TESS"}},
+  {"vo": "फिर ये गुज़रना छोटा होता गया।", "cap": "Phir ye guzarna *chhota* hota gaya", "bg": {"kinetic": "CHHOTA"}},
+  {"vo": "[excited] <break time=\"0.4s\"/> और दो हज़ार छब्बीस में, बिल्कुल गायब!", "cap": "Aur *2026* mein, bilkul *GAAYAB!*", "hero": "2026: GAAYAB", "flash": true, "shake": true, "bg": {"kinetic": "ZERO"}},
+  {"vo": "वजह? पास में छिपा एक दूसरा ग्रह।", "cap": "Wajah? Paas mein chhipa *doosra grah*", "hero": "CHHUPA PADOSI", "bg": {"kinetic": "PADOSI"}},
+  {"vo": "उसकी ग्रैविटी इसकी कक्षा को लट्टू की तरह डुला रही है।", "cap": "Uski gravity orbit ko *lattu* ki tarah dula rahi hai", "bg": {"kinetic": "LATTU"}},
+  {"vo": "अब ये तीस से पचास साल बाद ही दोबारा दिखेगा।", "cap": "Ab ye *30–50 saal* baad hi dobara dikhega", "hero": "30–50 SAAL", "bg": {"kinetic": "INTEZAAR"}},
+  {"vo": "[warm] ये उस दोस्त को भेजो, जो हर मैसेज के बाद गायब हो जाता है।", "cap": "Us dost ko bhejo jo har message ke baad *gaayab* ho jaata hai", "bg": {"kinetic": "BHEJO"}},
+  {"vo": "रैंडम... या रेलेवेंट?", "cap": "", "hero": "RANDOM… YA RELEVANT?", "bg": {"kinetic": "GAAYAB?"}}
+ ]
+}
