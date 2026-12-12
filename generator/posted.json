@@ -439,5 +439,15 @@
    "status": "scheduled"
   },
   "slot": "pm"
+ },
+ {
+  "id": "new-year-offer",
+  "date": "2026-12-12",
+  "posts": {
+   "instagram": "6b1d3b5cf30f22d706c495e5",
+   "facebook": "6b1d3b65e4127730e15c8cd1",
+   "youtube": "6b1d3b66f30f22d706c49840"
+  },
+  "slot": "pm"
  }
 ]
