@@ -1,0 +1,29 @@
+{
+ "brand": "rr",
+ "voice": "AIA-STFX-F2JT-6HWQ",
+ "speed": 1.05,
+ "lang": "en",
+ "format": "vs",
+ "pillar": "science",
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+  "http://dx.doi.org/10.1111/pala.70096"
+ ],
+ "credit": "Source: University of Reading, Palaeontology 2026",
+ "beats": [
+  {"vo": "[curious] Did meat-eating dinosaurs saw their food?", "cap": "Did meat-eating dinosaurs *SAW* their food?", "hero": "STAB OR SAW?", "bg": {"kinetic": "SAW?"}},
+  {"vo": "Scientists built a machine to test it.", "cap": "Scientists built a *machine* to test it", "bg": {"kinetic": "MACHINE"}},
+  {"vo": "They named it the DinoSAW.", "cap": "They named it the *DinoSAW*", "hero": "DINOSAW", "bg": {"kinetic": "DINOSAW"}},
+  {"vo": "A replica Allosaurus tooth,", "cap": "A replica *Allosaurus* tooth", "bg": {"kinetic": "TOOTH"}},
+  {"vo": "cutting into ballistic gel, a stand-in for flesh.", "cap": "Cutting *ballistic gel*, a stand-in for flesh", "bg": {"kinetic": "GEL"}},
+  {"vo": "Round one: stab straight down.", "cap": "Round 1: *stab* straight down", "bg": {"kinetic": "STAB"}},
+  {"vo": "Twenty-one point four newtons of force.", "cap": "*21.4 newtons* of force", "hero": "21.4 N", "bg": {"kinetic": "21.4"}},
+  {"vo": "Round two: pull it back, like a saw.", "cap": "Round 2: *pull it back*, like a saw", "bg": {"kinetic": "PULL"}},
+  {"vo": "[excited] <break time=\"0.4s\"/> Just fourteen newtons.", "cap": "Just *14 newtons*", "hero": "14 N", "flash": true, "bg": {"kinetic": "14"}},
+  {"vo": "Roughly one third less force!", "cap": "Roughly *1/3 less* force!", "hero": "1/3 LESS", "bg": {"kinetic": "WINNER"}},
+  {"vo": "Pulling lets both serrated edges cut.", "cap": "Pulling lets *both serrated edges* cut", "bg": {"kinetic": "EDGES"}},
+  {"vo": "So they may have sliced, not stabbed.", "cap": "So they may have *sliced*, not stabbed", "bg": {"kinetic": "SLICE"}},
+  {"vo": "[warm] Send this to your dinosaur-obsessed friend.", "cap": "Send this to your *dinosaur-obsessed* friend", "bg": {"kinetic": "DINO"}},
+  {"vo": "Random... or relevant?", "cap": "", "hero": "RANDOM… OR RELEVANT?", "bg": {"kinetic": "SAW?"}}
+ ]
+}
