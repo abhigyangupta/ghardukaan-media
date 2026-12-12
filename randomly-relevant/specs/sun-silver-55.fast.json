@@ -1,0 +1,114 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hinglish",
+ "format": "quiz",
+ "pillar": "space",
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+  "http://dx.doi.org/10.1051/0004-6361/202659578"
+ ],
+ "credit": "Source: Uppsala University / Astronomy & Astrophysics",
+ "beats": [
+  {
+   "vo": "[curious] सूरज में चाँदी?",
+   "cap": "Suraj mein *CHAANDI?*",
+   "hero": "SUN MEIN SILVER?",
+   "bg": {
+    "kinetic": "SILVER"
+   }
+  },
+  {
+   "vo": "हाँ! क्विज़: उम्मीद से कितनी ज़्यादा?",
+   "cap": "Haan! Quiz: ummeed se *kitni zyada?*",
+   "hero": "5%? 55%? 500%?",
+   "bg": {
+    "kinetic": "QUIZ"
+   }
+  },
+  {
+   "vo": "कमेंट में जवाब दो... तीन, दो, एक!",
+   "cap": "Comment mein jawab do... *3, 2, 1*",
+   "count": true,
+   "bg": {
+    "kinetic": "GUESS"
+   }
+  },
+  {
+   "vo": "[excited] पचपन परसेंट ज़्यादा!",
+   "cap": "*55%* zyada!",
+   "hero": "55%",
+   "flash": true,
+   "bg": {
+    "kinetic": "55%"
+   }
+  },
+  {
+   "vo": "सालों तक ये एक पहेली थी।",
+   "cap": "Saalon tak ye ek *paheli* thi",
+   "bg": {
+    "kinetic": "MYSTERY"
+   }
+  },
+  {
+   "vo": "पुराने उल्कापिंडों में चाँदी ज़्यादा दिखती थी,",
+   "cap": "Purane *meteorites* mein chaandi zyada dikhti thi",
+   "bg": {
+    "kinetic": "METEORITE"
+   }
+  },
+  {
+   "vo": "पर सूरज में कम।",
+   "cap": "Par suraj mein *kam*",
+   "shake": true,
+   "bg": {
+    "kinetic": "KAM?"
+   }
+  },
+  {
+   "vo": "जबकि दोनों एक ही बादल से बने,",
+   "cap": "Jabki dono *ek hi baadal* se bane",
+   "bg": {
+    "kinetic": "CLOUD"
+   }
+  },
+  {
+   "vo": "करीब चार दशमलव छह अरब साल पहले।",
+   "cap": "Kareeb *4.6 arab saal* pehle",
+   "hero": "4.6 ARAB SAAL",
+   "bg": {
+    "kinetic": "TIME"
+   }
+  },
+  {
+   "vo": "<break time=\"0.4s\"/> फिर स्वीडन की उप्साला यूनिवर्सिटी ने सूरज का बेहतर मॉडल बनाया।",
+   "cap": "Phir Sweden ki *Uppsala University* ne suraj ka behtar model banaya",
+   "bg": {
+    "kinetic": "MODEL"
+   }
+  },
+  {
+   "vo": "चाँदी गायब नहीं थी, गलती ज़्यादातर पुराने मॉडल की थी।",
+   "cap": "Chaandi gayab nahi thi, galti *purane model* ki thi",
+   "bg": {
+    "kinetic": "SOLVED"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जिसे चाँदी से प्यार है।",
+   "cap": "Ye us dost ko bhejo jise *chaandi* se pyaar hai",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "hero": "RANDOM… YA RELEVANT?",
+   "bg": {
+    "kinetic": "SILVER"
+   }
+  }
+ ]
+}
