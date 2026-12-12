@@ -1,420 +1,439 @@
 [
- {
-  "date": "2026-11-28",
-  "slot": "pm",
-  "slugs": [
-   "saffola-honey-active-pure-honey-mwu62psn",
-   "parachute-advansed-honey-soft-body-lotion-with-pure-coconut-milk-honey-10-layer--mwqrbznr",
-   "lakme-eyeconic-regime-kit-kajal-0-35g-eyeliner-4-5-ml-mascara-9-ml-pack-of-3-wit-mwxoiqiq",
-   "pond-s-bright-beauty-anti-dullness-brightening-facewash-with-niacinamide-for-bri-mwxvmnq7",
-   "treo-by-milton-opalware-aurelia-lunis-dinner-set-of-6-serving-for-2-microwave-di-mwz2is2m"
-  ]
- },
- {
-  "date": "2026-11-29",
-  "slot": "pm",
-  "slugs": [
-   "homedy-warm-cozy-hot-elastic-fitted-bedsheet-with-2-pillow-covers-for-winter-sof-mwqni5qn",
-   "homedy-quilt-cover-double-bed-with-zipper-blanket-cover-rajai-cover-comforter-co-mwxpk75l",
-   "nature-purify-mixed-nuts-1kg-almond-cashew-nuts-green-raisins-apricots-black-rai-mwxtk01z",
-   "wonderchef-cera-glide-ceramic-kadhai-with-glass-lid-24cm-non-toxic-chemical-pfoa-mwtg4nfy",
-   "bombay-kookware-stainless-steel-triply-kadai-26-cm-with-lid-2-5-litre-deep-cooki-mwuawvpn"
-  ]
- },
- {
-  "date": "2026-11-30",
-  "slot": "pm",
-  "slugs": [],
-  "note": "explainer reel (manual)"
- },
- {
-  "date": "2026-11-29",
-  "slot": "am",
-  "format": "list",
-  "slugs": [
-   "boroplus-frommaa-gentle-baby-shampoo-200-ml-with-mamra-almonds-kashmiri-kesar-an-mx0ksu8z",
-   "protoner-cricket-tennis-bat-mww34bvu",
-   "yamuna-mart-2-in-1-winter-cap-with-scarf-set-woolen-beanie-with-attached-neck-wr-mx0itygt",
-   "cello-modulock-pet-storage-container-for-kitchen-set-of-6-pcs-black-1000ml-x-2-6-mx19ud7b",
-   "parachute-advansed-protein-shampoo-with-coconut-milk-rosemary-up-to-96-hair-fall-mwzwpks7"
-  ],
-  "buffer": {
-   "instagram": "6b0bfb7eddde5ee10f173ec5",
-   "facebook": "6b0bfb88c0909a51060900c1",
-   "youtube": "6b0bfb93ddde5ee10f174538"
+  {
+    "date": "2026-11-28",
+    "slot": "pm",
+    "slugs": [
+      "saffola-honey-active-pure-honey-mwu62psn",
+      "parachute-advansed-honey-soft-body-lotion-with-pure-coconut-milk-honey-10-layer--mwqrbznr",
+      "lakme-eyeconic-regime-kit-kajal-0-35g-eyeliner-4-5-ml-mascara-9-ml-pack-of-3-wit-mwxoiqiq",
+      "pond-s-bright-beauty-anti-dullness-brightening-facewash-with-niacinamide-for-bri-mwxvmnq7",
+      "treo-by-milton-opalware-aurelia-lunis-dinner-set-of-6-serving-for-2-microwave-di-mwz2is2m"
+    ]
   },
-  "note": "posted 15:46 (manual, late)"
- },
- {
-  "date": "2026-11-29",
-  "slot": "extra-5pm",
-  "format": "guess",
-  "slugs": [
-   "wild-stone-7-essentials-grooming-kit-with-ultra-sensual-after-shave-lotion-50ml--mwtlzpks",
-   "kwality-choco-flakes-1-2-kg-crispy-wholesome-cereal-made-with-whole-wheat-zero-m-mwp80adc",
-   "livon-professional-hydrating-serum-for-women-men-mwqs6uwn"
-  ]
- },
- {
-  "date": "2026-11-30",
-  "slot": "am",
-  "format": "list",
-  "hook": "MONDAY STEALS: 4 daily-use deals under ₹500",
-  "slugs": [
-   "signoraware-shake-n-shake-bpa-free-plastic-bottle-500mlx2-setof2-black-mwpxserh",
-   "wild-stone-ultra-sensual-forest-spice-and-musk-soaps-for-bath-pack-of-6-100gm-ea-mwtg8cie",
-   "grab-fast-milton-steel-smart-lunch-box-mx2w3vjz",
-   "scalp-liquid-applicator-comb-with-roller-balls-and-fine-teeth-for-hair-care-7-ro-mx1z3pln"
-  ],
-  "theme": "teal",
-  "voice": "raunak",
-  "lang": "hi",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b0d1d56ccd88670286b185b",
-   "facebook": "6b0d1d573e3c74012224fcea",
-   "youtube": "6b0d1d57ccd88670286b18b0"
-  }
- },
- {
-  "date": "2026-12-01",
-  "slot": "am",
-  "format": "guess",
-  "hook": "QUIZ TIME: Guess the price, 3 huge drops",
-  "slugs": [
-   "angle-gold-a2-desi-buffalo-ghee-1000ml-bilona-churned-a2-protein-rich-mx1d513l",
-   "freecultr-men-s-bamboo-elastane-trunks-premium-soft-breathable-fabric-stretchabl-mwqi7ug8",
-   "walltron-rain-shield-elastomeric-exterior-wall-waterproof-coating-paint-4-litre--mwv18flx"
-  ],
-  "theme": "berry",
-  "voice": "neha",
-  "lang": "en",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b0e6fd2cf30ce2bf04ba29b",
-   "facebook": "6b0e6fd20da1630b29d03114",
-   "youtube": "6b0e6fd3ea667602cb967ed7"
-  }
- },
- {
-  "date": "2026-12-01",
-  "slot": "pm",
-  "format": "spotlight",
-  "hook": "DEAL OF THE DAY: 4 lip shades for just ₹599",
-  "slugs": [
-   "sugar-pop-4-in-1-mini-matte-lipcolour-kit-vitamin-e-smudgeproof-long-lasting-wea-mwubzh78"
-  ],
-  "theme": "night",
-  "voice": "muskaan",
-  "lang": "en",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b0ed04ad5642fb763f813d0",
-   "facebook": "6b0ed04b3d2901e2435e8125",
-   "youtube": "6b0ed04b3d2901e2435e8157"
-  }
- },
- {
-  "date": "2026-12-02",
-  "slot": "am",
-  "format": "spotlight",
-  "hook": "DEAL OF THE DAY: Cotton camisole just ₹79",
-  "slugs": [
-   "peerless-wear-cotton-camisole-slip-white-skin-black-xxs-solid-pattern-at-amazon--mx1y9ul1"
-  ],
-  "theme": "teal",
-  "voice": "neha",
-  "lang": "hi",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b0fc01b43b88a018ed1e6ae",
-   "facebook": "6b0fc01b587c7033f5a0de30",
-   "youtube": "6b0fc01c587c7033f5a0de62"
+  {
+    "date": "2026-11-29",
+    "slot": "pm",
+    "slugs": [
+      "homedy-warm-cozy-hot-elastic-fitted-bedsheet-with-2-pillow-covers-for-winter-sof-mwqni5qn",
+      "homedy-quilt-cover-double-bed-with-zipper-blanket-cover-rajai-cover-comforter-co-mwxpk75l",
+      "nature-purify-mixed-nuts-1kg-almond-cashew-nuts-green-raisins-apricots-black-rai-mwxtk01z",
+      "wonderchef-cera-glide-ceramic-kadhai-with-glass-lid-24cm-non-toxic-chemical-pfoa-mwtg4nfy",
+      "bombay-kookware-stainless-steel-triply-kadai-26-cm-with-lid-2-5-litre-deep-cooki-mwuawvpn"
+    ]
   },
-  "note": "only 1 unposted eligible deal in 12-day window, so spotlight repeated; AI Awaaz needed model v1 (local patch, not committed)"
- },
- {
-  "date": "2026-12-05",
-  "slot": "am",
-  "format": "guess",
-  "hook": "QUIZ TIME: Guess the price!",
-  "slugs": [
-   "treo-by-milton-opalware-aurelia-lunis-dinner-set-of-6-serving-for-2-microwave-di-mwz2is2m",
-   "lakme-eyeconic-regime-kit-kajal-0-35g-eyeliner-4-5-ml-mascara-9-ml-pack-of-3-wit-mwxoiqiq",
-   "saffola-honey-active-pure-honey-mwu62psn"
-  ],
-  "theme": "ink",
-  "voice": "raunak",
-  "lang": "en",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b13b5197dfe7571aa37baee",
-   "facebook": "6b13b51a553e4aa09cf72349",
-   "youtube": "6b13b51a7dfe7571aa37bb3b"
+  {
+    "date": "2026-11-30",
+    "slot": "pm",
+    "slugs": [],
+    "note": "explainer reel (manual)"
   },
-  "note": "no new deals since 30 Nov; these 3 were last used 28 Nov (7 days ago)"
- },
- {
-  "date": "2026-12-05",
-  "slot": "pm",
-  "format": "spotlight",
-  "hook": "DEAL OF THE DAY: Pond's face wash just ₹413",
-  "slugs": [
-   "pond-s-bright-beauty-anti-dullness-brightening-facewash-with-niacinamide-for-bri-mwxvmnq7"
-  ],
-  "theme": "teal",
-  "voice": "neha",
-  "lang": "hi",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b1415eaad82c0e4501e9201",
-   "facebook": "6b1415eba0f36ef161e05532",
-   "youtube": "6b1415eb13cbf22499f218c7"
-  }
- },
- {
-  "date": "2026-12-06",
-  "slot": "am",
-  "format": "list",
-  "hook": "SUNDAY STEALS: 4 deals under ₹700",
-  "slugs": [
-   "homedy-quilt-cover-double-bed-with-zipper-blanket-cover-rajai-cover-comforter-co-mwxpk75l",
-   "yamuna-mart-2-in-1-winter-cap-with-scarf-set-woolen-beanie-with-attached-neck-wr-mx0itygt",
-   "cello-modulock-pet-storage-container-for-kitchen-set-of-6-pcs-black-1000ml-x-2-6-mx19ud7b",
-   "nature-purify-mixed-nuts-1kg-almond-cashew-nuts-green-raisins-apricots-black-rai-mwxtk01z"
-  ],
-  "theme": "night",
-  "voice": "muskaan",
-  "lang": "en",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b150633b4760ec00e53165c",
-   "facebook": "6b150633b4760ec00e531686",
-   "youtube": "6b1506341c202fc1dc5f9794"
+  {
+    "date": "2026-11-29",
+    "slot": "am",
+    "format": "list",
+    "slugs": [
+      "boroplus-frommaa-gentle-baby-shampoo-200-ml-with-mamra-almonds-kashmiri-kesar-an-mx0ksu8z",
+      "protoner-cricket-tennis-bat-mww34bvu",
+      "yamuna-mart-2-in-1-winter-cap-with-scarf-set-woolen-beanie-with-attached-neck-wr-mx0itygt",
+      "cello-modulock-pet-storage-container-for-kitchen-set-of-6-pcs-black-1000ml-x-2-6-mx19ud7b",
+      "parachute-advansed-protein-shampoo-with-coconut-milk-rosemary-up-to-96-hair-fall-mwzwpks7"
+    ],
+    "buffer": {
+      "instagram": "6b0bfb7eddde5ee10f173ec5",
+      "facebook": "6b0bfb88c0909a51060900c1",
+      "youtube": "6b0bfb93ddde5ee10f174538"
+    },
+    "note": "posted 15:46 (manual, late)"
   },
-  "note": "slugs last used 29 Nov (7 days ago); no unused deals newer than that"
- },
- {
-  "date": "2026-12-06",
-  "slot": "pm",
-  "format": "guess",
-  "hook": "QUIZ TIME: Can you guess these 3 prices?",
-  "slugs": [
-   "boroplus-frommaa-gentle-baby-shampoo-200-ml-with-mamra-almonds-kashmiri-kesar-an-mx0ksu8z",
-   "protoner-cricket-tennis-bat-mww34bvu",
-   "parachute-advansed-protein-shampoo-with-coconut-milk-rosemary-up-to-96-hair-fall-mwzwpks7"
-  ],
-  "theme": "berry",
-  "voice": "raunak",
-  "lang": "en",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b1568ce917a597febc908be",
-   "facebook": "6b1568ce8f3fff7d72fa83e5",
-   "youtube": "6b1568cf8f3fff7d72fa843d"
-  }
- },
- {
-  "date": "2026-12-07",
-  "slot": "am",
-  "format": "spotlight",
-  "hook": "DEAL OF THE DAY: Steel lunch box just ₹427",
-  "slugs": [
-   "grab-fast-milton-steel-smart-lunch-box-mx2w3vjz"
-  ],
-  "theme": "teal",
-  "voice": "muskaan",
-  "lang": "hi",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b16579185735df213a01371",
-   "facebook": "6b16579134ef1bbed70736de",
-   "youtube": "6b16579285735df213a0140a"
+  {
+    "date": "2026-11-29",
+    "slot": "extra-5pm",
+    "format": "guess",
+    "slugs": [
+      "wild-stone-7-essentials-grooming-kit-with-ultra-sensual-after-shave-lotion-50ml--mwtlzpks",
+      "kwality-choco-flakes-1-2-kg-crispy-wholesome-cereal-made-with-whole-wheat-zero-m-mwp80adc",
+      "livon-professional-hydrating-serum-for-women-men-mwqs6uwn"
+    ]
   },
-  "note": "no new deals since 30 Nov; only 2 deals not used in last 7 days, so spotlight"
- },
- {
-  "date": "2026-12-07",
-  "slot": "pm",
-  "format": "spotlight",
-  "hook": "DEAL OF THE DAY: Half price scalp oil comb, just ₹499",
-  "slugs": [
-   "scalp-liquid-applicator-comb-with-roller-balls-and-fine-teeth-for-hair-care-7-ro-mx1z3pln"
-  ],
-  "theme": "night",
-  "voice": "neha",
-  "lang": "en",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b16b9074389feb855091e8a",
-   "facebook": "6b16b9080063dd30283ca810",
-   "youtube": "6b16b9094389feb8550920c5"
+  {
+    "date": "2026-11-30",
+    "slot": "am",
+    "format": "list",
+    "hook": "MONDAY STEALS: 4 daily-use deals under ₹500",
+    "slugs": [
+      "signoraware-shake-n-shake-bpa-free-plastic-bottle-500mlx2-setof2-black-mwpxserh",
+      "wild-stone-ultra-sensual-forest-spice-and-musk-soaps-for-bath-pack-of-6-100gm-ea-mwtg8cie",
+      "grab-fast-milton-steel-smart-lunch-box-mx2w3vjz",
+      "scalp-liquid-applicator-comb-with-roller-balls-and-fine-teeth-for-hair-care-7-ro-mx1z3pln"
+    ],
+    "theme": "teal",
+    "voice": "raunak",
+    "lang": "hi",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b0d1d56ccd88670286b185b",
+      "facebook": "6b0d1d573e3c74012224fcea",
+      "youtube": "6b0d1d57ccd88670286b18b0"
+    }
   },
-  "note": "spotlight repeated: only 1 eligible deal not used in last 7 days (new deals since 1 Dec have no MRP); slug last used 30 Nov"
- },
- {
-  "date": "2026-12-08",
-  "slot": "am",
-  "format": "spotlight",
-  "hook": "DEAL OF THE DAY: 1 litre A2 ghee just ₹978",
-  "slugs": [
-   "angle-gold-a2-desi-buffalo-ghee-1000ml-bilona-churned-a2-protein-rich-mx1d513l"
-  ],
-  "theme": "berry",
-  "voice": "raunak",
-  "lang": "en",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b17a8b0eec48920d0f2fccc",
-   "facebook": "6b17a8b1e9a01f6c1caa087b",
-   "youtube": "6b17a8b1ee2d0d48821be20b"
-  }
- },
- {
-  "date": "2026-12-08",
-  "slot": "pm",
-  "format": "list",
-  "hook": "4 deals UNDER ₹200",
-  "slugs": [
-   "dabur-herb-l-activated-charcoal-toothpaste-360g-120g-x3-pack-of-3-whitening-blac-mw0cfwda",
-   "the-derma-co-sali-cinamide-anti-acne-face-wash-with-2-salicylic-acid-2-niacinami-mv3ldgdd",
-   "parachute-advansed-coco-nourish-body-lotion-with-pure-coconut-milk-100-natural-d-mvdsd0b4",
-   "fiama-shower-gel-body-wash-blackcurrant-bearberry-750ml-moisturizing-body-wash-w-mvaok2w8"
-  ],
-  "voice": "muskaan",
-  "lang": "hi",
-  "style": "fastcut",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b180a8b82c10b8bada5b94d",
-   "facebook": "6b180a8c6c6615a05d7aab45",
-   "youtube": "6b180a8c4a6c874807e96150"
-  }
- },
- {
-  "date": "2026-12-09",
-  "slot": "am",
-  "format": "guess",
-  "hook": "QUIZ TIME: 3 deals up to 72% off, guess the prices",
-  "slugs": [
-   "kwality-choco-flakes-1-2-kg-crispy-wholesome-cereal-made-with-whole-wheat-zero-m-mwp80adc",
-   "milton-wondermeal-small-inner-stainless-steel-tiffin-box-490-ml-sky-blue-2-leak--mw985q6g",
-   "homedy-warm-cozy-hot-elastic-fitted-bedsheet-with-2-pillow-covers-for-winter-sof-mwqni5qn"
-  ],
-  "voice": "neha",
-  "lang": "en",
-  "style": "fastcut",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b18faace4418da6b9f564ae",
-   "facebook": "6b18faade4418da6b9f564fd",
-   "youtube": "6b18faade863bd92c5ff1571"
-  }
- },
- {
-  "date": "2026-12-09",
-  "slot": "pm",
-  "format": "list",
-  "hook": "KITCHEN DEALS UNDER ₹999",
-  "slugs": [
-   "bombay-kookware-stainless-steel-triply-kadai-26-cm-with-lid-2-5-litre-deep-cooki-mwuawvpn",
-   "borosil-27-cm-hard-anodized-flat-tawa-aluminium-grade-3003-glossy-exterior-matt--mwd46kfc",
-   "crystal-tripro-triply-stainless-steel-saucepan-with-lid-14-cm-induction-bottom-mwchwn4m",
-   "signoraware-shake-n-shake-bpa-free-plastic-bottle-500mlx2-setof2-black-mwpxserh"
-  ],
-  "voice": "raunak",
-  "lang": "en",
-  "style": "fastcut",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b195c259bb0b979dd0d7808",
-   "facebook": "6b195c269bb0b979dd0d7847",
-   "youtube": "6b195c26356f3c99d6fc26ac"
-  }
- },
- {
-  "date": "2026-12-10",
-  "slot": "am",
-  "format": "guess",
-  "hook": "QUIZ TIME: Guess these 3 skincare deal prices",
-  "slugs": [
-   "livon-professional-hydrating-serum-for-women-men-mwqs6uwn",
-   "vaseline-cloud-soft-light-moisturiser-300-ml-for-plump-soft-skin-with-ceramides--mwgqapmb",
-   "wild-stone-7-essentials-grooming-kit-with-ultra-sensual-after-shave-lotion-50ml--mwtlzpks"
-  ],
-  "voice": "muskaan",
-  "lang": "hi",
-  "style": "fastcut",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b1a4c47ea9a707d394b79e2",
-   "facebook": "6b1a4c48ea9a707d394b79e3",
-   "youtube": "6b1a4c48563a660e27a2556b"
+  {
+    "date": "2026-12-01",
+    "slot": "am",
+    "format": "guess",
+    "hook": "QUIZ TIME: Guess the price, 3 huge drops",
+    "slugs": [
+      "angle-gold-a2-desi-buffalo-ghee-1000ml-bilona-churned-a2-protein-rich-mx1d513l",
+      "freecultr-men-s-bamboo-elastane-trunks-premium-soft-breathable-fabric-stretchabl-mwqi7ug8",
+      "walltron-rain-shield-elastomeric-exterior-wall-waterproof-coating-paint-4-litre--mwv18flx"
+    ],
+    "theme": "berry",
+    "voice": "neha",
+    "lang": "en",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b0e6fd2cf30ce2bf04ba29b",
+      "facebook": "6b0e6fd20da1630b29d03114",
+      "youtube": "6b0e6fd3ea667602cb967ed7"
+    }
   },
-  "note": "no deals newer than 12 days usable; used 30-day window"
- },
- {
-  "date": "2026-12-10",
-  "slot": "pm",
-  "format": "list",
-  "hook": "4 STEALS UNDER ₹250",
-  "slugs": [
-   "philips-joy-vision-coral-rush-0-5w-led-night-lamp-soft-white-glow-energy-efficie-mwen3ifr",
-   "santoor-moisturizing-shower-gel-with-natural-sandalwood-gardenia-extracts-for-me-mwg97y2z",
-   "wild-stone-ultra-sensual-forest-spice-and-musk-soaps-for-bath-pack-of-6-100gm-ea-mwtg8cie",
-   "parachute-advansed-honey-soft-body-lotion-with-pure-coconut-milk-honey-10-layer--mwqrbznr"
-  ],
-  "voice": "neha",
-  "lang": "en",
-  "style": "fastcut",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b1aad5bc25757311ffd23d8",
-   "facebook": "6b1aad5bba910e99380ed4a4",
-   "youtube": "6b1aad5c619aa8b764fe01da"
+  {
+    "date": "2026-12-01",
+    "slot": "pm",
+    "format": "spotlight",
+    "hook": "DEAL OF THE DAY: 4 lip shades for just ₹599",
+    "slugs": [
+      "sugar-pop-4-in-1-mini-matte-lipcolour-kit-vitamin-e-smudgeproof-long-lasting-wea-mwubzh78"
+    ],
+    "theme": "night",
+    "voice": "muskaan",
+    "lang": "en",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b0ed04ad5642fb763f813d0",
+      "facebook": "6b0ed04b3d2901e2435e8125",
+      "youtube": "6b0ed04b3d2901e2435e8157"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "am",
+    "format": "spotlight",
+    "hook": "DEAL OF THE DAY: Cotton camisole just ₹79",
+    "slugs": [
+      "peerless-wear-cotton-camisole-slip-white-skin-black-xxs-solid-pattern-at-amazon--mx1y9ul1"
+    ],
+    "theme": "teal",
+    "voice": "neha",
+    "lang": "hi",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b0fc01b43b88a018ed1e6ae",
+      "facebook": "6b0fc01b587c7033f5a0de30",
+      "youtube": "6b0fc01c587c7033f5a0de62"
+    },
+    "note": "only 1 unposted eligible deal in 12-day window, so spotlight repeated; AI Awaaz needed model v1 (local patch, not committed)"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "am",
+    "format": "guess",
+    "hook": "QUIZ TIME: Guess the price!",
+    "slugs": [
+      "treo-by-milton-opalware-aurelia-lunis-dinner-set-of-6-serving-for-2-microwave-di-mwz2is2m",
+      "lakme-eyeconic-regime-kit-kajal-0-35g-eyeliner-4-5-ml-mascara-9-ml-pack-of-3-wit-mwxoiqiq",
+      "saffola-honey-active-pure-honey-mwu62psn"
+    ],
+    "theme": "ink",
+    "voice": "raunak",
+    "lang": "en",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b13b5197dfe7571aa37baee",
+      "facebook": "6b13b51a553e4aa09cf72349",
+      "youtube": "6b13b51a7dfe7571aa37bb3b"
+    },
+    "note": "no new deals since 30 Nov; these 3 were last used 28 Nov (7 days ago)"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "pm",
+    "format": "spotlight",
+    "hook": "DEAL OF THE DAY: Pond's face wash just ₹413",
+    "slugs": [
+      "pond-s-bright-beauty-anti-dullness-brightening-facewash-with-niacinamide-for-bri-mwxvmnq7"
+    ],
+    "theme": "teal",
+    "voice": "neha",
+    "lang": "hi",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b1415eaad82c0e4501e9201",
+      "facebook": "6b1415eba0f36ef161e05532",
+      "youtube": "6b1415eb13cbf22499f218c7"
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "am",
+    "format": "list",
+    "hook": "SUNDAY STEALS: 4 deals under ₹700",
+    "slugs": [
+      "homedy-quilt-cover-double-bed-with-zipper-blanket-cover-rajai-cover-comforter-co-mwxpk75l",
+      "yamuna-mart-2-in-1-winter-cap-with-scarf-set-woolen-beanie-with-attached-neck-wr-mx0itygt",
+      "cello-modulock-pet-storage-container-for-kitchen-set-of-6-pcs-black-1000ml-x-2-6-mx19ud7b",
+      "nature-purify-mixed-nuts-1kg-almond-cashew-nuts-green-raisins-apricots-black-rai-mwxtk01z"
+    ],
+    "theme": "night",
+    "voice": "muskaan",
+    "lang": "en",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b150633b4760ec00e53165c",
+      "facebook": "6b150633b4760ec00e531686",
+      "youtube": "6b1506341c202fc1dc5f9794"
+    },
+    "note": "slugs last used 29 Nov (7 days ago); no unused deals newer than that"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "pm",
+    "format": "guess",
+    "hook": "QUIZ TIME: Can you guess these 3 prices?",
+    "slugs": [
+      "boroplus-frommaa-gentle-baby-shampoo-200-ml-with-mamra-almonds-kashmiri-kesar-an-mx0ksu8z",
+      "protoner-cricket-tennis-bat-mww34bvu",
+      "parachute-advansed-protein-shampoo-with-coconut-milk-rosemary-up-to-96-hair-fall-mwzwpks7"
+    ],
+    "theme": "berry",
+    "voice": "raunak",
+    "lang": "en",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b1568ce917a597febc908be",
+      "facebook": "6b1568ce8f3fff7d72fa83e5",
+      "youtube": "6b1568cf8f3fff7d72fa843d"
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "am",
+    "format": "spotlight",
+    "hook": "DEAL OF THE DAY: Steel lunch box just ₹427",
+    "slugs": [
+      "grab-fast-milton-steel-smart-lunch-box-mx2w3vjz"
+    ],
+    "theme": "teal",
+    "voice": "muskaan",
+    "lang": "hi",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b16579185735df213a01371",
+      "facebook": "6b16579134ef1bbed70736de",
+      "youtube": "6b16579285735df213a0140a"
+    },
+    "note": "no new deals since 30 Nov; only 2 deals not used in last 7 days, so spotlight"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "pm",
+    "format": "spotlight",
+    "hook": "DEAL OF THE DAY: Half price scalp oil comb, just ₹499",
+    "slugs": [
+      "scalp-liquid-applicator-comb-with-roller-balls-and-fine-teeth-for-hair-care-7-ro-mx1z3pln"
+    ],
+    "theme": "night",
+    "voice": "neha",
+    "lang": "en",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b16b9074389feb855091e8a",
+      "facebook": "6b16b9080063dd30283ca810",
+      "youtube": "6b16b9094389feb8550920c5"
+    },
+    "note": "spotlight repeated: only 1 eligible deal not used in last 7 days (new deals since 1 Dec have no MRP); slug last used 30 Nov"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "am",
+    "format": "spotlight",
+    "hook": "DEAL OF THE DAY: 1 litre A2 ghee just ₹978",
+    "slugs": [
+      "angle-gold-a2-desi-buffalo-ghee-1000ml-bilona-churned-a2-protein-rich-mx1d513l"
+    ],
+    "theme": "berry",
+    "voice": "raunak",
+    "lang": "en",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b17a8b0eec48920d0f2fccc",
+      "facebook": "6b17a8b1e9a01f6c1caa087b",
+      "youtube": "6b17a8b1ee2d0d48821be20b"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "pm",
+    "format": "list",
+    "hook": "4 deals UNDER ₹200",
+    "slugs": [
+      "dabur-herb-l-activated-charcoal-toothpaste-360g-120g-x3-pack-of-3-whitening-blac-mw0cfwda",
+      "the-derma-co-sali-cinamide-anti-acne-face-wash-with-2-salicylic-acid-2-niacinami-mv3ldgdd",
+      "parachute-advansed-coco-nourish-body-lotion-with-pure-coconut-milk-100-natural-d-mvdsd0b4",
+      "fiama-shower-gel-body-wash-blackcurrant-bearberry-750ml-moisturizing-body-wash-w-mvaok2w8"
+    ],
+    "voice": "muskaan",
+    "lang": "hi",
+    "style": "fastcut",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b180a8b82c10b8bada5b94d",
+      "facebook": "6b180a8c6c6615a05d7aab45",
+      "youtube": "6b180a8c4a6c874807e96150"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "am",
+    "format": "guess",
+    "hook": "QUIZ TIME: 3 deals up to 72% off, guess the prices",
+    "slugs": [
+      "kwality-choco-flakes-1-2-kg-crispy-wholesome-cereal-made-with-whole-wheat-zero-m-mwp80adc",
+      "milton-wondermeal-small-inner-stainless-steel-tiffin-box-490-ml-sky-blue-2-leak--mw985q6g",
+      "homedy-warm-cozy-hot-elastic-fitted-bedsheet-with-2-pillow-covers-for-winter-sof-mwqni5qn"
+    ],
+    "voice": "neha",
+    "lang": "en",
+    "style": "fastcut",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b18faace4418da6b9f564ae",
+      "facebook": "6b18faade4418da6b9f564fd",
+      "youtube": "6b18faade863bd92c5ff1571"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "pm",
+    "format": "list",
+    "hook": "KITCHEN DEALS UNDER ₹999",
+    "slugs": [
+      "bombay-kookware-stainless-steel-triply-kadai-26-cm-with-lid-2-5-litre-deep-cooki-mwuawvpn",
+      "borosil-27-cm-hard-anodized-flat-tawa-aluminium-grade-3003-glossy-exterior-matt--mwd46kfc",
+      "crystal-tripro-triply-stainless-steel-saucepan-with-lid-14-cm-induction-bottom-mwchwn4m",
+      "signoraware-shake-n-shake-bpa-free-plastic-bottle-500mlx2-setof2-black-mwpxserh"
+    ],
+    "voice": "raunak",
+    "lang": "en",
+    "style": "fastcut",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b195c259bb0b979dd0d7808",
+      "facebook": "6b195c269bb0b979dd0d7847",
+      "youtube": "6b195c26356f3c99d6fc26ac"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "am",
+    "format": "guess",
+    "hook": "QUIZ TIME: Guess these 3 skincare deal prices",
+    "slugs": [
+      "livon-professional-hydrating-serum-for-women-men-mwqs6uwn",
+      "vaseline-cloud-soft-light-moisturiser-300-ml-for-plump-soft-skin-with-ceramides--mwgqapmb",
+      "wild-stone-7-essentials-grooming-kit-with-ultra-sensual-after-shave-lotion-50ml--mwtlzpks"
+    ],
+    "voice": "muskaan",
+    "lang": "hi",
+    "style": "fastcut",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b1a4c47ea9a707d394b79e2",
+      "facebook": "6b1a4c48ea9a707d394b79e3",
+      "youtube": "6b1a4c48563a660e27a2556b"
+    },
+    "note": "no deals newer than 12 days usable; used 30-day window"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "pm",
+    "format": "list",
+    "hook": "4 STEALS UNDER ₹250",
+    "slugs": [
+      "philips-joy-vision-coral-rush-0-5w-led-night-lamp-soft-white-glow-energy-efficie-mwen3ifr",
+      "santoor-moisturizing-shower-gel-with-natural-sandalwood-gardenia-extracts-for-me-mwg97y2z",
+      "wild-stone-ultra-sensual-forest-spice-and-musk-soaps-for-bath-pack-of-6-100gm-ea-mwtg8cie",
+      "parachute-advansed-honey-soft-body-lotion-with-pure-coconut-milk-honey-10-layer--mwqrbznr"
+    ],
+    "voice": "neha",
+    "lang": "en",
+    "style": "fastcut",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b1aad5bc25757311ffd23d8",
+      "facebook": "6b1aad5bba910e99380ed4a4",
+      "youtube": "6b1aad5c619aa8b764fe01da"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "am",
+    "format": "guess",
+    "hook": "QUIZ TIME: Kadhai, dry fruits & trunks, guess the prices",
+    "slugs": [
+      "wonderchef-cera-glide-ceramic-kadhai-with-glass-lid-24cm-non-toxic-chemical-pfoa-mwtg4nfy",
+      "bhuvenika-premium-mix-dry-fruits-1000gm-mixed-almonds-cashews-pistachios-raisins-mwf0suaa",
+      "freecultr-men-s-bamboo-elastane-trunks-premium-soft-breathable-fabric-stretchabl-mwqi7ug8"
+    ],
+    "voice": "raunak",
+    "lang": "en",
+    "style": "fastcut",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b1b9e0504d05f6a7375c3fb",
+      "facebook": "6b1b9e05f8a960ad80f24ad1",
+      "youtube": "6b1b9e068bef3245b3604514"
+    },
+    "note": "no unused deals in 12-day window; used 30-day window"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "pm",
+    "format": "list",
+    "hook": "4 cheezein ₹300 se kam mein? (UNDER ₹300)",
+    "slugs": [
+      "vaseline-cocoa-glow-serum-in-lotion-600-ml-100-pure-cocoa-shea-butter-for-glowin-mw0hcmu9",
+      "horlicks-chocolate-nutrition-drink-mvdpdyss",
+      "set-wet-styling-hair-gel-for-men-casually-cool-mvz8qdqh",
+      "dabur-gulabari-shower-gel-250-ml-99-pure-glycerine-gentle-bodywash-himalayan-ros-mw9lrq5c"
+    ],
+    "voice": "neha",
+    "lang": "hi",
+    "style": "fastcut",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b1bfeeeeadb57b0699bc2cf",
+      "facebook": "6b1bfeefbb52d4a6e6668f33",
+      "youtube": "6b1bfeef36ed94699251c953"
+    },
+    "note": "only 3 unused deals in 30-day window; used 60-day window"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "am",
+    "format": "spotlight",
+    "hook": "DEAL OF THE DAY: 4L waterproof wall coating under ₹1000",
+    "slugs": [
+      "walltron-rain-shield-elastomeric-exterior-wall-waterproof-coating-paint-4-litre--mwv18flx"
+    ],
+    "voice": "muskaan",
+    "lang": "en",
+    "style": "fastcut",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b1cefa5eb81417f37f37e42",
+      "facebook": "6b1cefa5669944ad5fbb9771",
+      "youtube": "6b1cefa66424bceeb200a391"
+    },
+    "note": "no unused deals in 12-day window; used 30-day window"
   }
- },
- {
-  "date": "2026-12-11",
-  "slot": "am",
-  "format": "guess",
-  "hook": "QUIZ TIME: Kadhai, dry fruits & trunks, guess the prices",
-  "slugs": [
-   "wonderchef-cera-glide-ceramic-kadhai-with-glass-lid-24cm-non-toxic-chemical-pfoa-mwtg4nfy",
-   "bhuvenika-premium-mix-dry-fruits-1000gm-mixed-almonds-cashews-pistachios-raisins-mwf0suaa",
-   "freecultr-men-s-bamboo-elastane-trunks-premium-soft-breathable-fabric-stretchabl-mwqi7ug8"
-  ],
-  "voice": "raunak",
-  "lang": "en",
-  "style": "fastcut",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b1b9e0504d05f6a7375c3fb",
-   "facebook": "6b1b9e05f8a960ad80f24ad1",
-   "youtube": "6b1b9e068bef3245b3604514"
-  },
-  "note": "no unused deals in 12-day window; used 30-day window"
- },
- {
-  "date": "2026-12-11",
-  "slot": "pm",
-  "format": "list",
-  "hook": "4 cheezein ₹300 se kam mein? (UNDER ₹300)",
-  "slugs": [
-   "vaseline-cocoa-glow-serum-in-lotion-600-ml-100-pure-cocoa-shea-butter-for-glowin-mw0hcmu9",
-   "horlicks-chocolate-nutrition-drink-mvdpdyss",
-   "set-wet-styling-hair-gel-for-men-casually-cool-mvz8qdqh",
-   "dabur-gulabari-shower-gel-250-ml-99-pure-glycerine-gentle-bodywash-himalayan-ros-mw9lrq5c"
-  ],
-  "voice": "neha",
-  "lang": "hi",
-  "style": "fastcut",
-  "engine": "aiawaaz",
-  "buffer": {
-   "instagram": "6b1bfeeeeadb57b0699bc2cf",
-   "facebook": "6b1bfeefbb52d4a6e6668f33",
-   "youtube": "6b1bfeef36ed94699251c953"
-  },
-  "note": "only 3 unused deals in 30-day window; used 60-day window"
- }
 ]
