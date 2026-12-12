@@ -435,5 +435,27 @@
       "youtube": "6b1cefa66424bceeb200a391"
     },
     "note": "no unused deals in 12-day window; used 30-day window"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "pm",
+    "format": "list",
+    "hook": "4 STEALS UNDER ₹500 (daily-use deals)",
+    "slugs": [
+      "ariel-power-gel-liquid-detergent-for-top-load-semi-auto-4kg-removes-100-dried-st-mvdts5pg",
+      "park-avenue-premium-men-s-soaps-for-bath-good-morning-125g-pack-of-4-enriched-wi-mvw4hk5k",
+      "parker-vector-standard-roller-ball-blue-1-count-pack-of-1-9000017248-mw7e7b5c",
+      "manicure-and-pedicure-grooming-kit-with-foldover-case-multicolor-nail-clippers-s-mvdn2p02"
+    ],
+    "voice": "raunak",
+    "lang": "en",
+    "style": "fastcut",
+    "engine": "aiawaaz",
+    "buffer": {
+      "instagram": "6b1d5136f30f22d706cc5616",
+      "facebook": "6b1d5137eb81417f3710a702",
+      "youtube": "6b1d5137669944ad5fd85b41"
+    },
+    "note": "only 2 unused deals in 30-day window; used 60-day window"
   }
 ]
