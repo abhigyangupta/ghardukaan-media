@@ -1,0 +1,113 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hi",
+ "format": "story",
+ "pillar": "science",
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+  "http://dx.doi.org/10.3897/zookeys.1299.200673"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] साठ साल से जार में... और नई प्रजाति?",
+   "cap": "*60 saal* se jar mein... aur *nayi species*?",
+   "hero": "60 SAAL JAR MEIN",
+   "bg": {
+    "kinetic": "JAR"
+   }
+  },
+  {
+   "vo": "उन्नीस सौ पैंसठ में मेक्सिको का एक साँप मिला।",
+   "cap": "*1965* mein Mexico ka ek saanp mila",
+   "hero": "1965",
+   "bg": {
+    "kinetic": "1965"
+   }
+  },
+  {
+   "vo": "उसे अमेरिका के एक म्यूज़ियम कलेक्शन में रख दिया गया।",
+   "cap": "America ke ek *museum collection* mein rakh diya",
+   "bg": {
+    "kinetic": "MUSEUM"
+   }
+  },
+  {
+   "vo": "[excited] फिर, दो हज़ार बाईस में...",
+   "cap": "Phir, *2022* mein...",
+   "bg": {
+    "kinetic": "2022"
+   }
+  },
+  {
+   "vo": "एक रिसर्चर ने इसकी पीठ पर एक लंबी धारी देखी।",
+   "cap": "Ek researcher ne peeth par *lambi dhaari* dekhi",
+   "bg": {
+    "kinetic": "DHAARI"
+   }
+  },
+  {
+   "vo": "टीम ने हर साँप के करीब पचास फ़ीचर्स नापे।",
+   "cap": "Team ne har saanp ke *~50 features* naape",
+   "hero": "50 FEATURES",
+   "bg": {
+    "kinetic": "NAAP"
+   }
+  },
+  {
+   "vo": "चार महीने, पाँच-छह मिलती-जुलती प्रजातियों से मिलान।",
+   "cap": "*4 mahine*, 5–6 milti-julti species se milaan",
+   "bg": {
+    "kinetic": "4 MAHINE"
+   }
+  },
+  {
+   "vo": "फिर मेक्सिको में ऐसे छह और साँप मिले।",
+   "cap": "Phir Mexico mein aise *6 aur* saanp mile",
+   "bg": {
+    "kinetic": "MEXICO"
+   }
+  },
+  {
+   "vo": "डीएनए में करीब पाँच प्रतिशत का फ़र्क।",
+   "cap": "DNA mein *~5%* ka fark",
+   "hero": "5% ALAG",
+   "flash": true,
+   "bg": {
+    "kinetic": "DNA"
+   }
+  },
+  {
+   "vo": "[excited] <break time=\"0.4s\"/> नतीजा: एक नई प्रजाति! थैमनोफ़िस सिटलाल्टेपेटल।",
+   "cap": "Nateeja: *nayi species!* Thamnophis citlaltepetl",
+   "hero": "NAYI SPECIES!",
+   "shake": true,
+   "bg": {
+    "kinetic": "NAYI"
+   }
+  },
+  {
+   "vo": "पर इसके पहाड़ी बादल-जंगल आधे से ज़्यादा खो चुके हैं।",
+   "cap": "Par iske *cloud forest* aadhe se zyada kho chuke",
+   "bg": {
+    "kinetic": "JUNGLE"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जो कहता है म्यूज़ियम बोरिंग है।",
+   "cap": "Ye us dost ko bhejo jo kehta hai *museum boring* hai",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "hero": "RANDOM… YA RELEVANT?",
+   "bg": {
+    "kinetic": "JAR"
+   }
+  }
+ ]
+}
