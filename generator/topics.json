@@ -3024,5 +3024,396 @@
     ],
     "voice": "muskaan",
     "lang": "en"
+  },
+  {
+    "id": "upi-paisa-kahan-quiz",
+    "format": "quiz",
+    "theme": "indigo",
+    "yt_title": "Quiz: customer ka paisa kahan jaata hai?",
+    "caption": "Quiz time! 🧠 GharDukaan pe customer pay kare, to paisa kahan jaata hai?\n\nA) Pehle GharDukaan ke paas\nB) Seedha aapke UPI mein\n\nJawab video mein! Aur har bikri pe 0% commission.\n\nAapka jawab kya tha? Comment karo!",
+    "hashtags": "#GharDukaan #Quiz #UPI #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "quiz",
+        "q": "Customer ka paisa kahan jaata hai?",
+        "opts": [
+          "Pehle GharDukaan ke paas",
+          "Seedha aapke UPI mein"
+        ],
+        "ans": 1,
+        "vo": "[curious] क्विज़! घरदुकान पर ग्राहक पेमेंट करे, तो पैसा कहाँ जाता है? पहले घरदुकान के पास, या सीधा आपके पास?",
+        "cap": "Quiz! GharDukaan pe customer pay kare, to paisa kahan jaata hai? Pehle GharDukaan ke paas, ya seedha aapke paas?"
+      },
+      {
+        "kind": "quiz",
+        "reveal": true,
+        "q": "Customer ka paisa kahan jaata hai?",
+        "opts": [
+          "Pehle GharDukaan ke paas",
+          "Seedha aapke UPI mein"
+        ],
+        "ans": 1,
+        "why": "Customer seedha aapki UPI ID pe pay karta hai",
+        "vo": "सही जवाब, <break time=\"0.4s\"/> सीधा आपके यूपीआई में! ग्राहक सीधे आपकी यूपीआई आईडी पर पेमेंट करता है।",
+        "cap": "Sahi jawab, seedha aapke UPI mein! Customer seedhe aapki UPI ID pe payment karta hai."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Har bikri pe",
+          "commission"
+        ],
+        "stat": "0%",
+        "sub": "Dukaan Pro mein",
+        "note": "₹99/month, pehle 30 din FREE",
+        "vo": "[warm] और हर बिक्री पर ज़ीरो प्रतिशत कमीशन। प्रो सिर्फ़ निन्यानवे रुपये महीना।",
+        "cap": "Aur har bikri pe 0% commission. Pro sirf ₹99 mahina."
+      }
+    ]
+  },
+  {
+    "id": "discount-hi-bikri-myth",
+    "format": "myth",
+    "theme": "rose",
+    "yt_title": "Discount do tabhi bikega? Myth ya Sach",
+    "caption": "\"Discount nahi diya to koi nahi khareedega...\" Sach mein? 🤔\n\n• Saaf photo\n• Clear daam\n• Jaldi reply\n\nYe teen cheezein bhi bikri badhati hain, bina ghaate ke.\n\nAap discount dete ho ya nahi? Comment karo!",
+    "hashtags": "#GharDukaan #MythVsFact #PricingTips #HomeBusiness #SmallBusinessIndia #SellerTips",
+    "scenes": [
+      {
+        "kind": "myth",
+        "myth": "Discount do, tabhi bikri hogi",
+        "fact": "Bharosa bechta hai: saaf photo, clear daam, jaldi reply",
+        "vo": "बहुत सेलर सोचते हैं, डिस्काउंट दो तभी बिक्री होगी। <break time=\"0.4s\"/> ये पूरा सच नहीं है।",
+        "cap": "Bahut seller sochte hain, discount do tabhi bikri hogi. Ye poora sach nahi hai."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Bina discount",
+          "bharosa banao"
+        ],
+        "items": [
+          [
+            "1",
+            "Saaf photo"
+          ],
+          [
+            "2",
+            "Clear daam likho"
+          ],
+          [
+            "3",
+            "Jaldi reply karo"
+          ]
+        ],
+        "vo": "साफ़ फ़ोटो लगाइए, दाम साफ़ लिखिए, और ग्राहक को जल्दी जवाब दीजिए।",
+        "cap": "Saaf photo lagao, daam saaf likho, aur customer ko jaldi jawab do."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Har cheez pe",
+          "discount?"
+        ],
+        "stat": "₹0",
+        "sub": "ghaata nahi",
+        "note": "Offer do, par soch samajh ke",
+        "vo": "[warm] ऑफ़र कभी-कभी दीजिए, पर हर चीज़ पर डिस्काउंट देकर अपना मुनाफ़ा मत गँवाइए।",
+        "cap": "Offer kabhi-kabhi do, par har cheez pe discount dekar apna munafa mat gawaao."
+      }
+    ]
+  },
+  {
+    "id": "address-adhoora-skit-en",
+    "format": "skit",
+    "theme": "night",
+    "lang": "en",
+    "yt_title": "Incomplete address = late delivery. Fix it like this",
+    "caption": "Customer sent half an address? 📦\n\n• Ask for the pin code\n• Ask for a landmark\n• Confirm a phone number for delivery\n\nSave this for your next order!",
+    "hashtags": "#GharDukaan #DeliveryTips #HomeBusiness #SmallBusinessIndia #SellerTips #WhatsAppBusiness",
+    "scenes": [
+      {
+        "kind": "chat",
+        "head": [
+          "Where is",
+          "my order?"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "c",
+            "Where is my order? It's been 2 days"
+          ],
+          [
+            "s",
+            "Delivery boy couldn't find the house"
+          ],
+          [
+            "c",
+            "But I sent my address!"
+          ]
+        ],
+        "vo": "The order was ready, but the address was incomplete, so the delivery got stuck and the customer got upset.",
+        "cap": "The order was ready, but the address was incomplete, so the delivery got stuck and the customer got upset."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Before you",
+          "ship"
+        ],
+        "items": [
+          [
+            "1",
+            "Ask for the pin code"
+          ],
+          [
+            "2",
+            "Ask for a landmark"
+          ],
+          [
+            "3",
+            "Confirm a phone number"
+          ]
+        ],
+        "vo": "Before you ship, ask for the pin code, a nearby landmark, and a phone number for delivery.",
+        "cap": "Before you ship, ask for the pin code, a nearby landmark, and a phone number for delivery."
+      },
+      {
+        "kind": "chat",
+        "head": [
+          "Delivered",
+          "on time"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "s",
+            "Pin code and landmark please?"
+          ],
+          [
+            "c",
+            "Near the temple, here's my pin code"
+          ],
+          [
+            "c",
+            "Got it today, thank you!"
+          ]
+        ],
+        "vo": "[happy] One quick question before shipping saves a lot of trouble later.",
+        "cap": "One quick question before shipping saves a lot of trouble later."
+      }
+    ]
+  },
+  {
+    "id": "logo-banner-demo",
+    "format": "demo",
+    "theme": "marigold",
+    "yt_title": "Apni dukaan pe logo aur banner kaise lagayein (app demo)",
+    "caption": "Dukaan ko apna look do! 🎨\n\n• Settings mein Branding kholo\n• Logo aur banner upload karo\n• Save karo\n\nPro plan mein branding shaamil hai. Save karo aur aaj hi try karo!",
+    "hashtags": "#GharDukaan #AppDemo #Branding #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "demo",
+        "clip": "t2a_storefront_branding_policies",
+        "from": 12,
+        "head": [
+          "Apni dukaan ka",
+          "logo lagao"
+        ],
+        "steps": [
+          "Branding kholo",
+          "Logo upload karo"
+        ],
+        "vo": "अपनी दुकान को अपना लुक दीजिए। ब्रांडिंग खोलिए और अपना लोगो अपलोड कीजिए।",
+        "cap": "Apni dukaan ko apna look do. Branding kholo aur apna logo upload karo."
+      },
+      {
+        "kind": "demo",
+        "clip": "t2a_storefront_branding_policies",
+        "from": 20,
+        "head": [
+          "Banner bhi",
+          "lagao"
+        ],
+        "steps": [
+          "Banner upload karo",
+          "Save karo"
+        ],
+        "vo": "[warm] फिर बैनर अपलोड कीजिए और सेव कीजिए। अब आपकी दुकान बिल्कुल आपकी लगती है।",
+        "cap": "Phir banner upload karo aur save karo. Ab aapki dukaan bilkul aapki lagti hai."
+      }
+    ]
+  },
+  {
+    "id": "bestseller-sabse-upar",
+    "format": "tips",
+    "theme": "light",
+    "yt_title": "Sabse zyada bikne wali cheez ko yahan rakho",
+    "caption": "Aapka bestseller kahan dikh raha hai? 👀\n\n• Bestseller ki photo sabse achhi rakho\n• Use status aur bio mein sabse pehle dikhao\n• Uske saath ek combo jodo\n\nSave karo aur apna bestseller comment mein batao!",
+    "hashtags": "#GharDukaan #SellerTips #OnlineDukaan #HomeBusiness #SmallBusinessIndia #WhatsAppStatus",
+    "scenes": [
+      {
+        "kind": "hook",
+        "big": [
+          "Aapka",
+          "BESTSELLER",
+          "kahan hai?"
+        ],
+        "vo": "[excited] आपकी सबसे ज़्यादा बिकने वाली चीज़, क्या ग्राहक को सबसे पहले दिखती है?",
+        "cap": "Aapki sabse zyada bikne wali cheez, kya customer ko sabse pehle dikhti hai?"
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Bestseller ko",
+          "aage rakho"
+        ],
+        "items": [
+          [
+            "1",
+            "Sabse achhi photo"
+          ],
+          [
+            "2",
+            "Status pe sabse pehle"
+          ],
+          [
+            "3",
+            "Saath mein combo"
+          ]
+        ],
+        "vo": "उसकी सबसे अच्छी फ़ोटो लगाइए, स्टेटस पर सबसे पहले दिखाइए, और उसके साथ एक कॉम्बो जोड़िए।",
+        "cap": "Uski sabse achhi photo lagao, status pe sabse pehle dikhao, aur uske saath ek combo jodo."
+      },
+      {
+        "kind": "vs",
+        "head": [
+          "Pehle vs",
+          "Ab"
+        ],
+        "rows": [
+          [
+            "Bestseller chhupa hua",
+            "Sabse pehle dikhta hai"
+          ],
+          [
+            "Akela product",
+            "Combo ke saath"
+          ]
+        ],
+        "vo": "जो पहले से बिक रहा है, उसे आगे रखिए। नए ग्राहक भी वहीं से शुरू करते हैं।",
+        "cap": "Jo pehle se bik raha hai, use aage rakho. Naye customer bhi wahin se shuru karte hain."
+      }
+    ]
+  },
+  {
+    "id": "order-confirm-message-en",
+    "format": "tips",
+    "theme": "night",
+    "lang": "en",
+    "yt_title": "Send this one message after every WhatsApp order",
+    "caption": "Got a WhatsApp order? Send ONE confirm message 📲\n\n• Items and quantity\n• Total amount\n• Delivery day\n\nFewer mix-ups, happier customers. Save this!",
+    "hashtags": "#GharDukaan #WhatsAppBusiness #SellerTips #HomeBusiness #SmallBusinessIndia #OrderManagement",
+    "scenes": [
+      {
+        "kind": "hook",
+        "big": [
+          "After every",
+          "ORDER",
+          "send this"
+        ],
+        "vo": "[excited] Most order mix-ups can be avoided with just one message.",
+        "cap": "Most order mix-ups can be avoided with just one message."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Your confirm",
+          "message"
+        ],
+        "items": [
+          [
+            "1",
+            "Items and quantity"
+          ],
+          [
+            "2",
+            "Total amount"
+          ],
+          [
+            "3",
+            "Delivery day"
+          ]
+        ],
+        "vo": "When an order comes in on WhatsApp, reply with the items and quantity, the total amount, and the delivery day.",
+        "cap": "When an order comes in on WhatsApp, reply with the items and quantity, the total amount, and the delivery day."
+      },
+      {
+        "kind": "vs",
+        "head": [
+          "Without vs",
+          "With"
+        ],
+        "rows": [
+          [
+            "Wrong size, wrong day",
+            "Everything agreed"
+          ],
+          [
+            "Payment confusion",
+            "Total is clear"
+          ]
+        ],
+        "vo": "[warm] The customer checks it once, and you both agree before you pack.",
+        "cap": "The customer checks it once, and you both agree before you pack."
+      }
+    ]
+  },
+  {
+    "id": "ai-photo-plan-quiz",
+    "format": "quiz",
+    "theme": "night",
+    "yt_title": "Quiz: photo se product banane wala AI kis plan mein?",
+    "caption": "Quiz time! 🧠 Photo se product banane wala AI kis plan mein milta hai?\n\nA) Dukaan Pro\nB) Dukaan Premium\n\nJawab video mein hai!\n\nAapka jawab kya tha? Comment karo!",
+    "hashtags": "#GharDukaan #Quiz #AI #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "quiz",
+        "q": "Photo se product banane wala AI?",
+        "opts": [
+          "Dukaan Pro",
+          "Dukaan Premium"
+        ],
+        "ans": 1,
+        "vo": "[curious] क्विज़! फ़ोटो से प्रोडक्ट बनाने वाला एआई, किस प्लान में मिलता है? प्रो या प्रीमियम?",
+        "cap": "Quiz! Photo se product banane wala AI, kis plan mein milta hai? Pro ya Premium?"
+      },
+      {
+        "kind": "quiz",
+        "reveal": true,
+        "q": "Photo se product banane wala AI?",
+        "opts": [
+          "Dukaan Pro",
+          "Dukaan Premium"
+        ],
+        "ans": 1,
+        "why": "AI tools sirf Premium mein hain",
+        "vo": "सही जवाब, <break time=\"0.4s\"/> प्रीमियम! फ़ोटो से प्रोडक्ट, आवाज़ से प्रोडक्ट, और एआई डिस्क्रिप्शन, सब प्रीमियम में।",
+        "cap": "Sahi jawab, Premium! Photo se product, awaaz se product, aur AI description, sab Premium mein."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Dukaan Premium",
+          "AI ke saath"
+        ],
+        "stat": "₹199",
+        "sub": "har mahine",
+        "note": "Ya ₹1,999 saal ka",
+        "vo": "प्रीमियम एक सौ निन्यानवे रुपये महीना है। बिना एआई के शुरू करना हो, तो प्रो के पहले तीस दिन फ़्री।",
+        "cap": "Premium ₹199 mahina hai. Bina AI ke shuru karna ho, to Pro ke pehle 30 din free."
+      }
+    ]
   }
 ]
