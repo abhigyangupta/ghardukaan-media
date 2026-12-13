@@ -1,0 +1,16 @@
+{"brand":"gd","voice":"AIA-93NF-GQ4P-2MWM","speed":1.05,"beats":[
+{"vo":"[surprised] ऑनलाइन दुकान में हज़ारों रुपये?","cap":"Online dukaan mein *hazaaron* rupaye?","hero":"HAZAARON LAGENGE?","flash":true,
+ "bg":{"clip":"tutorials/t1c_upi_and_approval.mp4","t":22.0,"box":[[540,960,1080],[540,700,760]]}},
+{"vo":"बहुत लोग यही सोचते हैं।","cap":"Bahut log *yahi* sochte hain","bg":{"clip":"tutorials/t2a_storefront_branding_policies.mp4","t":0.5,"box":[[540,960,1080],[540,900,800]]}},
+{"vo":"[excited] पर ये गलत है!","cap":"Par ye *GALAT* hai!","hero":"MYTH!","shake":true,
+ "bg":{"clip":"tutorials/t1c_upi_and_approval.mp4","t":13.0,"box":[[540,960,1080],[540,700,900]],"blur":12}},
+{"vo":"प्रो सिर्फ़ निन्यानवे रुपये महीना।","cap":"Pro sirf *₹99* mahina","hero":"₹99/month","bg":{"clip":"tutorials/t1c_upi_and_approval.mp4","t":13.2,"box":[[575,1135,700],[575,1135,560]]}},
+{"vo":"अनलिमिटेड प्रोडक्ट,","cap":"*Unlimited* products","bg":{"clip":"tutorials/t1c_upi_and_approval.mp4","t":12.0,"box":[[540,960,1080],[540,760,640]]}},
+{"vo":"अपना दुकान लिंक,","cap":"Apna *dukaan link*","bg":{"clip":"tutorials/t1c_upi_and_approval.mp4","t":22.0,"box":[[540,1150,900],[540,1150,640]]}},
+{"vo":"और हर बिक्री पर ज़ीरो प्रतिशत कमीशन।","cap":"Har bikri pe *0% commission*","hero":"0% COMMISSION","bg":{"clip":"tutorials/t1c_upi_and_approval.mp4","t":12.0,"box":[[540,800,760],[540,840,600]]}},
+{"vo":"शुरू करने के लिए कार्ड चाहिए?","cap":"Shuru karne ke liye *card* chahiye?","bg":{"clip":"tutorials/t1c_upi_and_approval.mp4","t":22.0,"box":[[540,960,1080],[520,1380,760]]}},
+{"vo":"बिल्कुल नहीं!","cap":"Bilkul *nahi!*","bg":{"clip":"tutorials/t1c_upi_and_approval.mp4","t":16.0,"box":[[540,960,1080],[570,1100,820]]}},
+{"vo":"[warm] पहले तीस दिन बिल्कुल फ़्री।","cap":"Pehle *30 din* bilkul *FREE*","hero":"30 DIN FREE","bg":{"clip":"tutorials/t1c_upi_and_approval.mp4","t":13.0,"box":[[540,700,900],[540,600,700]]}},
+{"vo":"ये उस दोस्त को भेजो जो घर से बिज़नेस करती है।","cap":"Ye us *dost* ko bhejo jo ghar se *business* karti hai","bg":{"clip":"tutorials/t2a_storefront_branding_policies.mp4","t":8.0,"box":[[540,960,1080],[540,1000,860]]}},
+{"vo":"घरदुकान डॉट शॉप","cap":"","bg":{"clip":"tutorials/t1c_upi_and_approval.mp4","t":30.5,"box":[[540,960,1080],[540,1000,1000]]}}
+]}
