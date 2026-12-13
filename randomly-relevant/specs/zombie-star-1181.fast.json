@@ -1,0 +1,109 @@
+{
+ "brand": "rr",
+ "voice": "AIA-STFX-F2JT-6HWQ",
+ "speed": 1.05,
+ "lang": "en",
+ "format": "quiz",
+ "pillar": "space",
+ "sources": [
+  "https://scitechdaily.com/a-star-exploded-850-years-ago-somehow-its-still-alive/",
+  "https://www.discovermagazine.com/remnant-from-rare-supernova-seen-nearly-850-years-ago-hides-a-zombie-star-at-its-center-49796",
+  "https://doi.org/10.3847/1538-4357/ae9cb2"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] A star exploded... and survived?",
+   "cap": "A star *EXPLODED*… and *survived?*",
+   "hero": "IT SURVIVED?",
+   "bg": {
+    "kinetic": "BOOM"
+   }
+  },
+  {
+   "vo": "Quick quiz. When did people see it blow up?",
+   "cap": "Quick *quiz*: when did people see it blow up?",
+   "bg": {
+    "kinetic": "QUIZ"
+   }
+  },
+  {
+   "vo": "A, eighteen eighty-one. B, eleven eighty-one. C, eighty-one AD.",
+   "cap": "A: *1881*  B: *1181*  C: *81 AD*",
+   "hero": "A, B OR C?",
+   "bg": {
+    "kinetic": "WHEN?"
+   }
+  },
+  {
+   "vo": "Comment your answer. Three, two, one!",
+   "cap": "Comment your answer… *3, 2, 1*",
+   "count": true,
+   "bg": {
+    "kinetic": "3 2 1"
+   }
+  },
+  {
+   "vo": "[excited] <break time=\"0.4s\"/> B! Eleven eighty-one.",
+   "cap": "*B!* *1181*",
+   "hero": "1181",
+   "flash": true,
+   "bg": {
+    "kinetic": "1181"
+   }
+  },
+  {
+   "vo": "Japanese, Chinese and Arabic sky watchers all recorded it.",
+   "cap": "*Japanese*, *Chinese* and *Arabic* sky watchers recorded it",
+   "bg": {
+    "kinetic": "RECORDED"
+   }
+  },
+  {
+   "vo": "It stayed visible for about one hundred eighty-five days.",
+   "cap": "Visible for about *185 days*",
+   "hero": "185 DAYS",
+   "bg": {
+    "kinetic": "DAYS"
+   }
+  },
+  {
+   "vo": "Today, its leftovers are called Pa thirty.",
+   "cap": "Its leftovers are called *Pa 30*",
+   "bg": {
+    "kinetic": "PA 30"
+   }
+  },
+  {
+   "vo": "About seven thousand five hundred light-years away.",
+   "cap": "About *7,500 light-years* away",
+   "hero": "7,500 LY",
+   "bg": {
+    "kinetic": "FAR"
+   }
+  },
+  {
+   "vo": "And in the middle? The star that refused to die.",
+   "cap": "In the middle: the star that *refused to die*",
+   "hero": "ZOMBIE STAR",
+   "shake": true,
+   "bg": {
+    "kinetic": "ZOMBIE"
+   }
+  },
+  {
+   "vo": "[warm] Send this to the friend who never gives up.",
+   "cap": "Send this to the friend who *never gives up*",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "Random... or relevant?",
+   "cap": "",
+   "hero": "RANDOM… OR RELEVANT?",
+   "bg": {
+    "kinetic": "BOOM"
+   }
+  }
+ ]
+}
