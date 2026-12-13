@@ -477,5 +477,25 @@
    "facebook": "6b1e40f957640054285f1ce8",
    "youtube": "6b1e40fa74fb13340937e735"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "pm",
+  "format": "list",
+  "hook": "3 HOME DEALS UNDER ₹1000",
+  "slugs": [
+   "novo-by-la-opala-opalware-dinner-set-35-pieces-for-family-of-6-rose-garden-micro-mvc9ex1e",
+   "spotzero-by-milton-2-1-flat-mop-i-wash-and-dry-chamber-i-flexible-head-i-premium-mw8x60bu",
+   "grab-face-towel-set-of-6-mvdz14az"
+  ],
+  "voice": "muskaan",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b1ea27357640054287f8961",
+   "facebook": "6b1ea274cc218f1d97aab469",
+   "youtube": "6b1ea274bee0e9daaee4142c"
+  }
  }
 ]
