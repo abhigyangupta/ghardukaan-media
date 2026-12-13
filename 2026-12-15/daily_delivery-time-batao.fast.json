@@ -1,0 +1,251 @@
+{
+"brand": "gd",
+"voice": "AIA-93NF-GQ4P-2MWM",
+"speed": 1.05,
+"beats": [
+{
+"vo": "[curious] हर ग्राहक का पहला सवाल?",
+"cap": "Har customer ka *pehla sawaal*?",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 24.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+760
+]
+]
+},
+"hero": "PEHLA SAWAAL?",
+"flash": true
+},
+{
+"vo": "मेरा ऑर्डर कब आएगा?",
+"cap": "Mera order *kab aayega*?",
+"bg": {
+"clip": "tutorials/t2a_storefront_branding_policies.mp4",
+"t": 0.5,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1150,
+760
+]
+]
+}
+},
+{
+"vo": "जवाब, पूछने से पहले दो।",
+"cap": "Jawab *poochhne se pehle* do",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 22.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+900,
+800
+]
+]
+},
+"hero": "PEHLE BATAO"
+},
+{
+"vo": "ऑर्डर लेते ही डिलीवरी का दिन बताओ।",
+"cap": "Order lete hi *delivery ka din* batao",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 22.5,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1100,
+640
+]
+]
+}
+},
+{
+"vo": "देर हो रही है?",
+"cap": "*Der* ho rahi hai?",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 30.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+760
+]
+]
+}
+},
+{
+"vo": "तो ग्राहक के पूछने से पहले खुद बताओ।",
+"cap": "Customer ke poochhne se *pehle khud* batao",
+"bg": {
+"clip": "tutorials/t2a_storefront_branding_policies.mp4",
+"t": 2.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1100,
+700
+]
+]
+}
+},
+{
+"vo": "और शिप होते ही अपडेट भेजो।",
+"cap": "Ship hote hi *update* bhejo",
+"bg": {
+"clip": "tutorials/t2a_storefront_branding_policies.mp4",
+"t": 28.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+760
+]
+]
+}
+},
+{
+"vo": "जब ग्राहक को पीछे नहीं भागना पड़ता,",
+"cap": "Jab customer ko *peechhe* nahi bhaagna padta",
+"bg": {
+"clip": "tutorials/t2a_storefront_branding_policies.mp4",
+"t": 8.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1100,
+760
+]
+]
+}
+},
+{
+"vo": "[warm] शिकायतें बन जाती हैं रिपीट ऑर्डर।",
+"cap": "Shikayatein ban jaati hain *repeat orders*",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 0.5,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1050,
+760
+]
+]
+},
+"hero": "REPEAT ORDERS"
+},
+{
+"vo": "सेव करो, छोटी आदतें बड़ा भरोसा बनाती हैं।",
+"cap": "*Save* karo, chhoti aadatein bada *bharosa*",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 26.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+800
+]
+]
+}
+},
+{
+"vo": "ये उस दोस्त को भेजो जो घर से बिज़नेस करती है।",
+"cap": "Ye us *dost* ko bhejo jo ghar se *business* karti hai",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 14.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+900,
+800
+]
+]
+}
+},
+{
+"vo": "घरदुकान डॉट शॉप",
+"cap": "",
+"bg": {
+"clip": "tutorials/t1c_upi_and_approval.mp4",
+"t": 30.5,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+1000
+]
+]
+}
+}
+]
+}

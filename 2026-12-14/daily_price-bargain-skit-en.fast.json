@@ -1,0 +1,253 @@
+{
+"brand": "gd",
+"voice": "AIA-93NF-GQ4P-2MWM",
+"speed": 1.05,
+"beats": [
+{
+"vo": "[surprised] दो सौ रुपये कम करोगे?",
+"cap": "*₹200* kam karoge?",
+"bg": {
+"clip": "tutorials/t2a_storefront_branding_policies.mp4",
+"t": 8.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+900,
+700
+]
+]
+},
+"hero": "₹200 KAM?",
+"flash": true
+},
+{
+"vo": "सेलर मान गई...",
+"cap": "Seller *maan* gayi...",
+"bg": {
+"clip": "tutorials/t2a_storefront_branding_policies.mp4",
+"t": 6.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+860
+]
+]
+}
+},
+{
+"vo": "[excited] अब फ़्री डिलीवरी भी चाहिए!",
+"cap": "Ab *free delivery* bhi chahiye!",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 22.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+800,
+760
+]
+]
+},
+"hero": "FREE DELIVERY?!",
+"shake": true
+},
+{
+"vo": "दाम मत घटाओ।",
+"cap": "Daam *mat* ghatao",
+"bg": {
+"clip": "tutorials/t1b_add_first_product.mp4",
+"t": 10.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+900,
+760
+]
+]
+}
+},
+{
+"vo": "बताओ प्रोडक्ट में क्या-क्या लगता है,",
+"cap": "Batao product mein *kya-kya* lagta hai",
+"bg": {
+"clip": "tutorials/t1b_add_first_product.mp4",
+"t": 2.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+760
+]
+]
+}
+},
+{
+"vo": "दाम कम करने की जगह कॉम्बो दो,",
+"cap": "Daam kam nahi, *combo* do",
+"bg": {
+"clip": "tutorials/t3c_categories_new_product.mp4",
+"t": 6.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+760
+]
+]
+},
+"hero": "COMBO DO"
+},
+{
+"vo": "और एक ही फ़िक्स्ड प्राइस लिस्ट रखो।",
+"cap": "Ek hi *fixed price list* rakho",
+"bg": {
+"clip": "tutorials/t2a_storefront_branding_policies.mp4",
+"t": 10.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+800
+]
+]
+}
+},
+{
+"vo": "जब ग्राहक को वैल्यू दिखती है,",
+"cap": "Jab customer ko *value* dikhti hai",
+"bg": {
+"clip": "tutorials/t1b_add_first_product.mp4",
+"t": 8.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+800
+]
+]
+}
+},
+{
+"vo": "मोलभाव अक्सर रुक जाता है,",
+"cap": "*Mol-bhaav* aksar ruk jaata hai",
+"bg": {
+"clip": "tutorials/t2a_storefront_branding_policies.mp4",
+"t": 0.5,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1100,
+860
+]
+]
+}
+},
+{
+"vo": "[warm] और आपका मार्जिन बचता है।",
+"cap": "Aur aapka *margin* bachta hai",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 0.5,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1050,
+760
+]
+]
+},
+"hero": "MARGIN SAFE"
+},
+{
+"vo": "ये उस दोस्त को भेजो जो घर से बिज़नेस करती है।",
+"cap": "Ye us *dost* ko bhejo jo ghar se *business* karti hai",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 14.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+900,
+800
+]
+]
+}
+},
+{
+"vo": "घरदुकान डॉट शॉप",
+"cap": "",
+"bg": {
+"clip": "tutorials/t1c_upi_and_approval.mp4",
+"t": 30.5,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+1000
+]
+]
+}
+}
+]
+}

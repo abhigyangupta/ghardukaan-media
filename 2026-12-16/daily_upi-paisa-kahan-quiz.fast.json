@@ -1,0 +1,256 @@
+{
+"brand": "gd",
+"voice": "AIA-93NF-GQ4P-2MWM",
+"speed": 1.05,
+"beats": [
+{
+"vo": "[curious] क्विज़! पैसा कहाँ जाता है?",
+"cap": "Quiz! *Paisa* kahan jaata hai?",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 2.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+900,
+760
+]
+]
+},
+"hero": "QUIZ TIME",
+"flash": true
+},
+{
+"vo": "ग्राहक घरदुकान पर पेमेंट करे,",
+"cap": "Customer GharDukaan pe *payment* kare",
+"bg": {
+"clip": "tutorials/t2a_storefront_branding_policies.mp4",
+"t": 8.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+800
+]
+]
+}
+},
+{
+"vo": "पहले घरदुकान के पास?",
+"cap": "Pehle *GharDukaan* ke paas?",
+"bg": {
+"clip": "tutorials/t3c_categories_new_product.mp4",
+"t": 6.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+900,
+800
+]
+]
+},
+"hero": "A) GHARDUKAAN?"
+},
+{
+"vo": "या सीधा आपके पास?",
+"cap": "Ya *seedha aapke* paas?",
+"bg": {
+"clip": "tutorials/t2a_storefront_branding_policies.mp4",
+"t": 0.5,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+800
+]
+]
+},
+"hero": "B) SEEDHA AAPKO?"
+},
+{
+"vo": "तीन, दो, एक!",
+"cap": "*3... 2... 1!*",
+"bg": {
+"clip": "tutorials/t1c_upi_and_approval.mp4",
+"t": 13.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+800,
+900
+]
+],
+"blur": 14
+},
+"count": true
+},
+{
+"vo": "[excited] सही जवाब, सीधा आपके यूपीआई में!",
+"cap": "Sahi jawab: *seedha aapke UPI* mein!",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 6.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+800,
+700
+]
+]
+},
+"hero": "SEEDHA UPI!",
+"flash": true
+},
+{
+"vo": "ग्राहक सीधे आपकी यूपीआई आईडी पर पे करता है।",
+"cap": "Customer seedhe aapki *UPI ID* pe pay karta hai",
+"bg": {
+"clip": "tutorials/t1c_upi_and_approval.mp4",
+"t": 3.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+760
+]
+]
+}
+},
+{
+"vo": "[warm] और हर बिक्री पर ज़ीरो प्रतिशत कमीशन।",
+"cap": "Har bikri pe *0% commission*",
+"bg": {
+"clip": "tutorials/t1c_upi_and_approval.mp4",
+"t": 12.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+840,
+600
+]
+]
+},
+"hero": "0% COMMISSION"
+},
+{
+"vo": "प्रो सिर्फ़ निन्यानवे रुपये महीना।",
+"cap": "Pro sirf *₹99* mahina",
+"bg": {
+"clip": "tutorials/t1c_upi_and_approval.mp4",
+"t": 13.2,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+575,
+1135,
+560
+]
+]
+}
+},
+{
+"vo": "आपका जवाब क्या था? कमेंट करो!",
+"cap": "Aapka jawab kya tha? *Comment* karo!",
+"bg": {
+"clip": "tutorials/t2b_upi_qr_delivery.mp4",
+"t": 0.5,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1050,
+760
+]
+]
+}
+},
+{
+"vo": "ये उस दोस्त को भेजो जो घर से बिज़नेस करती है।",
+"cap": "Ye us *dost* ko bhejo jo ghar se *business* karti hai",
+"bg": {
+"clip": "tutorials/t2a_storefront_branding_policies.mp4",
+"t": 2.0,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+860
+]
+]
+}
+},
+{
+"vo": "घरदुकान डॉट शॉप",
+"cap": "",
+"bg": {
+"clip": "tutorials/t1c_upi_and_approval.mp4",
+"t": 30.5,
+"box": [
+[
+540,
+960,
+1080
+],
+[
+540,
+1000,
+1000
+]
+]
+}
+}
+]
+}
