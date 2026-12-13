@@ -1,0 +1,105 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hinglish",
+ "format": "quiz",
+ "pillar": "space",
+ "credit": "Source: ESA via ScienceDaily",
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261210215136.htm"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] सूरज के सबसे पास वाला ग्रह... पहुँचने में कितना वक़्त?",
+   "cap": "Suraj ke sabse paas wala grah... *kitna waqt?*",
+   "bg": {
+    "kinetic": "MERCURY"
+   },
+   "hero": "MERCURY TAK?"
+  },
+  {
+   "vo": "मिशन बेपीकोलंबो, यूरोप और जापान का।",
+   "cap": "Mission *BepiColombo*: Europe + Japan",
+   "bg": {
+    "kinetic": "ESA+JAXA"
+   }
+  },
+  {
+   "vo": "क्विज़: आठ महीने? तीन साल? या आठ साल?",
+   "cap": "Quiz: *8 mahine? 3 saal? 8 saal?*",
+   "bg": {
+    "kinetic": "QUIZ"
+   },
+   "hero": "A, B YA C?"
+  },
+  {
+   "vo": "कमेंट में जवाब दो... तीन, दो, एक!",
+   "cap": "Comment mein jawab do... *3, 2, 1*",
+   "bg": {
+    "kinetic": "3 2 1"
+   },
+   "count": true
+  },
+  {
+   "vo": "[excited] करीब आठ साल!",
+   "cap": "Kareeb *8 saal!*",
+   "bg": {
+    "kinetic": "8"
+   },
+   "hero": "8 SAAL",
+   "flash": true
+  },
+  {
+   "vo": "लॉन्च हुआ था अक्टूबर दो हज़ार अठारह में।",
+   "cap": "Launch: *October 2018*",
+   "bg": {
+    "kinetic": "2018"
+   }
+  },
+  {
+   "vo": "नौ दिसंबर को इसके दो यान अलग हुए।",
+   "cap": "*9 December* ko *2 yaan* alag hue",
+   "bg": {
+    "kinetic": "SPLIT"
+   },
+   "hero": "1 → 2"
+  },
+  {
+   "vo": "यूरोप का एम पी ओ, और जापान का मियो।",
+   "cap": "Europe ka *MPO*, Japan ka *Mio*",
+   "bg": {
+    "kinetic": "MPO + MIO"
+   }
+  },
+  {
+   "vo": "बुध के चारों ओर दो यान भेजने वाला ये पहला मिशन है।",
+   "cap": "Mercury pe *2 yaan* bhejne wala *pehla* mission",
+   "bg": {
+    "kinetic": "FIRST"
+   }
+  },
+  {
+   "vo": "साइंस का काम अप्रैल दो हज़ार सत्ताईस से।",
+   "cap": "Science shuru: *April 2027*",
+   "bg": {
+    "kinetic": "2027"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जो हमेशा कहता है, बस पहुँच रहा हूँ।",
+   "cap": "Ye us dost ko bhejo jo kehta hai *'bas pahunch raha hoon'*",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "bg": {
+    "kinetic": "MERCURY"
+   },
+   "hero": "RANDOM… YA RELEVANT?"
+  }
+ ]
+}

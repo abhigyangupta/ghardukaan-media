@@ -1,0 +1,105 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hi",
+ "format": "myth",
+ "pillar": "myth",
+ "credit": "Source: Science (2026) via ScienceAlert",
+ "sources": [
+  "https://www.sciencealert.com/mysterious-ancient-bread-survived-for-centuries-buried-in-the-amazon-rainforest",
+  "https://doi.org/10.1126/science.aee9865"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] जंगल में मिली फफूंद... असल में ब्रेड थी?",
+   "cap": "Jungle ki 'fungus'... asal mein *bread?*",
+   "bg": {
+    "kinetic": "BREAD?"
+   },
+   "hero": "FUNGUS YA BREAD?"
+  },
+  {
+   "vo": "ब्राज़ील के अमेज़न में ज़मीन से ऐसी पुरानी लोफ़ निकलती हैं।",
+   "cap": "Brazil ke *Amazon* mein zameen se purani loaves",
+   "bg": {
+    "kinetic": "AMAZON"
+   }
+  },
+  {
+   "vo": "दावा: उन्नीस सौ इक्यासी की एक स्टडी ने कहा, ये फफूंद है।",
+   "cap": "Daava: *1981* ki study: ye *fungus* hai",
+   "bg": {
+    "kinetic": "1981"
+   },
+   "hero": "DAAVA"
+  },
+  {
+   "vo": "अब नई रिसर्च ने ऐसी चौवालीस लोफ़ इकट्ठा कीं।",
+   "cap": "Nayi research: *44* loaves ikattha ki",
+   "bg": {
+    "kinetic": "44"
+   }
+  },
+  {
+   "vo": "अंदर ढेर सारे स्टार्च के दाने मिले, जो फफूंद नहीं बनाती।",
+   "cap": "Andar *starch ke daane*, jo fungus nahi banati",
+   "bg": {
+    "kinetic": "STARCH"
+   }
+  },
+  {
+   "vo": "बनी थी कसावा, मक्का, मिर्च और ताड़ के फल से।",
+   "cap": "Bani: *cassava*, *makka*, *mirch*, palm fruit",
+   "bg": {
+    "kinetic": "RECIPE"
+   }
+  },
+  {
+   "vo": "शायद पत्तों में लपेटकर, धुएँ या हल्की आँच पर पकाई गई।",
+   "cap": "Shayad *patton* mein lapet kar, *halki aanch* pe",
+   "bg": {
+    "kinetic": "SMOKE"
+   }
+  },
+  {
+   "vo": "सबसे पुरानी करीब साढ़े सात सौ साल की।",
+   "cap": "Sabse purani *~750 saal*",
+   "bg": {
+    "kinetic": "750"
+   },
+   "hero": "750 SAAL"
+  },
+  {
+   "vo": "[excited] <break time=\"0.4s\"/> फ़ैसला: फफूंद वाला दावा गलत!",
+   "cap": "Faisla: fungus wala daava *GALAT!*",
+   "bg": {
+    "kinetic": "VERDICT"
+   },
+   "hero": "FALSE",
+   "flash": true
+  },
+  {
+   "vo": "आपको क्या लगा था? कमेंट करो।",
+   "cap": "Aapko kya laga tha? *Comment* karo",
+   "bg": {
+    "kinetic": "?"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जो बासी रोटी भी नहीं छोड़ता।",
+   "cap": "Ye us dost ko bhejo jo *baasi roti* bhi nahi chhodta",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "bg": {
+    "kinetic": "BREAD?"
+   },
+   "hero": "RANDOM… YA RELEVANT?"
+  }
+ ]
+}

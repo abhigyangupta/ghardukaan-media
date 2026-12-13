@@ -1,0 +1,111 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hi",
+ "format": "vs",
+ "pillar": "science",
+ "credit": "Source: Lin et al., PNAS (2026) via ScienceAlert",
+ "sources": [
+  "https://www.sciencealert.com/scientists-accidentally-created-unpoppable-bubbles-that-even-survive-being-pierced-by-a-needle"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] सुई चुभाओ... फिर भी बुलबुला नहीं फूटा?",
+   "cap": "Sui chubhao... phir bhi bulbula *nahi phoota?*",
+   "bg": {
+    "kinetic": "BUBBLE"
+   },
+   "hero": "NAHI PHOOTA!"
+  },
+  {
+   "vo": "आम बुलबुला बनाम ये नया बुलबुला।",
+   "cap": "*Aam* bulbula vs *naya* bulbula",
+   "bg": {
+    "kinetic": "VS"
+   },
+   "hero": "AAM vs NAYA"
+  },
+  {
+   "vo": "आम बुलबुला कुछ सेकंड में फूट जाता है।",
+   "cap": "Aam bulbula: *kuch second*",
+   "bg": {
+    "kinetic": "SECONDS"
+   }
+  },
+  {
+   "vo": "[excited] ये वाला बहत्तर घंटे टिका!",
+   "cap": "Ye wala: *72 ghante!*",
+   "bg": {
+    "kinetic": "72 HRS"
+   },
+   "hero": "72 GHANTE",
+   "flash": true
+  },
+  {
+   "vo": "इसकी परत साबुन के बुलबुले से करीब हज़ार गुना मोटी।",
+   "cap": "Parat sabun wale se *~1,000 guna* moti",
+   "bg": {
+    "kinetic": "1000×"
+   }
+  },
+  {
+   "vo": "और आकार में करीब दस गुना बड़ा।",
+   "cap": "Aur volume mein *~10 guna* bada",
+   "bg": {
+    "kinetic": "10×"
+   }
+  },
+  {
+   "vo": "राज़? हल्की वाइब्रेशन।",
+   "cap": "Raaz? Halki *vibration*",
+   "bg": {
+    "kinetic": "VIBRATE"
+   }
+  },
+  {
+   "vo": "वैज्ञानिक तो बुलबुले हटाने की कोशिश कर रहे थे!",
+   "cap": "Scientists bulbule *hataana* chahte the!",
+   "bg": {
+    "kinetic": "OOPS"
+   },
+   "shake": true
+  },
+  {
+   "vo": "पर वाइब्रेशन ने उन्हें और मज़बूत बना दिया।",
+   "cap": "Vibration ne unhe *aur mazboot* banaya",
+   "bg": {
+    "kinetic": "STRONG"
+   }
+  },
+  {
+   "vo": "वाइब्रेशन रुकी, तो बुलबुला झट से फूटा।",
+   "cap": "Vibration ruki, to *jhat se* phoota",
+   "bg": {
+    "kinetic": "POP"
+   }
+  },
+  {
+   "vo": "आप किसकी तरफ़ हो? कमेंट करो।",
+   "cap": "Aap kiski taraf? *Comment* karo",
+   "bg": {
+    "kinetic": "?"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जिसका सब्र कभी नहीं टूटता।",
+   "cap": "Ye us dost ko bhejo jiska *sabr* kabhi nahi toot-ta",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "bg": {
+    "kinetic": "BUBBLE"
+   },
+   "hero": "RANDOM… YA RELEVANT?"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hinglish",
+ "format": "quiz",
+ "pillar": "space",
+ "credit": "Source: NASA LRO via Space.com",
+ "sources": [
+  "https://www.space.com/astronomy/moon/nasa-just-found-a-giant-new-crater-on-the-moon-heres-why-everyones-talking-the-once-in-a-century-discovery"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] चाँद पर बिल्कुल नया गड्ढा?",
+   "cap": "Chaand pe *bilkul naya* gaddha?",
+   "bg": {
+    "kinetic": "MOON"
+   },
+   "hero": "NAYA CRATER!"
+  },
+  {
+   "vo": "नाम: मैकगेचिन। करीब दो सौ बाईस मीटर चौड़ा।",
+   "cap": "Naam: *McGetchin*. *~222 m* chauda",
+   "bg": {
+    "kinetic": "222 M"
+   },
+   "hero": "222 M"
+  },
+  {
+   "vo": "और करीब तैंतालीस मीटर गहरा।",
+   "cap": "Aur *~43 m* gehra",
+   "bg": {
+    "kinetic": "43 M"
+   }
+  },
+  {
+   "vo": "ये बना अप्रैल और मई दो हज़ार चौबीस के बीच।",
+   "cap": "Bana: *April–May 2024* ke beech",
+   "bg": {
+    "kinetic": "2024"
+   }
+  },
+  {
+   "vo": "क्विज़: इतना बड़ा गड्ढा कितनी बार बनता है? हर साल? दस साल में? या सौ साल में एक बार?",
+   "cap": "Quiz: *har saal? 10 saal? 100 saal?*",
+   "bg": {
+    "kinetic": "QUIZ"
+   },
+   "hero": "A, B YA C?"
+  },
+  {
+   "vo": "कमेंट में जवाब दो... तीन, दो, एक!",
+   "cap": "Comment mein jawab do... *3, 2, 1*",
+   "bg": {
+    "kinetic": "3 2 1"
+   },
+   "count": true
+  },
+  {
+   "vo": "[excited] करीब सौ साल में एक बार!",
+   "cap": "Kareeb *100 saal mein ek baar!*",
+   "bg": {
+    "kinetic": "100"
+   },
+   "hero": "1 / 100 SAAL",
+   "flash": true
+  },
+  {
+   "vo": "नासा के लूनर रिकॉनिसेंस ऑर्बिटर की तस्वीरों में दिखा।",
+   "cap": "NASA ke *LRO* ki tasveeron mein dikha",
+   "bg": {
+    "kinetic": "LRO"
+   }
+  },
+  {
+   "vo": "सौर मंडल में अब तक मिला सबसे बड़ा नया गड्ढा।",
+   "cap": "Solar system ka *sabse bada naya* crater",
+   "bg": {
+    "kinetic": "RECORD"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जो रोज़ चाँद की फ़ोटो खींचता है।",
+   "cap": "Ye us dost ko bhejo jo roz *chaand ki photo* kheechta hai",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "bg": {
+    "kinetic": "MOON"
+   },
+   "hero": "RANDOM… YA RELEVANT?"
+  }
+ ]
+}

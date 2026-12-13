@@ -1,0 +1,104 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hinglish",
+ "format": "myth",
+ "pillar": "myth",
+ "credit": "Source: ScienceAlert · MNRAS",
+ "sources": [
+  "https://www.sciencealert.com/the-hunt-for-dyson-spheres-has-narrowed-to-2-particularly-weird-stars"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] एलियन्स की डायसन स्फ़ीयर मिल गई?",
+   "cap": "Aliens ki *Dyson sphere* mil gayi?",
+   "bg": {
+    "kinetic": "ALIENS"
+   },
+   "hero": "ALIENS MILE?"
+  },
+  {
+   "vo": "डायसन स्फ़ीयर, यानी तारे के चारों तरफ़ एनर्जी लेने वाला ढाँचा।",
+   "cap": "Dyson sphere: taare ke chaaron taraf *energy* lene wala dhaancha",
+   "bg": {
+    "kinetic": "SPHERE"
+   }
+  },
+  {
+   "vo": "ऐसा ढाँचा इन्फ़्रारेड में चमकेगा।",
+   "cap": "Aisa dhaancha *infrared* mein chamkega",
+   "bg": {
+    "kinetic": "INFRARED"
+   }
+  },
+  {
+   "vo": "एक प्रोजेक्ट ने करीब पचास लाख तारे जाँचे।",
+   "cap": "Ek project ne *~50 lakh* taare jaanche",
+   "bg": {
+    "kinetic": "SCAN"
+   },
+   "hero": "50 LAKH TAARE"
+  },
+  {
+   "vo": "दस उम्मीदवार बचे।",
+   "cap": "*10* candidates bache",
+   "bg": {
+    "kinetic": "10"
+   }
+  },
+  {
+   "vo": "आठ में पीछे छिपी दूर की गैलेक्सियाँ या दूसरी चीज़ें गड़बड़ी करती दिखीं।",
+   "cap": "*8* mein peeche chhipi *door ki galaxies* dikhi",
+   "bg": {
+    "kinetic": "GALAXY"
+   }
+  },
+  {
+   "vo": "[excited] अब सिर्फ़ दो तारे बचे हैं।",
+   "cap": "Ab sirf *2 taare* bache",
+   "bg": {
+    "kinetic": "2"
+   },
+   "hero": "SIRF 2"
+  },
+  {
+   "vo": "पर रिसर्चर्स को शक है, वहाँ भी पीछे कोई गैलेक्सी हो सकती है।",
+   "cap": "Shak: wahan bhi peeche *galaxy* ho sakti hai",
+   "bg": {
+    "kinetic": "SHAK"
+   }
+  },
+  {
+   "vo": "<break time=\"0.4s\"/> फ़ैसला: एलियन टेक्नोलॉजी साबित नहीं हुई।",
+   "cap": "Faisla: alien tech *sabit nahi*",
+   "bg": {
+    "kinetic": "VERDICT"
+   },
+   "hero": "SABIT NAHI",
+   "flash": true
+  },
+  {
+   "vo": "पहले कुदरती वजहें हटानी होंगी। आपको क्या लगता है? कमेंट करो।",
+   "cap": "Pehle *kudrati wajah* hatao. Aapko kya lagta hai? *Comment* karo",
+   "bg": {
+    "kinetic": "?"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जो हर रोशनी को यूएफ़ओ समझता है।",
+   "cap": "Ye us dost ko bhejo jo har roshni ko *UFO* samajhta hai",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "bg": {
+    "kinetic": "ALIENS"
+   },
+   "hero": "RANDOM… YA RELEVANT?"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hi",
+ "format": "quiz",
+ "pillar": "india",
+ "credit": "Source: Archaeology Magazine · Arkeonews",
+ "sources": [
+  "https://archaeology.org/issues/may-june-2026/digs-discoveries/running-circles-around-the-competition/",
+  "https://arkeonews.net/india-discovers-its-largest-ancient-circular-labyrinth-linked-to-roman-trade-routes/"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] करीब दो हज़ार साल पुरानी भूलभुलैया... महाराष्ट्र में?",
+   "cap": "*~2,000 saal* purani bhool-bhulaiya... *Maharashtra* mein?",
+   "bg": {
+    "kinetic": "MAZE"
+   },
+   "hero": "2000 SAAL PURANI"
+  },
+  {
+   "vo": "पिछले साल सोलापुर के बोरामणी घास के मैदान में मिली।",
+   "cap": "Pichhle saal *Solapur* ke Boramani grasslands mein mili",
+   "bg": {
+    "kinetic": "SOLAPUR"
+   }
+  },
+  {
+   "vo": "पत्थरों के गोल-गोल छल्ले। क्विज़: कितने छल्ले?",
+   "cap": "Pattharon ke gol chhalle. Quiz: *kitne chhalle?*",
+   "bg": {
+    "kinetic": "QUIZ"
+   },
+   "hero": "7? 11? 15?"
+  },
+  {
+   "vo": "कमेंट में जवाब दो... तीन, दो, एक!",
+   "cap": "Comment mein jawab do... *3, 2, 1*",
+   "bg": {
+    "kinetic": "3 2 1"
+   },
+   "count": true
+  },
+  {
+   "vo": "[excited] पंद्रह!",
+   "cap": "*15!*",
+   "bg": {
+    "kinetic": "15"
+   },
+   "hero": "15 CHHALLE",
+   "flash": true
+  },
+  {
+   "vo": "भारत में पहले सबसे ज़्यादा ग्यारह छल्ले मिले थे।",
+   "cap": "India mein pehle max *11 chhalle* mile the",
+   "bg": {
+    "kinetic": "11"
+   }
+  },
+  {
+   "vo": "ये करीब पचास फ़ुट चौड़ी है।",
+   "cap": "Kareeb *50 feet* chaudi",
+   "bg": {
+    "kinetic": "50 FT"
+   }
+  },
+  {
+   "vo": "डेक्कन कॉलेज, पुणे के एक पुरातत्वविद् ने इसकी जानकारी दी।",
+   "cap": "*Deccan College, Pune* ke archaeologist ne bataya",
+   "bg": {
+    "kinetic": "PUNE"
+   }
+  },
+  {
+   "vo": "इसका डिज़ाइन क्रीट के पुराने सिक्कों जैसा है।",
+   "cap": "Design *Crete ke purane sikkon* jaisa",
+   "bg": {
+    "kinetic": "CRETE"
+   }
+  },
+  {
+   "vo": "शायद ये रोमन व्यापारियों के लिए रास्ते का निशान थी।",
+   "cap": "Shayad *Roman vyapariyon* ke liye raaste ka nishaan",
+   "bg": {
+    "kinetic": "ROME"
+   }
+  },
+  {
+   "vo": "वो सोना लाते, और मसाले, रेशम ले जाते।",
+   "cap": "Wo *sona* laate, *masale aur resham* le jaate",
+   "bg": {
+    "kinetic": "TRADE"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जो हमेशा रास्ता भटक जाता है।",
+   "cap": "Ye us dost ko bhejo jo hamesha *raasta bhatak* jaata hai",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "bg": {
+    "kinetic": "MAZE"
+   },
+   "hero": "RANDOM… YA RELEVANT?"
+  }
+ ]
+}

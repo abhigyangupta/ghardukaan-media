@@ -1,0 +1,97 @@
+{
+ "brand": "rr",
+ "voice": "AIA-STFX-F2JT-6HWQ",
+ "speed": 1.05,
+ "lang": "en",
+ "format": "story",
+ "pillar": "india",
+ "credit": "Source: Zoological Survey of India (PIB, Dec 2026)",
+ "sources": [
+  "https://www.insightsonindia.com/2026/12/09/upsc-current-affairs-9-december-2026/",
+  "https://www.karmactive.com/zsi-new-coral-species-blastomussa-angularis-lakshadweep-bangaram-island/"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] A brand-new coral... hiding off Lakshadweep?",
+   "cap": "A *brand-new coral* off *Lakshadweep?*",
+   "bg": {
+    "kinetic": "CORAL"
+   },
+   "hero": "NEW CORAL!"
+  },
+  {
+   "vo": "Thirty-five metres down, near Bangaram Island.",
+   "cap": "*35 m* down, near *Bangaram Island*",
+   "bg": {
+    "kinetic": "DEEP"
+   },
+   "hero": "35 M DEEP"
+  },
+  {
+   "vo": "Zoological Survey of India scientists found it on scuba surveys.",
+   "cap": "*ZSI* scientists, on *scuba* surveys",
+   "bg": {
+    "kinetic": "DIVE"
+   }
+  },
+  {
+   "vo": "It's violet to blue, with green edges inside.",
+   "cap": "*Violet to blue*, with *green* edges",
+   "bg": {
+    "kinetic": "VIOLET"
+   }
+  },
+  {
+   "vo": "Now it has a name: Blastomussa angularis.",
+   "cap": "Name: *Blastomussa angularis*",
+   "bg": {
+    "kinetic": "NAME"
+   }
+  },
+  {
+   "vo": "Angularis, for its angular little cups.",
+   "cap": "*Angularis*: for its *angular* cups",
+   "bg": {
+    "kinetic": "ANGLES"
+   }
+  },
+  {
+   "vo": "[excited] It's only the sixth living species in its group worldwide.",
+   "cap": "Only the *6th* living species in its group",
+   "bg": {
+    "kinetic": "6"
+   },
+   "hero": "#6 WORLDWIDE",
+   "flash": true
+  },
+  {
+   "vo": "And the third one found in India.",
+   "cap": "And the *3rd* in India",
+   "bg": {
+    "kinetic": "INDIA"
+   }
+  },
+  {
+   "vo": "It's also the first time this group was recorded in Lakshadweep.",
+   "cap": "*First* record of this group in Lakshadweep",
+   "bg": {
+    "kinetic": "FIRST"
+   }
+  },
+  {
+   "vo": "[warm] Send this to the friend who dreams of scuba diving.",
+   "cap": "Send this to the friend who *dreams of scuba diving*",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "Random... or relevant?",
+   "cap": "",
+   "bg": {
+    "kinetic": "CORAL"
+   },
+   "hero": "RANDOM… OR RELEVANT?"
+  }
+ ]
+}

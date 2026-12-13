@@ -1,0 +1,104 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hinglish",
+ "format": "story",
+ "pillar": "science",
+ "credit": "Source: Knaust, Geological Magazine (2026)",
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+  "https://doi.org/10.1017/S0016756826100806"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] करोड़ों साल पुरानी... उल्टी?",
+   "cap": "Crore-on saal purani... *ULTI?*",
+   "bg": {
+    "kinetic": "ULTI?"
+   },
+   "hero": "FOSSIL ULTI?"
+  },
+  {
+   "vo": "नॉर्वे के तट से करीब पचास किलोमीटर दूर, समुद्र के नीचे।",
+   "cap": "Norway ke coast se *~50 km* door, samundar ke neeche",
+   "bg": {
+    "kinetic": "NORWAY"
+   }
+  },
+  {
+   "vo": "बीस से ज़्यादा फ़ॉसिल उल्टियाँ मिलीं।",
+   "cap": "*20 se zyada* fossil ultiyan mili",
+   "bg": {
+    "kinetic": "FOSSIL"
+   },
+   "hero": "20+"
+  },
+  {
+   "vo": "अखरोट से लेकर आम जितनी बड़ी!",
+   "cap": "*Akhrot* se lekar *aam* jitni badi!",
+   "bg": {
+    "kinetic": "AAM?"
+   }
+  },
+  {
+   "vo": "ये जुरासिक दौर की चट्टानों में थीं।",
+   "cap": "Ye *Jurassic* daur ki chattanon mein thi",
+   "bg": {
+    "kinetic": "JURASSIC"
+   }
+  },
+  {
+   "vo": "अंदर? सीपियों के खोल, और स्क्विड जैसे जीवों के सख़्त हिस्से।",
+   "cap": "Andar? *Seepiyon ke khol* aur squid jaise jeevon ke hisse",
+   "bg": {
+    "kinetic": "ANDAR"
+   }
+  },
+  {
+   "vo": "[excited] पर मछली की एक भी हड्डी नहीं!",
+   "cap": "Par machhli ki *ek bhi haddi nahi!*",
+   "bg": {
+    "kinetic": "0 FISH"
+   },
+   "shake": true
+  },
+  {
+   "vo": "शायद ये प्लेसियोसॉर की थीं, चार से आठ मीटर लंबे समुद्री सरीसृप।",
+   "cap": "Shayad *plesiosaur* ki: *4–8 m* lambe samudri reptile",
+   "bg": {
+    "kinetic": "REPTILE"
+   },
+   "hero": "PLESIOSAUR"
+  },
+  {
+   "vo": "गहरे में खाना खाया, फिर किनारे आकर उल्टी कर दी।",
+   "cap": "*Gehre* mein khaana, phir *kinare* aakar ulti",
+   "bg": {
+    "kinetic": "KINARA"
+   }
+  },
+  {
+   "vo": "आज के फ़र सील और उल्लू भी अनपचा हिस्सा बाहर निकालते हैं।",
+   "cap": "Aaj ke *fur seal* aur *ullu* bhi anpacha hissa nikaalte hain",
+   "bg": {
+    "kinetic": "SAME"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जो बुफ़े में ज़रूरत से ज़्यादा खा लेता है।",
+   "cap": "Ye us dost ko bhejo jo *buffet* mein zyada kha leta hai",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "bg": {
+    "kinetic": "ULTI?"
+   },
+   "hero": "RANDOM… YA RELEVANT?"
+  }
+ ]
+}

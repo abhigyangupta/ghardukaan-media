@@ -1,0 +1,104 @@
+{
+ "brand": "rr",
+ "voice": "AIA-STFX-F2JT-6HWQ",
+ "speed": 1.05,
+ "lang": "en",
+ "format": "story",
+ "pillar": "science",
+ "credit": "Source: Napoli & Ruebenstahl, PNAS (2026) via Sci.News",
+ "sources": [
+  "https://www.sci.news/paleontology/velociraptors-15249.html"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] Velociraptor... might actually be four different dinosaurs?",
+   "cap": "Velociraptor might be *4 different dinosaurs?*",
+   "bg": {
+    "kinetic": "RAPTOR"
+   },
+   "hero": "1 RAPTOR = 4?"
+  },
+  {
+   "vo": "For decades, these fossils were grouped as one species.",
+   "cap": "For decades: *one species*",
+   "bg": {
+    "kinetic": "ONE"
+   }
+  },
+  {
+   "vo": "Velociraptor mongoliensis, from Asia.",
+   "cap": "*Velociraptor mongoliensis*, Asia",
+   "bg": {
+    "kinetic": "ASIA"
+   }
+  },
+  {
+   "vo": "About seventy-five to seventy-one million years ago.",
+   "cap": "*~75–71 million* years ago",
+   "bg": {
+    "kinetic": "75 MYA"
+   }
+  },
+  {
+   "vo": "Now a new study looked at tiny skull details.",
+   "cap": "New study: *tiny skull details*",
+   "bg": {
+    "kinetic": "SKULL"
+   }
+  },
+  {
+   "vo": "Air spaces, a small opening in the snout, how the bones meet.",
+   "cap": "*Air spaces*, a *snout opening*, bone joints",
+   "bg": {
+    "kinetic": "DETAILS"
+   }
+  },
+  {
+   "vo": "They tested their method on alligators first. Over ninety-three percent accurate.",
+   "cap": "Tested on *alligators* first: *93%+* accurate",
+   "bg": {
+    "kinetic": "TEST"
+   },
+   "hero": "93% ACCURATE"
+  },
+  {
+   "vo": "[excited] Result: two new Velociraptor species...",
+   "cap": "Result: *2 new* Velociraptor species...",
+   "bg": {
+    "kinetic": "NEW"
+   },
+   "hero": "+2 SPECIES",
+   "flash": true
+  },
+  {
+   "vo": "And a whole new genus: Pterolestes.",
+   "cap": "And a new genus: *Pterolestes*",
+   "bg": {
+    "kinetic": "GENUS"
+   }
+  },
+  {
+   "vo": "So maybe not one raptor... but four.",
+   "cap": "Not one raptor... *maybe four*",
+   "bg": {
+    "kinetic": "4"
+   },
+   "shake": true
+  },
+  {
+   "vo": "[warm] Send this to the friend who still loves Jurassic Park.",
+   "cap": "Send this to the friend who still loves *Jurassic Park*",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "Random... or relevant?",
+   "cap": "",
+   "bg": {
+    "kinetic": "RAPTOR"
+   },
+   "hero": "RANDOM… OR RELEVANT?"
+  }
+ ]
+}

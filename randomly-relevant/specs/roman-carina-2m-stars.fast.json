@@ -1,0 +1,97 @@
+{
+ "brand": "rr",
+ "voice": "AIA-STFX-F2JT-6HWQ",
+ "speed": 1.05,
+ "lang": "en",
+ "format": "rapid",
+ "pillar": "space",
+ "credit": "Source: NASA via ScienceDaily",
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] More than two million stars... in one picture?",
+   "cap": "*2 MILLION+* stars in one picture?",
+   "bg": {
+    "kinetic": "STARS"
+   },
+   "hero": "2,000,000 STARS"
+  },
+  {
+   "vo": "NASA's new Roman Space Telescope just did it.",
+   "cap": "NASA's new *Roman* Space Telescope did it",
+   "bg": {
+    "kinetic": "ROMAN"
+   }
+  },
+  {
+   "vo": "Fact one: it's a billion-pixel image.",
+   "cap": "Fact 1: a *billion-pixel* image",
+   "bg": {
+    "kinetic": "PIXELS"
+   },
+   "hero": "1 BILLION PX"
+  },
+  {
+   "vo": "Of the Carina Nebula, about seventy-five hundred light-years away.",
+   "cap": "The *Carina Nebula*, *~7,500 light-years* away",
+   "bg": {
+    "kinetic": "CARINA"
+   }
+  },
+  {
+   "vo": "Fact two: Roman made it in about nine hours.",
+   "cap": "Fact 2: made in about *9 hours*",
+   "bg": {
+    "kinetic": "9 HRS"
+   },
+   "hero": "9 HOURS"
+  },
+  {
+   "vo": "Older telescopes would have needed more than a month.",
+   "cap": "Older telescopes: *more than a month*",
+   "bg": {
+    "kinetic": "1 MONTH+"
+   }
+  },
+  {
+   "vo": "Fact three: the bright stars have twelve spikes.",
+   "cap": "Fact 3: bright stars have *12 spikes*",
+   "bg": {
+    "kinetic": "SPIKES"
+   },
+   "hero": "12 SPIKES"
+  },
+  {
+   "vo": "They come from the supports that hold its second mirror.",
+   "cap": "From the supports holding its *second mirror*",
+   "bg": {
+    "kinetic": "MIRROR"
+   }
+  },
+  {
+   "vo": "[excited] Next, it will map tens of billions of stars.",
+   "cap": "Next: map *tens of billions* of stars",
+   "bg": {
+    "kinetic": "BILLIONS"
+   },
+   "shake": true
+  },
+  {
+   "vo": "[warm] Send this to the friend who loves stargazing.",
+   "cap": "Send this to the friend who *loves stargazing*",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "Random... or relevant?",
+   "cap": "",
+   "bg": {
+    "kinetic": "STARS"
+   },
+   "hero": "RANDOM… OR RELEVANT?"
+  }
+ ]
+}
