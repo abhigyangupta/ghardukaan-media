@@ -1,23 +1,599 @@
 [
-  {"date": "2026-12-03", "slot": "pm", "id": "mini-moon-2026qq8", "pillar": "space", "format": "custom", "video": "randomly-relevant/2026-12-03/minimoon.mp4", "buffer": {"instagram": "6b1195321f076fa3d5d66896"}},
-  {"date": "2026-12-04", "slot": "am", "id": "mars-jellyfish", "pillar": "myth", "format": ["title", "card", "timeline", "verdict"], "video": "randomly-relevant/2026-12-04/am.mp4", "sources": ["https://www.sciencealert.com/nasa-spotted-a-bizarre-jellyfish-floating-on-mars-heres-what-we-know"], "buffer": {"instagram": "6b12bfdf52f78f3bb223285c"}, "note": "posted late, 4 Dec ~18:58 IST, after the Buffer key was added"},
-  {"date": "2026-12-04", "slot": "pm", "id": "super-ice-habakkuk", "pillar": "science", "format": ["title", "compare", "bars", "stat", "card"], "video": "randomly-relevant/2026-12-04/pm.mp4", "sources": ["https://newatlas.com/engineering/super-ice-new-material/", "https://interestingengineering.com/innovation/super-ice-created-rivals-concrete-in-strength"], "buffer": {"instagram": "6b12bfb79968a0dd8697d905"}},
-  {"date": "2026-12-05", "slot": "am", "id": "welopoai-triple-star", "pillar": "space", "format": ["title", "card", "compare", "card", "quote"], "video": "randomly-relevant/2026-12-05/am.mp4", "sources": ["https://www.popsci.com/science/rare-triple-star-system-near-earth/", "https://nautil.us/astronomers-have-found-a-star-system-that-should-not-exist-1287107/"], "buffer": {"instagram": "6b13ad82eaa13026b6460a4b"}},
-  {"date": "2026-12-05", "slot": "pm", "id": "gold-spot-returns", "pillar": "india", "lang": "en", "format": "story", "scenes": ["title", "timeline", "card", "compare", "card"], "video": "randomly-relevant/2026-12-05/pm.mp4", "sources": ["https://theprint.in/feature/coca-cola-gold-spot-low-sugar-no-sugar/3106393/", "https://www.deccanherald.com/business/gold-spot-to-make-a-comeback-after-26-years-as-coca-cola-plans-re-launch-4228573"], "buffer": {"instagram": "6b140fdf13cbf22499ef2673"}},
-  {"date": "2026-12-06", "slot": "am", "id": "gaia-closest-black-hole", "pillar": "space", "lang": "hinglish", "format": "quiz", "scenes": ["title", "card", "stat", "bars", "card"], "video": "randomly-relevant/2026-12-06/am.mp4", "sources": ["https://iflscience.com/closest-black-hole-to-earth-discovered-among-incredible-new-3d-map-of-the-milky-way-containing-2-billion-stars-85329", "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_discovers_a_new_family_of_black_holes"], "buffer": {"instagram": "6b15001d1c202fc1dc5d5854"}},
-  {"date": "2026-12-06", "slot": "pm", "id": "maryborough-meteorite", "pillar": "science", "lang": "hi", "format": "story", "scenes": ["title", "timeline", "card", "stat", "compare"], "video": "randomly-relevant/2026-12-06/pm.mp4", "sources": ["https://www.businesstoday.in/science/story/gold-hunter-finds-17-kg-rock-in-australia-tries-to-break-it-open-scientists-reveal-it-was-a-meteorite-570158-2026-11-30", "https://en.wikipedia.org/wiki/Maryborough_meteorite"], "buffer": {"instagram": "6b1562838f3fff7d72f77b39"}},
-  {"date": "2026-12-07", "slot": "am", "id": "hera-dart-crater", "pillar": "space", "lang": "en", "format": "rapid", "scenes": ["title", "card", "compare", "card", "stat"], "video": "randomly-relevant/2026-12-07/am.mp4", "sources": ["https://www.sciencealert.com/nasa-crashed-a-spacecraft-into-an-asteroid-4-years-later-we-can-finally-see-the-carnage", "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"], "buffer": {"instagram": "6b1650c934ef1bbed7041f2a"}},
-  {"date": "2026-12-07", "slot": "pm", "id": "hanle-dark-sky", "pillar": "india", "lang": "hinglish", "format": "quiz", "scenes": ["title", "card", "card", "card", "stat"], "video": "randomly-relevant/2026-12-07/pm.mp4", "sources": ["https://www.iiap.res.in/outreach/hdsr/about/", "https://www.iiap.res.in/outreach/hdsr/about/the-hdsr-model", "https://www.tribuneindia.com/news/j-k/stars-align-for-ladakhs-youth-as-hanle-becomes-astro-tourism-hub"], "buffer": {"instagram": "6b16b2d5c611582b05c3dbfe"}},
-  {"date": "2026-12-08", "slot": "am", "id": "mars-boulder-rows", "pillar": "space", "lang": "hi", "format": "story", "scenes": ["title", "card", "stat", "compare", "timeline"], "video": "randomly-relevant/2026-12-08/am.mp4", "sources": ["https://www.uahirise.org/ESP_084798_1550", "https://www.sciencealert.com/nasa-spots-bizarrely-neat-rows-of-boulders-on-mars-scientists-cant-explain-them"], "buffer": {"instagram": "6b17a2c87206e7ff620e133c"}},
-  {"date": "2026-12-08", "slot": "pm", "id": "blue-sucker-130", "pillar": "science", "lang": "en", "format": "quiz", "scenes": ["title", "card", "card", "stat", "card"], "video": "randomly-relevant/2026-12-08/pm.mp4", "sources": ["https://d.umn.edu/news/research-brief-fish-old-montana-blue-sucker-discovered-live-well-over-100-years", "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"], "buffer": {"instagram": "6b1804e6399772a3f09f71e7"}},
-  {"date": "2026-12-09", "slot": "am", "id": "feel-the-jail", "pillar": "india", "lang": "hinglish", "format": "story", "style": "fastcut", "beats": 12, "video": "randomly-relevant/2026-12-09/am.mp4", "sources": ["https://www.barandbench.com/news/be-a-prisoner-for-2k-a-day-hyderabad-jail-launches-prison-tourism-for-citizens", "https://telanganatoday.com/walk-into-a-prison-live-like-an-inmate-and-experience-jail-life-in-telangana"], "buffer": {"instagram": "6b18f4ec22af886300e73673"}},
-  {"date": "2026-12-09", "slot": "pm", "id": "gorilla-living-ladder", "pillar": "science", "lang": "hi", "format": "quiz", "style": "fastcut", "beats": 13, "video": "randomly-relevant/2026-12-09/pm.mp4", "sources": ["https://www.sciencedaily.com/releases/2026/11/261130075010.htm", "http://dx.doi.org/10.1007/s10329-026-01297-6"], "buffer": {"instagram": "6b19567dd0db9e9db458ba83"}},
-  {"date": "2026-12-10", "slot": "am", "id": "moon-soil-potatoes", "pillar": "space", "lang": "en", "format": "story", "style": "fastcut", "beats": 13, "video": "randomly-relevant/2026-12-10/am.mp4", "sources": ["https://www.sciencedaily.com/releases/2026/12/261201005903.htm", "http://dx.doi.org/10.1038/s41526-026-00668-z"], "buffer": {"instagram": "6b1a4596263843d08b453f7d"}},
-  {"date": "2026-12-10", "slot": "pm", "id": "geminids-rock-comet", "pillar": "space", "lang": "en", "format": "story", "style": "prerendered", "beats": null, "video": "randomly-relevant/2026-12-03/geminids.mp4", "sources": [], "buffer": {"instagram": "6b1aa693979f78c6cbbf3289"}},
-  {"date": "2026-12-11", "slot": "am", "id": "giant-weta-comeback", "pillar": "science", "lang": "hinglish", "format": "quiz", "style": "fastcut", "beats": 13, "video": "randomly-relevant/2026-12-11/am.mp4", "sources": ["https://www.sciencedaily.com/releases/2026/11/261130075024.htm", "https://doi.org/10.1002/njz2.70061"], "buffer": {"instagram": "6b1b9857623bb285404f477e"}},
-  {"date": "2026-12-11", "slot": "pm", "id": "disappearing-planet-toi2535", "pillar": "space", "lang": "hi", "format": "story", "style": "fastcut", "beats": 13, "video": "randomly-relevant/2026-12-11/pm.mp4", "sources": ["https://www.sciencedaily.com/releases/2026/12/261209060225.htm", "https://doi.org/10.3847/2041-8213/aeb4a4"], "buffer": {"instagram": "6b1bfa40dd9ca66b8357e730"}},
-  {"date": "2026-12-12", "slot": "am", "id": "dino-teeth-saw", "pillar": "science", "lang": "en", "format": "vs", "style": "fastcut", "beats": 14, "video": "randomly-relevant/2026-12-12/am.mp4", "sources": ["https://www.sciencedaily.com/releases/2026/12/261207182501.htm", "http://dx.doi.org/10.1111/pala.70096"], "buffer": {"instagram": "6b1ce851f30f22d706ad2714"}},
-  {"date": "2026-12-12", "slot": "pm", "id": "sun-silver-55", "pillar": "space", "lang": "hinglish", "format": "quiz", "style": "fastcut", "beats": 13, "video": "randomly-relevant/2026-12-12/pm.mp4", "sources": ["https://www.sciencedaily.com/releases/2026/12/261202080905.htm", "http://dx.doi.org/10.1051/0004-6361/202659578"], "buffer": {"instagram": "6b1d4ad66424bceeb21b80fa"}},
-  {"date": "2026-12-13", "slot": "am", "id": "jar-snake-1965", "pillar": "science", "lang": "hi", "format": "story", "style": "fastcut", "beats": 13, "video": "randomly-relevant/2026-12-13/am.mp4", "sources": ["https://www.sciencedaily.com/releases/2026/12/261207182458.htm", "http://dx.doi.org/10.3897/zookeys.1299.200673"], "buffer": {"instagram": "6b1e3a38cc218f1d978a57b9"}},
-  {"date": "2026-12-13", "slot": "pm", "id": "zombie-star-1181", "pillar": "space", "lang": "en", "format": "quiz", "style": "fastcut", "beats": 12, "video": "randomly-relevant/2026-12-13/pm.mp4", "sources": ["https://scitechdaily.com/a-star-exploded-850-years-ago-somehow-its-still-alive/", "https://www.discovermagazine.com/remnant-from-rare-supernova-seen-nearly-850-years-ago-hides-a-zombie-star-at-its-center-49796", "https://doi.org/10.3847/1538-4357/ae9cb2"], "buffer": {"instagram": "6b1e9de7bee0e9daaee2ee5a"}}
+ {
+  "date": "2026-12-03",
+  "slot": "pm",
+  "id": "mini-moon-2026qq8",
+  "pillar": "space",
+  "format": "custom",
+  "video": "randomly-relevant/2026-12-03/minimoon.mp4",
+  "buffer": {
+   "instagram": "6b1195321f076fa3d5d66896"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "am",
+  "id": "mars-jellyfish",
+  "pillar": "myth",
+  "format": [
+   "title",
+   "card",
+   "timeline",
+   "verdict"
+  ],
+  "video": "randomly-relevant/2026-12-04/am.mp4",
+  "sources": [
+   "https://www.sciencealert.com/nasa-spotted-a-bizarre-jellyfish-floating-on-mars-heres-what-we-know"
+  ],
+  "buffer": {
+   "instagram": "6b12bfdf52f78f3bb223285c"
+  },
+  "note": "posted late, 4 Dec ~18:58 IST, after the Buffer key was added"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "pm",
+  "id": "super-ice-habakkuk",
+  "pillar": "science",
+  "format": [
+   "title",
+   "compare",
+   "bars",
+   "stat",
+   "card"
+  ],
+  "video": "randomly-relevant/2026-12-04/pm.mp4",
+  "sources": [
+   "https://newatlas.com/engineering/super-ice-new-material/",
+   "https://interestingengineering.com/innovation/super-ice-created-rivals-concrete-in-strength"
+  ],
+  "buffer": {
+   "instagram": "6b12bfb79968a0dd8697d905"
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "am",
+  "id": "welopoai-triple-star",
+  "pillar": "space",
+  "format": [
+   "title",
+   "card",
+   "compare",
+   "card",
+   "quote"
+  ],
+  "video": "randomly-relevant/2026-12-05/am.mp4",
+  "sources": [
+   "https://www.popsci.com/science/rare-triple-star-system-near-earth/",
+   "https://nautil.us/astronomers-have-found-a-star-system-that-should-not-exist-1287107/"
+  ],
+  "buffer": {
+   "instagram": "6b13ad82eaa13026b6460a4b"
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "pm",
+  "id": "gold-spot-returns",
+  "pillar": "india",
+  "lang": "en",
+  "format": "story",
+  "scenes": [
+   "title",
+   "timeline",
+   "card",
+   "compare",
+   "card"
+  ],
+  "video": "randomly-relevant/2026-12-05/pm.mp4",
+  "sources": [
+   "https://theprint.in/feature/coca-cola-gold-spot-low-sugar-no-sugar/3106393/",
+   "https://www.deccanherald.com/business/gold-spot-to-make-a-comeback-after-26-years-as-coca-cola-plans-re-launch-4228573"
+  ],
+  "buffer": {
+   "instagram": "6b140fdf13cbf22499ef2673"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "am",
+  "id": "gaia-closest-black-hole",
+  "pillar": "space",
+  "lang": "hinglish",
+  "format": "quiz",
+  "scenes": [
+   "title",
+   "card",
+   "stat",
+   "bars",
+   "card"
+  ],
+  "video": "randomly-relevant/2026-12-06/am.mp4",
+  "sources": [
+   "https://iflscience.com/closest-black-hole-to-earth-discovered-among-incredible-new-3d-map-of-the-milky-way-containing-2-billion-stars-85329",
+   "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_discovers_a_new_family_of_black_holes"
+  ],
+  "buffer": {
+   "instagram": "6b15001d1c202fc1dc5d5854"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "pm",
+  "id": "maryborough-meteorite",
+  "pillar": "science",
+  "lang": "hi",
+  "format": "story",
+  "scenes": [
+   "title",
+   "timeline",
+   "card",
+   "stat",
+   "compare"
+  ],
+  "video": "randomly-relevant/2026-12-06/pm.mp4",
+  "sources": [
+   "https://www.businesstoday.in/science/story/gold-hunter-finds-17-kg-rock-in-australia-tries-to-break-it-open-scientists-reveal-it-was-a-meteorite-570158-2026-11-30",
+   "https://en.wikipedia.org/wiki/Maryborough_meteorite"
+  ],
+  "buffer": {
+   "instagram": "6b1562838f3fff7d72f77b39"
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "am",
+  "id": "hera-dart-crater",
+  "pillar": "space",
+  "lang": "en",
+  "format": "rapid",
+  "scenes": [
+   "title",
+   "card",
+   "compare",
+   "card",
+   "stat"
+  ],
+  "video": "randomly-relevant/2026-12-07/am.mp4",
+  "sources": [
+   "https://www.sciencealert.com/nasa-crashed-a-spacecraft-into-an-asteroid-4-years-later-we-can-finally-see-the-carnage",
+   "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"
+  ],
+  "buffer": {
+   "instagram": "6b1650c934ef1bbed7041f2a"
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "pm",
+  "id": "hanle-dark-sky",
+  "pillar": "india",
+  "lang": "hinglish",
+  "format": "quiz",
+  "scenes": [
+   "title",
+   "card",
+   "card",
+   "card",
+   "stat"
+  ],
+  "video": "randomly-relevant/2026-12-07/pm.mp4",
+  "sources": [
+   "https://www.iiap.res.in/outreach/hdsr/about/",
+   "https://www.iiap.res.in/outreach/hdsr/about/the-hdsr-model",
+   "https://www.tribuneindia.com/news/j-k/stars-align-for-ladakhs-youth-as-hanle-becomes-astro-tourism-hub"
+  ],
+  "buffer": {
+   "instagram": "6b16b2d5c611582b05c3dbfe"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "am",
+  "id": "mars-boulder-rows",
+  "pillar": "space",
+  "lang": "hi",
+  "format": "story",
+  "scenes": [
+   "title",
+   "card",
+   "stat",
+   "compare",
+   "timeline"
+  ],
+  "video": "randomly-relevant/2026-12-08/am.mp4",
+  "sources": [
+   "https://www.uahirise.org/ESP_084798_1550",
+   "https://www.sciencealert.com/nasa-spots-bizarrely-neat-rows-of-boulders-on-mars-scientists-cant-explain-them"
+  ],
+  "buffer": {
+   "instagram": "6b17a2c87206e7ff620e133c"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "pm",
+  "id": "blue-sucker-130",
+  "pillar": "science",
+  "lang": "en",
+  "format": "quiz",
+  "scenes": [
+   "title",
+   "card",
+   "card",
+   "stat",
+   "card"
+  ],
+  "video": "randomly-relevant/2026-12-08/pm.mp4",
+  "sources": [
+   "https://d.umn.edu/news/research-brief-fish-old-montana-blue-sucker-discovered-live-well-over-100-years",
+   "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+  ],
+  "buffer": {
+   "instagram": "6b1804e6399772a3f09f71e7"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "am",
+  "id": "feel-the-jail",
+  "pillar": "india",
+  "lang": "hinglish",
+  "format": "story",
+  "style": "fastcut",
+  "beats": 12,
+  "video": "randomly-relevant/2026-12-09/am.mp4",
+  "sources": [
+   "https://www.barandbench.com/news/be-a-prisoner-for-2k-a-day-hyderabad-jail-launches-prison-tourism-for-citizens",
+   "https://telanganatoday.com/walk-into-a-prison-live-like-an-inmate-and-experience-jail-life-in-telangana"
+  ],
+  "buffer": {
+   "instagram": "6b18f4ec22af886300e73673"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "pm",
+  "id": "gorilla-living-ladder",
+  "pillar": "science",
+  "lang": "hi",
+  "format": "quiz",
+  "style": "fastcut",
+  "beats": 13,
+  "video": "randomly-relevant/2026-12-09/pm.mp4",
+  "sources": [
+   "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+   "http://dx.doi.org/10.1007/s10329-026-01297-6"
+  ],
+  "buffer": {
+   "instagram": "6b19567dd0db9e9db458ba83"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "am",
+  "id": "moon-soil-potatoes",
+  "pillar": "space",
+  "lang": "en",
+  "format": "story",
+  "style": "fastcut",
+  "beats": 13,
+  "video": "randomly-relevant/2026-12-10/am.mp4",
+  "sources": [
+   "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+   "http://dx.doi.org/10.1038/s41526-026-00668-z"
+  ],
+  "buffer": {
+   "instagram": "6b1a4596263843d08b453f7d"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "pm",
+  "id": "geminids-rock-comet",
+  "pillar": "space",
+  "lang": "en",
+  "format": "story",
+  "style": "prerendered",
+  "beats": null,
+  "video": "randomly-relevant/2026-12-03/geminids.mp4",
+  "sources": [],
+  "buffer": {
+   "instagram": "6b1aa693979f78c6cbbf3289"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "am",
+  "id": "giant-weta-comeback",
+  "pillar": "science",
+  "lang": "hinglish",
+  "format": "quiz",
+  "style": "fastcut",
+  "beats": 13,
+  "video": "randomly-relevant/2026-12-11/am.mp4",
+  "sources": [
+   "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "https://doi.org/10.1002/njz2.70061"
+  ],
+  "buffer": {
+   "instagram": "6b1b9857623bb285404f477e"
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "pm",
+  "id": "disappearing-planet-toi2535",
+  "pillar": "space",
+  "lang": "hi",
+  "format": "story",
+  "style": "fastcut",
+  "beats": 13,
+  "video": "randomly-relevant/2026-12-11/pm.mp4",
+  "sources": [
+   "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+   "https://doi.org/10.3847/2041-8213/aeb4a4"
+  ],
+  "buffer": {
+   "instagram": "6b1bfa40dd9ca66b8357e730"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "am",
+  "id": "dino-teeth-saw",
+  "pillar": "science",
+  "lang": "en",
+  "format": "vs",
+  "style": "fastcut",
+  "beats": 14,
+  "video": "randomly-relevant/2026-12-12/am.mp4",
+  "sources": [
+   "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+   "http://dx.doi.org/10.1111/pala.70096"
+  ],
+  "buffer": {
+   "instagram": "6b1ce851f30f22d706ad2714"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "pm",
+  "id": "sun-silver-55",
+  "pillar": "space",
+  "lang": "hinglish",
+  "format": "quiz",
+  "style": "fastcut",
+  "beats": 13,
+  "video": "randomly-relevant/2026-12-12/pm.mp4",
+  "sources": [
+   "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+   "http://dx.doi.org/10.1051/0004-6361/202659578"
+  ],
+  "buffer": {
+   "instagram": "6b1d4ad66424bceeb21b80fa"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "am",
+  "id": "jar-snake-1965",
+  "pillar": "science",
+  "lang": "hi",
+  "format": "story",
+  "style": "fastcut",
+  "beats": 13,
+  "video": "randomly-relevant/2026-12-13/am.mp4",
+  "sources": [
+   "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+   "http://dx.doi.org/10.3897/zookeys.1299.200673"
+  ],
+  "buffer": {
+   "instagram": "6b1e3a38cc218f1d978a57b9"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "pm",
+  "id": "zombie-star-1181",
+  "pillar": "space",
+  "lang": "en",
+  "format": "quiz",
+  "style": "fastcut",
+  "beats": 12,
+  "video": "randomly-relevant/2026-12-13/pm.mp4",
+  "sources": [
+   "https://scitechdaily.com/a-star-exploded-850-years-ago-somehow-its-still-alive/",
+   "https://www.discovermagazine.com/remnant-from-rare-supernova-seen-nearly-850-years-ago-hides-a-zombie-star-at-its-center-49796",
+   "https://doi.org/10.3847/1538-4357/ae9cb2"
+  ],
+  "buffer": {
+   "instagram": "6b1e9de7bee0e9daaee2ee5a"
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "am",
+  "id": "plesiosaur-vomit-norway",
+  "pillar": "science",
+  "lang": "hinglish",
+  "format": "story",
+  "style": "fastcut",
+  "beats": 12,
+  "video": "randomly-relevant/2026-12-14/am.mp4",
+  "sources": [
+   "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+   "https://doi.org/10.1017/S0016756826100806"
+  ],
+  "buffer": {
+   "instagram": "6b1ed128a50980c69c623bb6"
+  },
+  "note": "pre-scheduled 13 Dec"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "pm",
+  "id": "boramani-labyrinth",
+  "pillar": "india",
+  "lang": "hi",
+  "format": "quiz",
+  "style": "fastcut",
+  "beats": 13,
+  "video": "randomly-relevant/2026-12-14/pm.mp4",
+  "sources": [
+   "https://archaeology.org/issues/may-june-2026/digs-discoveries/running-circles-around-the-competition/",
+   "https://arkeonews.net/india-discovers-its-largest-ancient-circular-labyrinth-linked-to-roman-trade-routes/"
+  ],
+  "buffer": {
+   "instagram": "6b1ed1294e5641fbccd590ac"
+  },
+  "note": "pre-scheduled 13 Dec"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "am",
+  "id": "roman-carina-2m-stars",
+  "pillar": "space",
+  "lang": "en",
+  "format": "rapid",
+  "style": "fastcut",
+  "beats": 11,
+  "video": "randomly-relevant/2026-12-15/am.mp4",
+  "sources": [
+   "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+  ],
+  "buffer": {
+   "instagram": "6b1ed12aa50980c69c623c6d"
+  },
+  "note": "pre-scheduled 13 Dec"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "pm",
+  "id": "dyson-sphere-aliens",
+  "pillar": "myth",
+  "lang": "hinglish",
+  "format": "myth",
+  "style": "fastcut",
+  "beats": 12,
+  "video": "randomly-relevant/2026-12-15/pm.mp4",
+  "sources": [
+   "https://www.sciencealert.com/the-hunt-for-dyson-spheres-has-narrowed-to-2-particularly-weird-stars"
+  ],
+  "buffer": {
+   "instagram": "6b1ed12ba50980c69c623c71"
+  },
+  "note": "pre-scheduled 13 Dec"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "am",
+  "id": "unpoppable-bubbles",
+  "pillar": "science",
+  "lang": "hi",
+  "format": "vs",
+  "style": "fastcut",
+  "beats": 13,
+  "video": "randomly-relevant/2026-12-16/am.mp4",
+  "sources": [
+   "https://www.sciencealert.com/scientists-accidentally-created-unpoppable-bubbles-that-even-survive-being-pierced-by-a-needle"
+  ],
+  "buffer": {
+   "instagram": "6b1ed12c74fb13340964c02c"
+  },
+  "note": "pre-scheduled 13 Dec"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "pm",
+  "id": "lakshadweep-new-coral",
+  "pillar": "india",
+  "lang": "en",
+  "format": "story",
+  "style": "fastcut",
+  "beats": 11,
+  "video": "randomly-relevant/2026-12-16/pm.mp4",
+  "sources": [
+   "https://www.insightsonindia.com/2026/12/09/upsc-current-affairs-9-december-2026/",
+   "https://www.karmactive.com/zsi-new-coral-species-blastomussa-angularis-lakshadweep-bangaram-island/"
+  ],
+  "buffer": {
+   "instagram": "6b1ed12d57640054288dfd77"
+  },
+  "note": "pre-scheduled 13 Dec"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "am",
+  "id": "bepicolombo-mercury",
+  "pillar": "space",
+  "lang": "hinglish",
+  "format": "quiz",
+  "style": "fastcut",
+  "beats": 12,
+  "video": "randomly-relevant/2026-12-17/am.mp4",
+  "sources": [
+   "https://www.sciencedaily.com/releases/2026/12/261210215136.htm"
+  ],
+  "buffer": {
+   "instagram": "6b1ed12ebee0e9daaef2ba84"
+  },
+  "note": "pre-scheduled 13 Dec"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "pm",
+  "id": "amazon-ancient-bread",
+  "pillar": "myth",
+  "lang": "hi",
+  "format": "myth",
+  "style": "fastcut",
+  "beats": 12,
+  "video": "randomly-relevant/2026-12-17/pm.mp4",
+  "sources": [
+   "https://www.sciencealert.com/mysterious-ancient-bread-survived-for-centuries-buried-in-the-amazon-rainforest",
+   "https://doi.org/10.1126/science.aee9865"
+  ],
+  "buffer": {
+   "instagram": "6b1ed12f57640054288dfd78"
+  },
+  "note": "pre-scheduled 13 Dec"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "am",
+  "id": "velociraptor-four-dinos",
+  "pillar": "science",
+  "lang": "en",
+  "format": "story",
+  "style": "fastcut",
+  "beats": 12,
+  "video": "randomly-relevant/2026-12-18/am.mp4",
+  "sources": [
+   "https://www.sci.news/paleontology/velociraptors-15249.html"
+  ],
+  "buffer": {
+   "instagram": "6b1ed130bee0e9daaef2ba8e"
+  },
+  "note": "pre-scheduled 13 Dec"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "pm",
+  "id": "mcgetchin-moon-crater",
+  "pillar": "space",
+  "lang": "hinglish",
+  "format": "quiz",
+  "style": "fastcut",
+  "beats": 11,
+  "video": "randomly-relevant/2026-12-18/pm.mp4",
+  "sources": [
+   "https://www.space.com/astronomy/moon/nasa-just-found-a-giant-new-crater-on-the-moon-heres-why-everyones-talking-the-once-in-a-century-discovery"
+  ],
+  "buffer": {
+   "instagram": "6b1ed13157640054288dfe2f"
+  },
+  "note": "pre-scheduled 13 Dec"
+ }
 ]
