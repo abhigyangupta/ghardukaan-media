@@ -3072,6 +3072,131 @@
     ]
   },
   {
+    "id": "catalog-maango-skit",
+    "format": "skit",
+    "theme": "teal",
+    "lang": "hi",
+    "yt_title": "Customer ne list maangi? 20 photo nahi, ek link bhejo",
+    "caption": "Customer bole \"kya kya hai, list bhejo\" aur aap 20 photo bhejte ho? 😅\n\n• Ek link mein saare products, photo aur daam\n• Customer khud dekhe, WhatsApp pe order kare\n• Time nahi? Photo aur daam WhatsApp karo: 78926 10562\n• GharDukaan team aapki dukaan free mein bana degi\n\nDukaan review ke baad live hoti hai.\nYe us dost ko bhejo jo ab bhi ek ek photo bhejti hai 💛",
+    "hashtags": "#GharDukaan #FreeSetup #OnlineDukaan #HomeBusiness #WhatsAppOrders #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "chat",
+        "head": [
+          "Customer ne maangi",
+          "poori list"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "c",
+            "Aapke paas kya kya hai? List bhejo"
+          ],
+          [
+            "s",
+            "Ruko, ek ek photo bhejti hoon..."
+          ],
+          [
+            "c",
+            "20 photo aa gayi, daam kahan hai?"
+          ]
+        ],
+        "vo": "[curious] ग्राहक ने पूरी लिस्ट माँगी, और आपने बीस फ़ोटो भेज दीं? दाम कहाँ हैं?",
+        "cap": "Customer ne poori list maangi, aur aapne 20 photo bhej di? Daam kahan hain?"
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Time nahi?",
+          "Free setup"
+        ],
+        "items": [
+          [
+            "1",
+            "Photo + daam bhejo",
+            "WhatsApp 78926 10562"
+          ],
+          [
+            "2",
+            "Team dukaan banayegi",
+            "bilkul free"
+          ],
+          [
+            "3",
+            "Link kholo, Google login",
+            "UPI check, dukaan aapki"
+          ]
+        ],
+        "vo": "फ़ोटो और दाम व्हाट्सऐप कीजिए, टीम मुफ़्त में दुकान बनाएगी, आप बस लिंक खोलकर लॉगिन कीजिए।",
+        "cap": "Photo aur daam WhatsApp kijiye, team free mein dukaan banayegi, aap bas link kholkar login kijiye."
+      },
+      {
+        "kind": "chat",
+        "head": [
+          "Ab bas",
+          "ek link"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "s",
+            "Ye rahi meri dukaan ka link"
+          ],
+          [
+            "c",
+            "Wah! Sab photo daam ke saath dikh gaya"
+          ],
+          [
+            "c",
+            "2 jar mathri, order bhej diya"
+          ]
+        ],
+        "vo": "अब बस एक लिंक भेजिए। ग्राहक ख़ुद देखे, और सीधे व्हाट्सऐप पर ऑर्डर करे।",
+        "cap": "Ab bas ek link bhejiye. Customer khud dekhe, aur seedhe WhatsApp par order kare."
+      }
+    ]
+  },
+  {
+    "id": "logo-banner-demo",
+    "format": "demo",
+    "theme": "marigold",
+    "yt_title": "Apni dukaan pe logo aur banner kaise lagayein (app demo)",
+    "caption": "Dukaan ko apna look do! 🎨\n\n• Settings mein Branding kholo\n• Logo aur banner upload karo\n• Save karo\n\nPro plan mein branding shaamil hai. Save karo aur aaj hi try karo!",
+    "hashtags": "#GharDukaan #AppDemo #Branding #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "demo",
+        "clip": "t2a_storefront_branding_policies",
+        "from": 12,
+        "head": [
+          "Apni dukaan ka",
+          "logo lagao"
+        ],
+        "steps": [
+          "Branding kholo",
+          "Logo upload karo"
+        ],
+        "vo": "अपनी दुकान को अपना लुक दीजिए। ब्रांडिंग खोलिए और अपना लोगो अपलोड कीजिए।",
+        "cap": "Apni dukaan ko apna look do. Branding kholo aur apna logo upload karo."
+      },
+      {
+        "kind": "demo",
+        "clip": "t2a_storefront_branding_policies",
+        "from": 20,
+        "head": [
+          "Banner bhi",
+          "lagao"
+        ],
+        "steps": [
+          "Banner upload karo",
+          "Save karo"
+        ],
+        "vo": "[warm] फिर बैनर अपलोड कीजिए और सेव कीजिए। अब आपकी दुकान बिल्कुल आपकी लगती है।",
+        "cap": "Phir banner upload karo aur save karo. Ab aapki dukaan bilkul aapki lagti hai."
+      }
+    ]
+  },
+  {
     "id": "discount-hi-bikri-myth",
     "format": "myth",
     "theme": "rose",
@@ -3206,46 +3331,6 @@
     ]
   },
   {
-    "id": "logo-banner-demo",
-    "format": "demo",
-    "theme": "marigold",
-    "yt_title": "Apni dukaan pe logo aur banner kaise lagayein (app demo)",
-    "caption": "Dukaan ko apna look do! 🎨\n\n• Settings mein Branding kholo\n• Logo aur banner upload karo\n• Save karo\n\nPro plan mein branding shaamil hai. Save karo aur aaj hi try karo!",
-    "hashtags": "#GharDukaan #AppDemo #Branding #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
-    "scenes": [
-      {
-        "kind": "demo",
-        "clip": "t2a_storefront_branding_policies",
-        "from": 12,
-        "head": [
-          "Apni dukaan ka",
-          "logo lagao"
-        ],
-        "steps": [
-          "Branding kholo",
-          "Logo upload karo"
-        ],
-        "vo": "अपनी दुकान को अपना लुक दीजिए। ब्रांडिंग खोलिए और अपना लोगो अपलोड कीजिए।",
-        "cap": "Apni dukaan ko apna look do. Branding kholo aur apna logo upload karo."
-      },
-      {
-        "kind": "demo",
-        "clip": "t2a_storefront_branding_policies",
-        "from": 20,
-        "head": [
-          "Banner bhi",
-          "lagao"
-        ],
-        "steps": [
-          "Banner upload karo",
-          "Save karo"
-        ],
-        "vo": "[warm] फिर बैनर अपलोड कीजिए और सेव कीजिए। अब आपकी दुकान बिल्कुल आपकी लगती है।",
-        "cap": "Phir banner upload karo aur save karo. Ab aapki dukaan bilkul aapki lagti hai."
-      }
-    ]
-  },
-  {
     "id": "bestseller-sabse-upar",
     "format": "tips",
     "theme": "light",
@@ -3304,6 +3389,133 @@
         ],
         "vo": "जो पहले से बिक रहा है, उसे आगे रखिए। नए ग्राहक भी वहीं से शुरू करते हैं।",
         "cap": "Jo pehle se bik raha hai, use aage rakho. Naye customer bhi wahin se shuru karte hain."
+      }
+    ]
+  },
+  {
+    "id": "ai-photo-plan-quiz",
+    "format": "quiz",
+    "theme": "night",
+    "yt_title": "Quiz: photo se product banane wala AI kis plan mein?",
+    "caption": "Quiz time! 🧠 Photo se product banane wala AI kis plan mein milta hai?\n\nA) Dukaan Pro\nB) Dukaan Premium\n\nJawab video mein hai!\n\nAapka jawab kya tha? Comment karo!",
+    "hashtags": "#GharDukaan #Quiz #AI #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "quiz",
+        "q": "Photo se product banane wala AI?",
+        "opts": [
+          "Dukaan Pro",
+          "Dukaan Premium"
+        ],
+        "ans": 1,
+        "vo": "[curious] क्विज़! फ़ोटो से प्रोडक्ट बनाने वाला एआई, किस प्लान में मिलता है? प्रो या प्रीमियम?",
+        "cap": "Quiz! Photo se product banane wala AI, kis plan mein milta hai? Pro ya Premium?"
+      },
+      {
+        "kind": "quiz",
+        "reveal": true,
+        "q": "Photo se product banane wala AI?",
+        "opts": [
+          "Dukaan Pro",
+          "Dukaan Premium"
+        ],
+        "ans": 1,
+        "why": "AI tools sirf Premium mein hain",
+        "vo": "सही जवाब, <break time=\"0.4s\"/> प्रीमियम! फ़ोटो से प्रोडक्ट, आवाज़ से प्रोडक्ट, और एआई डिस्क्रिप्शन, सब प्रीमियम में।",
+        "cap": "Sahi jawab, Premium! Photo se product, awaaz se product, aur AI description, sab Premium mein."
+      },
+      {
+        "kind": "stat",
+        "head": [
+          "Dukaan Premium",
+          "AI ke saath"
+        ],
+        "stat": "₹199",
+        "sub": "har mahine",
+        "note": "Ya ₹1,999 saal ka",
+        "vo": "प्रीमियम एक सौ निन्यानवे रुपये महीना है। बिना एआई के शुरू करना हो, तो प्रो के पहले तीस दिन फ़्री।",
+        "cap": "Premium ₹199 mahina hai. Bina AI ke shuru karna ho, to Pro ke pehle 30 din free."
+      }
+    ]
+  },
+  {
+    "id": "toota-saman-skit",
+    "format": "skit",
+    "theme": "teal",
+    "lang": "hi",
+    "yt_title": "Customer bola 'saman toota aaya'? Aise sambhalo",
+    "caption": "Customer ka message: \"jar toot ke aaya\" 😟 Ab kya karein?\n\n• Bhejne se pehle packed saman ki photo lo\n• Customer se toote saman ki photo maango\n• Shanti se replace ya refund ki baat karo\n• Apni policy dukaan pe pehle se likho\n\nSave karo, kaam aayega! Aapke saath kabhi hua hai? Comment karo 👇",
+    "hashtags": "#GharDukaan #SellerTips #HomeBusiness #CustomerService #Packaging #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "chat",
+        "head": [
+          "Delivery ke baad",
+          "bura message"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "c",
+            "Achaar ka jar toot ke aaya hai"
+          ],
+          [
+            "s",
+            "Arre! Aapne theek se nahi uthaya hoga"
+          ],
+          [
+            "c",
+            "Ab main kabhi order nahi karungi"
+          ]
+        ],
+        "vo": "ग्राहक का जार टूटकर पहुँचा, और आपने उसी को दोष दे दिया? ग्राहक हमेशा के लिए गया।",
+        "cap": "Customer ka jar toot kar pahuncha, aur aapne usi ko dosh de diya? Customer hamesha ke liye gaya."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Saman toota?",
+          "Ye 3 kaam karo"
+        ],
+        "items": [
+          [
+            "1",
+            "Bhejne se pehle photo",
+            "packed saman ki"
+          ],
+          [
+            "2",
+            "Customer se photo maango",
+            "toote saman ki"
+          ],
+          [
+            "3",
+            "Replace ya refund",
+            "policy pehle se likho"
+          ]
+        ],
+        "vo": "भेजने से पहले पैकिंग की फ़ोटो लीजिए, ग्राहक से टूटे सामान की फ़ोटो माँगिए, फिर बदलने या पैसे लौटाने की बात कीजिए।",
+        "cap": "Bhejne se pehle packing ki photo lijiye, customer se toote saman ki photo maangiye, phir badalne ya paise lautane ki baat kijiye."
+      },
+      {
+        "kind": "chat",
+        "head": [
+          "Ab customer",
+          "khush"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "s",
+            "Sorry! Photo bhejiye, naya jar bhejti hoon"
+          ],
+          [
+            "c",
+            "Thank you! Agli baar 2 jar lungi"
+          ]
+        ],
+        "vo": "[warm] माफ़ी माँगिए, और नया जार भेजिए। नाराज़ ग्राहक भी पक्का ग्राहक बन सकता है।",
+        "cap": "Maafi maangiye, aur naya jar bhejiye. Naraaz customer bhi pakka customer ban sakta hai."
       }
     ]
   },
@@ -3367,52 +3579,6 @@
         ],
         "vo": "[warm] The customer checks it once, and you both agree before you pack.",
         "cap": "The customer checks it once, and you both agree before you pack."
-      }
-    ]
-  },
-  {
-    "id": "ai-photo-plan-quiz",
-    "format": "quiz",
-    "theme": "night",
-    "yt_title": "Quiz: photo se product banane wala AI kis plan mein?",
-    "caption": "Quiz time! 🧠 Photo se product banane wala AI kis plan mein milta hai?\n\nA) Dukaan Pro\nB) Dukaan Premium\n\nJawab video mein hai!\n\nAapka jawab kya tha? Comment karo!",
-    "hashtags": "#GharDukaan #Quiz #AI #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
-    "scenes": [
-      {
-        "kind": "quiz",
-        "q": "Photo se product banane wala AI?",
-        "opts": [
-          "Dukaan Pro",
-          "Dukaan Premium"
-        ],
-        "ans": 1,
-        "vo": "[curious] क्विज़! फ़ोटो से प्रोडक्ट बनाने वाला एआई, किस प्लान में मिलता है? प्रो या प्रीमियम?",
-        "cap": "Quiz! Photo se product banane wala AI, kis plan mein milta hai? Pro ya Premium?"
-      },
-      {
-        "kind": "quiz",
-        "reveal": true,
-        "q": "Photo se product banane wala AI?",
-        "opts": [
-          "Dukaan Pro",
-          "Dukaan Premium"
-        ],
-        "ans": 1,
-        "why": "AI tools sirf Premium mein hain",
-        "vo": "सही जवाब, <break time=\"0.4s\"/> प्रीमियम! फ़ोटो से प्रोडक्ट, आवाज़ से प्रोडक्ट, और एआई डिस्क्रिप्शन, सब प्रीमियम में।",
-        "cap": "Sahi jawab, Premium! Photo se product, awaaz se product, aur AI description, sab Premium mein."
-      },
-      {
-        "kind": "stat",
-        "head": [
-          "Dukaan Premium",
-          "AI ke saath"
-        ],
-        "stat": "₹199",
-        "sub": "har mahine",
-        "note": "Ya ₹1,999 saal ka",
-        "vo": "प्रीमियम एक सौ निन्यानवे रुपये महीना है। बिना एआई के शुरू करना हो, तो प्रो के पहले तीस दिन फ़्री।",
-        "cap": "Premium ₹199 mahina hai. Bina AI ke shuru karna ho, to Pro ke pehle 30 din free."
       }
     ]
   }
