@@ -601,5 +601,24 @@
    "youtube": "6b2235b07015302f332433e1"
   },
   "note": "used 30-day window"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "pm",
+  "format": "spotlight",
+  "hook": "DEAL OF THE DAY: 5 kids pyjamas, under ₹45 each",
+  "slugs": [
+   "kids-girls-cotton-pyjama-pants-pack-of-5-assorted-prints-0-3-months-newborn-to-4-mxnf4o6h"
+  ],
+  "voice": "muskaan",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2296c554ddd6d0839fcd8e",
+   "facebook": "6b2296c5ee6694bd89c8b561",
+   "youtube": null
+  },
+  "note": "YouTube skipped: Buffer daily YouTube limit reached"
  }
 ]
