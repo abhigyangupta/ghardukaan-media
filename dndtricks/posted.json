@@ -579,5 +579,27 @@
    "youtube": "6b21455867c669f021e67351"
   },
   "note": "only 1 unused deal in 12-day window; used 30-day window"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "am",
+  "format": "list",
+  "hook": "4 deals ₹500 se kam (winter cap, nuts, shampoo, chia)",
+  "slugs": [
+   "yamuna-mart-2-in-1-winter-cap-with-scarf-set-woolen-beanie-with-attached-neck-wr-mx0itygt",
+   "nature-purify-mixed-nuts-1kg-almond-cashew-nuts-green-raisins-apricots-black-rai-mwxtk01z",
+   "parachute-advansed-protein-shampoo-with-coconut-milk-rosemary-up-to-96-hair-fall-mwzwpks7",
+   "plant-storey-chia-seeds-500gm-seeds-for-eating-premium-chia-seed-seeeds-for-weig-mxoss8am"
+  ],
+  "voice": "neha",
+  "lang": "hi",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2235afff6a69206475e44b",
+   "facebook": "6b2235af1052e0dcc4229728",
+   "youtube": "6b2235b07015302f332433e1"
+  },
+  "note": "used 30-day window"
  }
 ]
