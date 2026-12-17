@@ -1,0 +1,254 @@
+{
+ "brand": "gd",
+ "voice": "AIA-93NF-GQ4P-2MWM",
+ "speed": 1.05,
+ "beats": [
+  {
+   "vo": "[curious] ग्राहक ने लिस्ट माँगी?",
+   "cap": "Customer ne *list* maangi?",
+   "hero": "LIST BHEJO?",
+   "flash": true,
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 4.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      1000,
+      960
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "और आपने बीस फ़ोटो भेज दीं?",
+   "cap": "Aur aapne *20 photo* bhej di?",
+   "hero": "20 PHOTO?",
+   "shake": true,
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 4.2,
+    "box": [
+     [
+      540,
+      1300,
+      800
+     ],
+     [
+      540,
+      1350,
+      620
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "दाम कहाँ हैं?",
+   "cap": "*Daam* kahan hain?",
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 6.0,
+    "box": [
+     [
+      540,
+      900,
+      800
+     ],
+     [
+      540,
+      900,
+      620
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "अब बस एक लिंक भेजिए।",
+   "cap": "Ab bas *ek link* bhejiye",
+   "hero": "EK LINK",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 0.5,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      800,
+      760
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "ग्राहक ख़ुद देखे,",
+   "cap": "Customer *khud* dekhe",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 8.0,
+    "box": [
+     [
+      540,
+      1000,
+      900
+     ],
+     [
+      540,
+      1000,
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "और सीधे व्हाट्सऐप पर ऑर्डर करे।",
+   "cap": "Aur seedhe *WhatsApp* par order kare",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 1.0,
+    "box": [
+     [
+      540,
+      900,
+      900
+     ],
+     [
+      540,
+      790,
+      680
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "[warm] टाइम नहीं है?",
+   "cap": "*Time* nahi?",
+   "bg": {
+    "clip": "tutorials/t1b_add_first_product.mp4",
+    "t": 0.5,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      900,
+      900
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "फ़ोटो और दाम व्हाट्सऐप कीजिए,",
+   "cap": "Photo aur daam *WhatsApp* kijiye",
+   "hero": "78926 10562",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 2.0,
+    "box": [
+     [
+      540,
+      960,
+      860
+     ],
+     [
+      540,
+      960,
+      680
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "टीम मुफ़्त में दुकान बनाएगी,",
+   "cap": "Team *FREE* mein dukaan banayegi",
+   "hero": "FREE SETUP",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 16.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      570,
+      1100,
+      820
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "आप बस लिंक खोलकर लॉगिन कीजिए।",
+   "cap": "Aap bas *link* kholkar *login* kijiye",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 22.0,
+    "box": [
+     [
+      540,
+      1100,
+      900
+     ],
+     [
+      540,
+      1150,
+      760
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "ये उस दोस्त को भेजो जो अब भी एक एक फ़ोटो भेजती है।",
+   "cap": "Us *dost* ko bhejo jo ek ek *photo* bhejti hai",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 1.5,
+    "box": [
+     [
+      540,
+      1300,
+      900
+     ],
+     [
+      540,
+      1500,
+      760
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "घरदुकान डॉट शॉप",
+   "cap": "",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 30.5,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      1000,
+      1000
+     ]
+    ]
+   }
+  }
+ ]
+}
