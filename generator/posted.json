@@ -492,5 +492,15 @@
    "status": "scheduled"
   },
   "slot": "pm"
+ },
+ {
+  "id": "catalog-maango-skit",
+  "date": "2026-12-17",
+  "posts": {
+   "instagram": "6b23d25e3831f3399ed792e1",
+   "facebook": "6b23d269894c5f9a36ad4685",
+   "youtube": "6b23d26a3831f3399ed79b9b"
+  },
+  "slot": "pm"
  }
 ]
