@@ -661,5 +661,26 @@
    "facebook": "6b23e8891bb34f925894a8fd",
    "youtube": "6b23e889945e9790e169f862"
   }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "am",
+  "format": "list",
+  "hook": "4 SELF-CARE STEALS UNDER ₹400 (serum, soaps, lotion, grooming kit)",
+  "slugs": [
+   "livon-professional-hydrating-serum-for-women-men-mwqs6uwn",
+   "wild-stone-ultra-sensual-forest-spice-and-musk-soaps-for-bath-pack-of-6-100gm-ea-mwtg8cie",
+   "parachute-advansed-honey-soft-body-lotion-with-pure-coconut-milk-honey-10-layer--mwqrbznr",
+   "wild-stone-7-essentials-grooming-kit-with-ultra-sensual-after-shave-lotion-50ml--mwtlzpks"
+  ],
+  "voice": "muskaan",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b24d8c453ff05cb2909ea21",
+   "facebook": "6b24d8c4081fd37b14aad7e6",
+   "youtube": "6b24d8c5081fd37b14aad7e7"
+  }
  }
 ]
