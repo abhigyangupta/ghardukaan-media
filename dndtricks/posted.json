@@ -682,5 +682,24 @@
    "facebook": "6b24d8c4081fd37b14aad7e6",
    "youtube": "6b24d8c5081fd37b14aad7e7"
   }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "pm",
+  "format": "spotlight",
+  "hook": "76% OFF GHEE? 1 litre Angle Gold A2 ghee ₹978",
+  "slugs": [
+   "angle-gold-a2-desi-buffalo-ghee-1000ml-bilona-churned-a2-protein-rich-mx1d513l"
+  ],
+  "voice": "neha",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b253a103a6a73f3108cc81d",
+   "facebook": "6b253a110659f7849ce9f972",
+   "youtube": "6b253a1145185fecb671d74a"
+  },
+  "note": "Garnier kit (newest) skipped: Myntra image host blocked; Signoraware bottles skipped: white product lost in cut-out; used 30-day window"
  }
 ]
