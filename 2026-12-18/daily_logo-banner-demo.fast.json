@@ -1,0 +1,272 @@
+{
+ "brand": "gd",
+ "voice": "AIA-93NF-GQ4P-2MWM",
+ "speed": 1.05,
+ "beats": [
+  {
+   "vo": "[excited] दुकान का अपना लोगो?",
+   "cap": "Dukaan ka apna *LOGO?*",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 1.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      880,
+      860
+     ]
+    ]
+   },
+   "hero": "APNA LOGO?",
+   "flash": true
+  },
+  {
+   "vo": "अपनी दुकान को अपना लुक दीजिए।",
+   "cap": "Apni dukaan ko *apna look* do",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 4.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      820,
+      800
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "सेटिंग्स में ब्रांडिंग खोलिए,",
+   "cap": "Settings mein *Branding* kholo",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 11.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      560,
+      760
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "लोगो पर अपलोड दबाइए,",
+   "cap": "Logo pe *Upload* dabao",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 12.0,
+    "box": [
+     [
+      540,
+      1300,
+      900
+     ],
+     [
+      600,
+      1560,
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "अपना लोगो चुनिए,",
+   "cap": "Apna *logo* chuno",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 14.2,
+    "box": [
+     [
+      600,
+      1250,
+      900
+     ],
+     [
+      820,
+      1260,
+      600
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "लोगो अपलोड हो गया!",
+   "cap": "Logo *upload* ho gaya!",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 17.5,
+    "box": [
+     [
+      540,
+      1180,
+      900
+     ],
+     [
+      540,
+      1185,
+      700
+     ]
+    ]
+   },
+   "hero": "LOGO DONE"
+  },
+  {
+   "vo": "[warm] फिर बैनर अपलोड कीजिए,",
+   "cap": "Phir *banner* upload karo",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 16.0,
+    "box": [
+     [
+      540,
+      1300,
+      900
+     ],
+     [
+      540,
+      1450,
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "और सेव कीजिए।",
+   "cap": "Aur *Save* karo",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 18.0,
+    "box": [
+     [
+      600,
+      1500,
+      900
+     ],
+     [
+      700,
+      1620,
+      620
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "सेव हो गया!",
+   "cap": "*Saved!*",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 21.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      1600,
+      800
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "अब आपकी दुकान बिल्कुल आपकी लगती है।",
+   "cap": "Ab dukaan *bilkul aapki* lagti hai",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 2.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      720,
+      760
+     ]
+    ]
+   },
+   "hero": "AAPKI DUKAAN"
+  },
+  {
+   "vo": "प्रो प्लान में ब्रांडिंग शामिल है।",
+   "cap": "*Pro plan* mein branding shaamil",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 13.0,
+    "box": [
+     [
+      575,
+      1135,
+      700
+     ],
+     [
+      575,
+      1135,
+      560
+     ]
+    ]
+   },
+   "hero": "PRO PLAN"
+  },
+  {
+   "vo": "ये उस दोस्त को भेजो जो घर से बिज़नेस करती है",
+   "cap": "Us *dost* ko bhejo jo ghar se *business* karti hai",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 17.0,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      1300,
+      880
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "घरदुकान डॉट शॉप",
+   "cap": "",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 30.5,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      960,
+      1080
+     ]
+    ]
+   }
+  }
+ ]
+}
