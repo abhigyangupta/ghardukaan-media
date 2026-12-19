@@ -1,0 +1,106 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hi",
+ "format": "story",
+ "pillar": "india",
+ "sources": [
+  "https://www.gktoday.in/new-celosia-species-identified-in-india-after-177-years/",
+  "https://vajiramandravi.com/current-affairs/celosia-tanjorensis/",
+  "https://clarityupsc.com/news/article/a-new-celosia-species-described-from-southern-india-4979"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] एक सौ सतहत्तर साल बाद, नया पौधा?",
+   "cap": "*177 saal* baad, naya paudha?",
+   "hero": "177 SAAL BAAD?",
+   "bg": {
+    "kinetic": "177"
+   }
+  },
+  {
+   "vo": "मिला तमिलनाडु के तंजावुर में।",
+   "cap": "Mila Tamil Nadu ke *Thanjavur* mein",
+   "bg": {
+    "kinetic": "THANJAVUR"
+   }
+  },
+  {
+   "vo": "बृहदेश्वर मंदिर के पास।",
+   "cap": "*Brihadeeswarar* Mandir ke paas",
+   "hero": "MANDIR KE PAAS",
+   "bg": {
+    "kinetic": "MANDIR"
+   }
+  },
+  {
+   "vo": "नाम रखा गया, सेलोसिया तंजोरेन्सिस।",
+   "cap": "Naam rakha gaya *Celosia tanjorensis*",
+   "bg": {
+    "kinetic": "NAAM"
+   }
+  },
+  {
+   "vo": "ये कॉक्सकॉम्ब फूल के परिवार से है।",
+   "cap": "Ye *cockscomb* phool ke parivaar se hai",
+   "bg": {
+    "kinetic": "COCKSCOMB"
+   }
+  },
+  {
+   "vo": "<break time=\"0.4s\"/> इससे पहले भारत में नई सेलोसिया, अठारह सौ उनचास में मिली थी।",
+   "cap": "Isse pehle India mein nayi Celosia *1849* mein mili thi",
+   "hero": "1849",
+   "flash": true,
+   "bg": {
+    "kinetic": "PEHLE"
+   }
+  },
+  {
+   "vo": "और ये पौधा? बस दस से बारह सेंटीमीटर का।",
+   "cap": "Aur ye paudha? Bas *10–12 cm* ka",
+   "hero": "10–12 cm",
+   "bg": {
+    "kinetic": "CHHOTA"
+   }
+  },
+  {
+   "vo": "ज़मीन पर फैलकर उगता है, हरे-सफ़ेद फूलों के साथ।",
+   "cap": "Zameen par phailkar ugta hai, *hare-safed* phoolon ke saath",
+   "bg": {
+    "kinetic": "PHOOL"
+   }
+  },
+  {
+   "vo": "केरल के अट्टापाडी में भी मिला।",
+   "cap": "Kerala ke *Attappadi* mein bhi mila",
+   "bg": {
+    "kinetic": "KERALA"
+   }
+  },
+  {
+   "vo": "[excited] यानी जिसे हम घास समझते हैं, वो नई प्रजाति हो सकती है!",
+   "cap": "Jise hum *ghaas* samajhte hain, wo *nayi species* ho sakti hai",
+   "shake": true,
+   "bg": {
+    "kinetic": "GHAAS?"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जो हर पौधे की फोटो खींचता है।",
+   "cap": "Ye us dost ko bhejo jo har *paudhe* ki photo kheenchta hai",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "hero": "RANDOM… YA RELEVANT?",
+   "bg": {
+    "kinetic": "177"
+   }
+  }
+ ]
+}
