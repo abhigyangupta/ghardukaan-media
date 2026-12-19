@@ -1,0 +1,155 @@
+{
+ "brand": "rr",
+ "voice": "AIA-STFX-F2JT-6HWQ",
+ "speed": 1.05,
+ "lang": "en",
+ "format": "quiz",
+ "pillar": "science",
+ "credit": "Source: Bakermans et al., Astrobiology (2026) via Penn State / ScienceDaily",
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] One thousand years on Mars?",
+   "cap": "*1,000 years* on Mars?",
+   "hero": "1000 YRS ON MARS?",
+   "bg": {
+    "img": "fastcut/assets/mars/mars18.jpg",
+    "z": [
+     1.35,
+     1.1
+    ]
+   }
+  },
+  {
+   "vo": "Meet the tardigrade. The water bear.",
+   "cap": "Meet the *tardigrade*. The water bear.",
+   "bg": {
+    "kinetic": "TARDIGRADE"
+   }
+  },
+  {
+   "vo": "Scientists dried out nearly six thousand of them.",
+   "cap": "Scientists dried out nearly *6,000* of them",
+   "bg": {
+    "kinetic": "DRIED"
+   }
+  },
+  {
+   "vo": "Fake Mars air. Fake Mars soil. Harsh UV.",
+   "cap": "Fake Mars *air*. Fake Mars *soil*. Harsh *UV*.",
+   "bg": {
+    "img": "fastcut/assets/mars/mars19.jpg",
+    "z": [
+     1.0,
+     1.25
+    ]
+   }
+  },
+  {
+   "vo": "For twenty-eight days.",
+   "cap": "For *28 days*",
+   "hero": "28 DAYS",
+   "bg": {
+    "img": "fastcut/assets/mars/mars20.jpg",
+    "z": [
+     1.1,
+     1.3
+    ],
+    "pan": [
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "The Mars air? No drop in survival.",
+   "cap": "The Mars air? *No drop* in survival",
+   "bg": {
+    "img": "fastcut/assets/mars/mars21.jpg",
+    "z": [
+     1.3,
+     1.05
+    ],
+    "pan": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "Quiz! How long could they last on Mars?",
+   "cap": "*Quiz!* How long could they *last* on Mars?",
+   "bg": {
+    "kinetic": "QUIZ"
+   }
+  },
+  {
+   "vo": "Ten years, a hundred, or over a thousand? Comment now!",
+   "cap": "*10*, *100*, or *1,000+* years? Comment now!",
+   "hero": "10 / 100 / 1000+",
+   "bg": {
+    "img": "fastcut/assets/mars/mars22.jpg",
+    "z": [
+     1.0,
+     1.2
+    ]
+   }
+  },
+  {
+   "vo": "[excited] <break time=\"0.4s\"/> Over a thousand years, their model suggests.",
+   "cap": "*Over 1,000 years*, their model suggests",
+   "hero": "1,000+ YEARS",
+   "flash": true,
+   "bg": {
+    "img": "fastcut/assets/mars/mars23.jpg",
+    "z": [
+     1.0,
+     1.3
+    ],
+    "pan": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "vo": "If they're shielded from UV.",
+   "cap": "If they're *shielded* from UV",
+   "bg": {
+    "kinetic": "SHIELD"
+   }
+  },
+  {
+   "vo": "But waking up in Mars soil could be much harder.",
+   "cap": "But waking up in Mars soil could be *much harder*",
+   "bg": {
+    "img": "fastcut/assets/mars/mars24.jpg",
+    "z": [
+     1.25,
+     1.0
+    ]
+   }
+  },
+  {
+   "vo": "[warm] Send this to the friend who survives anything.",
+   "cap": "Send this to the friend who *survives anything*",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "Random... or relevant?",
+   "cap": "",
+   "hero": "RANDOM… OR RELEVANT?",
+   "bg": {
+    "img": "fastcut/assets/mars/mars18.jpg",
+    "z": [
+     1.2,
+     1.3
+    ]
+   }
+  }
+ ]
+}
