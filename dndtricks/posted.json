@@ -701,5 +701,26 @@
    "youtube": "6b253a1145185fecb671d74a"
   },
   "note": "Garnier kit (newest) skipped: Myntra image host blocked; Signoraware bottles skipped: white product lost in cut-out; used 30-day window"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "am",
+  "format": "guess",
+  "hook": "QUIZ TIME: winter jacket, Vooki stain remover & Wonderchef kadhai, daam guess karo",
+  "slugs": [
+   "awg-all-weather-gear-jackets-for-men-at-amazon-in-mxtzih8n",
+   "vooki-ecofriendly-tough-lime-scale-hard-water-stain-remover-spray-and-scrub-clea-mxtx43lb",
+   "wonderchef-cera-glide-ceramic-kadhai-with-glass-lid-24cm-non-toxic-chemical-pfoa-mwtg4nfy"
+  ],
+  "voice": "raunak",
+  "lang": "hi",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b262a2326775268ff31d0e4",
+   "facebook": "6b262a244d1fecd24a906c0a",
+   "youtube": "6b262a244d1fecd24a906c0c"
+  },
+  "note": "used 30-day window"
  }
 ]
