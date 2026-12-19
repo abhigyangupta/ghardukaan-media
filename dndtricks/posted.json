@@ -722,5 +722,25 @@
    "youtube": "6b262a244d1fecd24a906c0c"
   },
   "note": "used 30-day window"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "pm",
+  "format": "list",
+  "hook": "3 STEALS UNDER ₹600 (lip kit, cocoa lotion, charcoal toothpaste)",
+  "slugs": [
+   "sugar-pop-4-in-1-mini-matte-lipcolour-kit-vitamin-e-smudgeproof-long-lasting-wea-mwubzh78",
+   "vaseline-cocoa-glow-serum-in-lotion-600-ml-100-pure-cocoa-shea-butter-for-glowin-mw0hcmu9",
+   "dabur-herb-l-activated-charcoal-toothpaste-360g-120g-x3-pack-of-3-whitening-blac-mw0cfwda"
+  ],
+  "voice": "muskaan",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b268b587424fca923e0696a",
+   "facebook": "6b268b589083c9d1d6acfc69",
+   "youtube": "skipped: daily limit reached"
+  }
  }
 ]
