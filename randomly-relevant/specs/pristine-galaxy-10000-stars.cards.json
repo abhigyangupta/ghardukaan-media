@@ -1,0 +1,15 @@
+{
+ "brand": "rr", "voice": "AIA-R4HQ-HV3J-XPQP", "speed": 1.05, "audio_dir": "/tmp/rr_audio",
+ "lang": "hinglish", "format": "story", "cards_format": "compare_cards", "pillar": "space",
+ "sources": ["https://sciencedaily.com/releases/2026/12/261217005624.htm", "https://www.sci.news/astronomy/most-chemically-pristine-galaxy-15269.html"],
+ "scenes": [
+  {"type": "title", "kicker": "SPACE", "title": "Galaxy jismein shayad *10,000 se kam* taare", "vo": "[curious] एक ऐसी गैलेक्सी, जिसमें शायद दस हज़ार से भी कम तारे हैं!", "cap": "Ek galaxy jismein shayad *10,000 se kam* taare!"},
+  {"type": "fact", "big": "1.1 BILLION", "small": "saal Big Bang ke baad ka nazaara. Naam: UMP-DLA-1", "vo": "हम इसे देख रहे हैं, बिग बैंग के सिर्फ़ एक पॉइंट एक बिलियन साल बाद।", "cap": "Big Bang ke sirf *1.1 billion saal* baad"},
+  {"type": "compare", "items": [["Milky Way (kam se kam)", 100000000000, ""], ["UMP-DLA-1 (isse bhi kam)", 10000, ""]], "vo": "हमारी मिल्की वे में सौ से चार सौ बिलियन तारे हैं। और इसमें? दस हज़ार से भी कम।", "cap": "Milky Way: *100–400 billion* taare. Isme? *10,000 se kam*"},
+  {"type": "fact", "big": "11,000x", "count": true, "small": "Carbon hamare Solar System se itna kam", "vo": "[excited] और कार्बन? हमारे सोलर सिस्टम से ग्यारह हज़ार गुना कम!", "cap": "Carbon: Solar System se *11,000 guna* kam!"},
+  {"type": "fact", "big": "H + He", "small": "Lagbhag sirf Big Bang wali hydrogen aur helium", "vo": "यानी ये लगभग सिर्फ़ बिग बैंग वाली हाइड्रोजन और हीलियम से बनी है।", "cap": "Lagbhag sirf Big Bang wali *hydrogen aur helium*"},
+  {"type": "fact", "big": "?!", "small": "Scientists ko ummeed nahi thi ki us daur mein aisi galaxy hogi", "vo": "वैज्ञानिकों को उम्मीद ही नहीं थी, कि उस दौर में ऐसी गैलेक्सी होगी।", "cap": "Scientists ko aisi galaxy ki *ummeed hi nahi* thi"},
+  {"type": "source", "text": "Nature (Bosman et al.) via NOIRLab · ScienceDaily, 17 Dec 2026 · Sci.News, 16 Dec 2026. Found with Gemini South's GHOST spectrograph.", "vo": "[warm] ये उस दोस्त को भेजो, जिसे स्पेस से प्यार है!", "cap": "Ye us dost ko bhejo jise *space* se pyaar hai"},
+  {"type": "end", "vo": "रैंडम... या रेलेवेंट?", "cap": ""}
+ ]
+}
