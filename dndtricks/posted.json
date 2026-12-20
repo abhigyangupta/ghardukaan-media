@@ -765,5 +765,26 @@
    "facebook": "6b277bf38853afb10b1303cf",
    "youtube": "6b277bf3cdca2b4c2a67572d"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "pm",
+  "format": "guess",
+  "hook": "QUIZ TIME: Saffola honey, Lakmé kajal kit & Fire-Boltt smartwatch, daam guess karo",
+  "slugs": [
+   "saffola-honey-active-pure-honey-mwu62psn",
+   "lakme-eyeconic-regime-kit-kajal-0-35g-eyeliner-4-5-ml-mascara-9-ml-pack-of-3-wit-mwxoiqiq",
+   "fire-boltt-clickk-54-1mm-2-12-inch-amoled-display-front-camera-nano-sim-slot-100-mxvgfzqu"
+  ],
+  "voice": "neha",
+  "lang": "hi",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b27dcfd425e7504c4ab2983",
+   "facebook": "6b27dcfecdca2b4c2a8a8131",
+   "youtube": "skipped: daily limit reached"
+  },
+  "note": "Treo dinner set skipped: lifestyle image, plates not visible in cut-out; used 30-day window"
  }
 ]
