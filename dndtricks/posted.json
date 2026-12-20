@@ -742,5 +742,28 @@
    "facebook": "6b268b589083c9d1d6acfc69",
    "youtube": "skipped: daily limit reached"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "am",
+  "format": "budget",
+  "hook": "₹999 CHALLENGE: 5 cheezein? (moisturiser, tiffin, bottles, shower gel, night lamp = ₹891)",
+  "slugs": [
+   "vaseline-cloud-soft-light-moisturiser-300-ml-for-plump-soft-skin-with-ceramides--mwgqapmb",
+   "milton-wondermeal-small-inner-stainless-steel-tiffin-box-490-ml-sky-blue-2-leak--mw985q6g",
+   "signoraware-shake-n-shake-bpa-free-plastic-bottle-500mlx2-setof2-black-mwpxserh",
+   "dabur-gulabari-shower-gel-250-ml-99-pure-glycerine-gentle-bodywash-himalayan-ros-mw9lrq5c",
+   "philips-joy-vision-coral-rush-0-5w-led-night-lamp-soft-white-glow-energy-efficie-mwen3ifr"
+  ],
+  "budget": 999,
+  "voice": "raunak",
+  "lang": "en",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b277bf2cdca2b4c2a67572c",
+   "facebook": "6b277bf38853afb10b1303cf",
+   "youtube": "6b277bf3cdca2b4c2a67572d"
+  }
  }
 ]
