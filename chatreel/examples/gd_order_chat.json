@@ -1,0 +1,17 @@
+{
+  "brand": "gd",
+  "hook": "EK ORDER AAYA...\nCOMMISSION KITNA KATA?",
+  "label": "Sample chat · for illustration",
+  "header": {"name": "Neha", "sub": "customer · online", "initials": "N"},
+  "messages": [
+    {"from": "them", "type": "text", "text": "Namaste! Aapki shop link Insta bio mein dekhi", "time": "6:40 pm", "gap": 0.25},
+    {"from": "them", "type": "card", "title": "NEW ORDER", "lines": [["Aam ka achaar 500g x2", "₹480"]], "total": ["Total", "₹480"], "foot": "Sent from your GharDukaan shop link", "gap": 0.3},
+    {"from": "me", "type": "voice", "audio": "audio/vn1.mp3", "text": "\"Namaste ji! Order mil gaya. Kal subah dispatch kar dunga.\""},
+    {"from": "them", "type": "voice", "audio": "audio/vn2.mp3", "text": "\"Wah, itni jaldi! Payment kaise karun?\""},
+    {"from": "me", "type": "text", "text": "Seedha mere UPI pe bhej dijiye", "time": "6:41 pm"},
+    {"from": "them", "type": "pay", "amount": "₹480", "to": "Sharma Ji Ka Achaar", "foot": "Paid via UPI"},
+    {"from": "me", "type": "text", "text": "Mil gaya! Dhanyavaad", "time": "6:42 pm", "gap": 0.4}
+  ],
+  "stamp": {"top": "COMMISSION", "big": "₹0"},
+  "end": {"line1": "Apni dukaan bhi aise chalao. Order WhatsApp pe, paisa seedha UPI mein.", "big": "ghardukaan.shop", "line2": "Free setup: photos bhejo WhatsApp 78926 10562 pe"}
+}
