@@ -1,0 +1,12 @@
+{
+ "brand": "rr", "voice": "AIA-R4HQ-HV3J-XPQP", "speed": 1.05, "audio_dir": "rr_quiz_vo",
+ "scenes": [
+  {"type": "title", "kicker": "INDIA · NATURE", "title": "*177 saal* baad mila naya paudha", "vo": "[curious] एक सौ सतहत्तर साल बाद, भारत में मिला एक नया पौधा।", "cap": "*177 saal* baad, India mein mila naya paudha"},
+  {"type": "quiz", "q": "Ye naya paudha kahan mila?", "options": ["Kashmir ki ghaati", "Thanjavur, Tamil Nadu", "Sundarbans, Bengal"], "vo": "अंदाज़ा लगाओ, ये कहाँ मिला? <break time=\"1.2s\"/>", "cap": "Andaaza lagao: ye *kahan* mila?"},
+  {"type": "reveal", "q": "Ye naya paudha kahan mila?", "options": ["Kashmir ki ghaati", "Thanjavur, Tamil Nadu", "Sundarbans, Bengal"], "answer": 1, "note": "Brihadeeswarar Mandir ke paas. Kerala ke Attappadi mein bhi mila.", "vo": "[excited] तमिलनाडु के तंजावुर में, बृहदेश्वर मंदिर के पास!", "cap": "*Thanjavur*, Tamil Nadu: Brihadeeswarar Mandir ke paas!"},
+  {"type": "timeline", "events": [[1849, "India mein pichhli baar nayi Celosia mili"], [2026, "Celosia tanjorensis, Thanjavur"]], "upto": 1, "vo": "इससे पहले भारत में नई सेलोसिया, अठारह सौ उनचास में मिली थी।", "cap": "Isse pehle India mein nayi Celosia *1849* mein mili thi"},
+  {"type": "fact", "big": "10–12 CM", "small": "Bas itna chhota. Zameen par phailkar ugta hai.", "vo": "और ये पौधा? बस दस से बारह सेंटीमीटर का।", "cap": "Aur ye paudha? Bas *10–12 cm* ka"},
+  {"type": "source", "text": "GKToday, Vajiram & Ravi, ClarityUPSC (Dec 2026): Celosia tanjorensis, a new species described from Thanjavur, Tamil Nadu.", "vo": "[warm] जिसे हम घास समझते हैं, वो नई प्रजाति हो सकती है!", "cap": "Jise hum *ghaas* samajhte hain, wo *nayi species* ho sakti hai"},
+  {"type": "end", "vo": "रैंडम... या रेलेवेंट?", "cap": ""}
+ ]
+}

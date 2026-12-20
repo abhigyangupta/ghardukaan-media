@@ -1,0 +1,19 @@
+{
+ "brand": "dnd", "voice": "platform:5309", "speed": 1.1, "audio_dir": "dnd_budget_vo", "credit": "Prices as on 20 Dec 2026 · may change",
+ "scenes": [
+  {"type": "budget_hook", "budget": 999, "vo": "[excited] Nine ninety-nine rupee challenge! How much can we buy?", "cap": "*₹999 challenge!* Kitna aa sakta hai?"},
+  {"type": "budget_item", "budget": 999, "spent": 0, "deal": {"img": "https://m.media-amazon.com/images/I/71BGpPGI7cL._SL1500_.jpg", "name": "Saffola Honey Active", "price": 224, "mrp": 570, "store": "amazon", "store_name": "Amazon"}, "vo": "Saffola honey, two twenty-four.", "cap": "Saffola Honey: *₹224*"},
+  {"type": "budget_item", "budget": 999, "spent": 224, "deal": {"img": "https://m.media-amazon.com/images/I/71vlM8h-AZL._SL1280_.jpg", "name": "Kwality Choco Flakes 1.2 kg", "price": 211, "mrp": 750, "store": "amazon", "store_name": "Amazon"}, "vo": "Kwality choco flakes, one point two kilo, two eleven.", "cap": "Choco Flakes 1.2 kg: *₹211*"},
+  {"type": "budget_item", "budget": 999, "spent": 435, "deal": {"img": "https://m.media-amazon.com/images/I/61E3ZE1IJgL._SL1500_.jpg", "name": "Livon Hydrating Serum", "price": 155, "mrp": 665, "store": "amazon", "store_name": "Amazon"}, "vo": "Livon hydrating serum, one fifty-five.", "cap": "Livon Serum: *₹155*"},
+  {"type": "budget_item", "budget": 999, "spent": 590, "deal": {"img": "https://m.media-amazon.com/images/I/617pZ8WsdXL._SL1500_.jpg", "name": "Wild Stone Soaps, Pack of 6", "price": 191, "mrp": 680, "store": "amazon", "store_name": "Amazon"}, "vo": "Wild Stone soaps, pack of six, one ninety-one.", "cap": "Wild Stone soaps x6: *₹191*"},
+  {"type": "budget_item", "budget": 999, "spent": 781, "deal": {"img": "https://m.media-amazon.com/images/I/61J3XW4RRZL._SL1500_.jpg", "name": "Boroplus Baby Shampoo 200 ml", "price": 85, "mrp": 340, "store": "amazon", "store_name": "Amazon"}, "vo": "Boroplus baby shampoo, eighty-five.", "cap": "Baby Shampoo: *₹85*"},
+  {"type": "budget_total", "budget": 999, "deals": [
+     {"img": "https://m.media-amazon.com/images/I/71BGpPGI7cL._SL1500_.jpg", "name": "Saffola Honey", "price": 224, "mrp": 570},
+     {"img": "https://m.media-amazon.com/images/I/71vlM8h-AZL._SL1280_.jpg", "name": "Choco Flakes", "price": 211, "mrp": 750},
+     {"img": "https://m.media-amazon.com/images/I/61E3ZE1IJgL._SL1500_.jpg", "name": "Livon Serum", "price": 155, "mrp": 665},
+     {"img": "https://m.media-amazon.com/images/I/617pZ8WsdXL._SL1500_.jpg", "name": "Wild Stone Soaps", "price": 191, "mrp": 680},
+     {"img": "https://m.media-amazon.com/images/I/61J3XW4RRZL._SL1500_.jpg", "name": "Baby Shampoo", "price": 85, "mrp": 340}],
+   "vo": "[happy] Five things for eight sixty-six. M R P was three thousand and five!", "cap": "5 cheezein *₹866* mein. MRP tha *₹3,005!*"},
+  {"type": "end", "vo": "Links on D N D Tricks dot com.", "cap": "Saare links: *dndtricks.com*"}
+ ]
+}
