@@ -6,7 +6,10 @@ prices from the database, a mini storefront card with their shop link, then what
 (order on WhatsApp, payment straight to their UPI, 0% commission) and the GharDukaan end card with the real logo.
 Different look from fastcut: cream caption card with karaoke words, slide transitions, price stickers, logo pill.
 
-Usage: python3 spotlight.py spec.json out.mp4 [--stills]
+Usage: python3 spotlight.py spec.json out.mp4 [--stills] [--print-vo]
+  Voice: audio_dir/b01.mp3, b02.mp3 ... one per scene. A missing file is made with AI Awaaz v2 from the scene's "vo"
+  (Devanagari line, one optional tag like [curious]) when AIAWAAZ_KEY is set; spec "voice" (default Tara) and "speed" (1.05).
+  See spotlight/README.md for the formats and the rules.
 Spec:
 {
   "seller": {"name": "KSR Bedsheetz", "slug": "ksr-bedsheetz", "city": "Jaipur, Rajasthan",
@@ -204,7 +207,7 @@ class Reel:
             elif bgk == 'grey': im = Image.new('RGB', (W, H), (70, 70, 76))
             elif bgk == 'navy': im = Image.new('RGB', (W, H), self.navy)
             else: im = Image.new('RGB', (W, H), GD_ORANGE)
-            kw = {k_: v_ for k_, v_ in sc.items() if k_ not in ('type', 'screen', 'cap', 'bg', 'tag')}
+            kw = {k_: v_ for k_, v_ in sc.items() if k_ not in ('type', 'screen', 'cap', 'bg', 'tag', 'vo', 'enter')}
             scr = PH.SCREENS[sc['screen']](self.sel, t, dur, **kw); fr = PH.phone_frame(scr); sc_ = 0.86
             k = ease(t / 0.35) if sc.get('enter') else 1
             paste_c(im, shadow((int(fr.width * sc_), int(fr.height * sc_)), 64, 30, 120), W / 2, 880 + 10); paste_c(im, fr, W / 2, 880 + 80 * (1 - k), sc_)
@@ -244,8 +247,21 @@ def main():
     a = [x for x in sys.argv[1:] if not x.startswith('--')]; spec = json.load(open(a[0])); out = a[1]
     base = os.path.dirname(os.path.abspath(a[0])); ad = spec['audio_dir'] if os.path.isabs(spec['audio_dir']) else os.path.join(base, spec['audio_dir'])
     R = Reel(spec); scs = spec['scenes']; vo = []; durs = []
+    if '--print-vo' in sys.argv:
+        for sc in scs: print(sc.get('vo', ''))
+        return
+    os.makedirs(ad, exist_ok=True); cli = None
     for i, sc in enumerate(scs):
-        v = wav_of(os.path.join(ad, f'b{i + 1:02d}.mp3')); vo.append(v); durs.append(LEAD + len(v) / SR + PADT + (0.9 if sc['type'] == 'end' else 0))
+        ap = os.path.join(ad, f'b{i + 1:02d}.mp3')
+        if not os.path.exists(ap):  # make the line with AI Awaaz (v2) when the scene has "vo" and AIAWAAZ_KEY is set
+            key = os.environ.get('AIAWAAZ_KEY', '').strip()
+            if not (sc.get('vo') and key): raise SystemExit(f'missing {ap} (give the scene a "vo" and set AIAWAAZ_KEY, or put the mp3 there)')
+            if cli is None:
+                sys.path.insert(0, os.path.join(REPO, 'generator')); import voice as gv
+                gv.AIAWAAZ_MODEL = 'v2'; cli = gv._AiAwaaz(key); cli.start()
+            cli.speak(' '.join(sc['vo'].split()), ap + '.part', voice=spec.get('voice', 'AIA-93NF-GQ4P-2MWM'), title='GharDukaan spotlight', speed=spec.get('speed', 1.05))
+            os.replace(ap + '.part', ap)
+        v = wav_of(ap); vo.append(v); durs.append(LEAD + len(v) / SR + PADT + (0.9 if sc['type'] == 'end' else 0))
     starts = np.cumsum([0] + durs[:-1]); total = sum(durs)
     def frame(t):
         i = int(np.searchsorted(starts, t, side='right') - 1); i = max(0, min(i, len(scs) - 1)); u = (t - starts[i]) / durs[i]
