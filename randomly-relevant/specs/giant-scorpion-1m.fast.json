@@ -1,0 +1,25 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hi",
+ "format": "quiz",
+ "pillar": "science",
+ "credit": "Source: Howard et al., Palaeontology (2026) via Univ. of Manchester / ScienceDaily",
+ "sources": ["https://www.sciencedaily.com/releases/2026/12/261214203434.htm"],
+ "beats": [
+  {"vo": "[curious] एक मीटर लंबा बिच्छू?", "cap": "Ek *meter* lamba bichhoo?", "hero": "1 METER BICHHOO?", "bg": {"kinetic": "BICHHOO"}},
+  {"vo": "हाँ, ये सच में था।", "cap": "Haan, ye *sach mein* tha", "bg": {"kinetic": "SACH"}},
+  {"vo": "करीब साढ़े इकतालीस करोड़ साल पहले।", "cap": "Kareeb *41.5 crore saal* pehle", "bg": {"kinetic": "415M"}},
+  {"vo": "जब धरती पर पेड़ भी नहीं थे।", "cap": "Jab dharti par *ped bhi nahi* the", "bg": {"kinetic": "NO TREES"}},
+  {"vo": "आज के इंग्लैंड और वेल्स में।", "cap": "Aaj ke *England* aur *Wales* mein", "bg": {"kinetic": "BRITAIN"}},
+  {"vo": "क्विज़! ये कितना लंबा था?", "cap": "*Quiz!* Ye kitna *lamba* tha?", "bg": {"kinetic": "QUIZ"}},
+  {"vo": "दस सेंटीमीटर, पचास सेंटीमीटर, या एक मीटर? कमेंट करो!", "cap": "*10 cm*, *50 cm* ya *1 meter*? Comment karo!", "hero": "10cm / 50cm / 1m", "bg": {"kinetic": "GUESS"}},
+  {"vo": "[excited] <break time=\"0.4s\"/> करीब एक मीटर! एक कॉफ़ी टेबल जितना।", "cap": "Kareeb *1 meter!* Coffee table jitna", "hero": "~1 METER", "flash": true, "bg": {"kinetic": "WOW"}},
+  {"vo": "और इसके पंजे? सोलह सेंटीमीटर से भी लंबे।", "cap": "Aur iske *panje*? *16 cm* se bhi lambe", "bg": {"kinetic": "PANJE"}},
+  {"vo": "अठारह सौ इकहत्तर में इसे बिच्छू नहीं, क्रस्टेशियन समझा गया।", "cap": "*1871* mein ise bichhoo nahi, *crustacean* samjha gaya", "bg": {"kinetic": "1871"}},
+  {"vo": "अब पता चला, ये अब तक का सबसे बड़ा जाना-माना बिच्छू है।", "cap": "Ab tak ka *sabse bada* jaana-maana bichhoo", "hero": "RECORD!", "shake": true, "bg": {"kinetic": "BIGGEST"}},
+  {"vo": "[warm] ये उस दोस्त को भेजो, जिसे बिच्छू से डर लगता है।", "cap": "Ye us dost ko bhejo jise *bichhoo* se dar lagta hai", "bg": {"kinetic": "SEND"}},
+  {"vo": "रैंडम... या रेलेवेंट?", "cap": "", "hero": "RANDOM… YA RELEVANT?", "bg": {"kinetic": "BICHHOO"}}
+ ]
+}
