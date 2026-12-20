@@ -1,0 +1,13 @@
+{
+  "seller": {"name": "Pankhuri Creations", "slug": "pankhuri-creations", "city": "Ghaziabad, Uttar Pradesh",
+             "logo": "seller-photos/pankhuri-creations/pankhuri-creations--logo.jpg", "banner": "seller-photos/pankhuri-creations/pankhuri-creations--banner.jpg", "navy": [122, 86, 30], "gold": [220, 190, 120]},
+  "audio_dir": "su_vo", "pill": "gd",
+  "feature_line": "Example shop: Pankhuri Creations, Ghaziabad · real GharDukaan shop",
+  "scenes": [
+    {"type": "phone", "screen": "sendphotos", "bg": "gd", "tag": "STEP 1", "photos": ["seller-photos/pankhuri-creations/pankhuri-creations--pearl-platter-1.jpg", "seller-photos/pankhuri-creations/pankhuri-creations--pearl-platter-2.jpg", "seller-photos/pankhuri-creations/pankhuri-creations--standee-ring-platter.jpg", "seller-photos/pankhuri-creations/pankhuri-creations--pearl-platter-3.jpg"], "lines": ["Pearl Ring Platter - ₹2,600", "Standee Ring Platter - ₹2,600"], "cap": "Online dukaan banani hai? Bas *photos, naam aur daam* WhatsApp karo"},
+    {"type": "phone", "screen": "build", "bg": "gd", "tag": "STEP 2", "prods": [["seller-photos/pankhuri-creations/pankhuri-creations--pearl-platter-1.jpg", "Pearl Ring Platter, Personalised", "₹2,600", null], ["seller-photos/pankhuri-creations/pankhuri-creations--standee-ring-platter.jpg", "Standee Ring Platter with Pressed Flowers, Personalised", "₹2,600", null]], "cap": "GharDukaan team aapki *poori dukaan* bana deti hai. *Free* mein"},
+    {"type": "phone", "screen": "claim", "bg": "gd", "tag": "STEP 3", "cap": "Claim link kholo, *Google* se sign in, UPI check, terms accept. *No password, no OTP*"},
+    {"type": "phone", "screen": "live", "bg": "gd", "prods": [["seller-photos/pankhuri-creations/pankhuri-creations--pearl-platter-1.jpg", "Pearl Ring Platter, Personalised", "₹2,600", null], ["seller-photos/pankhuri-creations/pankhuri-creations--standee-ring-platter.jpg", "Standee Ring Platter with Pressed Flowers, Personalised", "₹2,600", null]], "cap": "Review ke baad, aapki dukaan *live!*"},
+    {"type": "end", "cap": "Free setup: abhi photos bhejo *78926 10562*"}
+  ]
+}

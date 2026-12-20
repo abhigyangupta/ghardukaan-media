@@ -28,6 +28,7 @@ Spec (JSON):
         {"clip": "path.mp4", "t": 12.5, "box": [[cx, cy, w], [cx, cy, w]], "blur": 0}   # box in 1080x1920 px; zooms from first to second
         {"prod": "https://image url or path", "z": [1.0, 1.1], "tilt": 0, "spin": false, "focus": [0.5, 0.5]}
         {"kinetic": "WORD"}                                    # bold colour background with a huge word
+      "store": {"slug": "amazon", "name": "Amazon"}   # optional (DNDTricks): store logo badge top-right, from fastcut/assets/stores/<slug>.png
     }, ... ]
 }
 Images under fastcut/assets/mars/ are real NASA/JPL-Caltech Curiosity rover photos (public domain).
@@ -263,7 +264,21 @@ def draw_count(layer, t, dur, col):
     k = min(2, int(max(0, t) / (dur / 3))); lt = max(0, t) - k * dur / 3
     f = font(F_HERO, int(330 * (1.8 - .8 * ease(lt / .15)))); d = ImageDraw.Draw(layer)
     d.text((W / 2, 760), str(3 - k), font=f, fill=col, stroke_width=12, stroke_fill=(0, 0, 0), anchor='mm')
-def chrome(layer, br, T, total, credit):
+_store_cache = {}
+def store_badge(slug, name=None):
+    """White pill top-right with the store's real logo from fastcut/assets/stores/<slug>.png (falls back to its name)."""
+    if slug in _store_cache: return _store_cache[slug]
+    p = os.path.join(HERE, 'assets', 'stores', slug + '.png'); fs = font(F_CAP, 34)
+    if os.path.exists(p):
+        lg = Image.open(p).convert('RGBA'); lg.thumbnail((260, 74), Image.LANCZOS)
+        w = lg.width + 44; pill = Image.new('RGBA', (w, 96), (0, 0, 0, 0)); ImageDraw.Draw(pill).rounded_rectangle([0, 0, w - 1, 95], 30, fill=(255, 255, 255, 245))
+        pill.alpha_composite(lg, (22, (96 - lg.height) // 2))
+    else:
+        txt = 'on ' + (name or slug.replace('-', ' ').title()); w = int(fs.getlength(txt) + 48)
+        pill = Image.new('RGBA', (w, 80), (0, 0, 0, 0)); d = ImageDraw.Draw(pill); d.rounded_rectangle([0, 0, w - 1, 79], 30, fill=(255, 255, 255, 245)); d.text((24, 40), txt, font=fs, fill=(20, 20, 20), anchor='lm')
+    _store_cache[slug] = pill; return pill
+def chrome(layer, br, T, total, credit, store=None):
+    if store: pb = store_badge(store['slug'], store.get('name')); layer.alpha_composite(pb, (W - 40 - pb.width, 60))
     d = ImageDraw.Draw(layer); d.rectangle([0, 0, W * T / total, 10], fill=br['accent'] + (255,))
     f = font(F_SMALL, 30); tw = f.getlength(br['tag'])
     d.rounded_rectangle([40, 70, 40 + tw + 36, 122], radius=26, fill=(0, 0, 0, 140)); d.text((58, 96), br['tag'], font=f, fill=(255, 255, 255), anchor='lm')
@@ -354,7 +369,7 @@ def render(spec, out, audio_dir=None, stills=False):
             f = f.convert('RGBA'); f.alpha_composite(vig); layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
             if b.get('count'): draw_count(layer, T_ - starts[bi], lens[bi], br['hi'])
             draw_hero(layer, b.get('hero'), T_ - hero_t0, br['hi'] if isprod else br['accent'], b.get('shake'), b.get('strike'), hero_y)
-            draw_caption(layer, words, times, T_, br, cap_y); chrome(layer, br, T_, total, credit); f.alpha_composite(layer)
+            draw_caption(layer, words, times, T_, br, cap_y); chrome(layer, br, T_, total, credit, b.get('store')); f.alpha_composite(layer)
             if b.get('flash') and lt < .1 and bi: f = Image.blend(f, Image.new('RGBA', (W, H), (255, 255, 255, 255)), .7 * (1 - lt / .1))
             arr = np.asarray(f.convert('RGB'))
             if grain is not None: arr = (arr.astype(np.int16) + np.repeat(np.repeat(grain[fi % 4], 2, 0), 2, 1)).clip(0, 255).astype(np.uint8)

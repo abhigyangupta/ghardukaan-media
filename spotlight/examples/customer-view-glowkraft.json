@@ -1,0 +1,15 @@
+{
+  "seller": {"name": "Glowkraft by Saumya", "slug": "glowkraftbysaumya", "city": "Ghaziabad, Delhi NCR",
+             "logo": "seller-photos/glowkraftbysaumya/glowkraftbysaumya--logo.jpg", "banner": "seller-photos/glowkraftbysaumya/glowkraftbysaumya--banner.jpg", "navy": [120, 30, 70], "gold": [240, 170, 190]},
+  "audio_dir": "cv_vo",
+  "feature_line": "Featured: Glowkraft by Saumya, Ghaziabad · real GharDukaan shop",
+  "scenes": [
+    {"type": "phone", "screen": "profile", "bio": "Handmade soy wax candles & gift boxes · Ghaziabad · Order online:", "posts": ["seller-photos/glowkraftbysaumya/glowkraftbysaumya--peony-rose-1.jpg", "seller-photos/glowkraftbysaumya/glowkraftbysaumya--mini-bubble-christmas.jpg", "seller-photos/glowkraftbysaumya/glowkraftbysaumya--lotus-candle.jpg", "seller-photos/glowkraftbysaumya/glowkraftbysaumya--festive-gift-box.jpg", "seller-photos/glowkraftbysaumya/glowkraftbysaumya--rose-gel-glass.jpg", "seller-photos/glowkraftbysaumya/glowkraftbysaumya--floral-platter.jpg"], "cap": "Customer ki nazar se dekho: *GharDukaan* pe kharidna kaisa lagta hai"},
+    {"type": "phone", "screen": "store", "scroll_to": 0.85, "prods": [["seller-photos/glowkraftbysaumya/glowkraftbysaumya--peony-rose-1.jpg", "Peony Rose Candle", "₹75", null], ["seller-photos/glowkraftbysaumya/glowkraftbysaumya--lotus-candle.jpg", "Lotus Candle", "₹75", null], ["seller-photos/glowkraftbysaumya/glowkraftbysaumya--rose-gel-glass.jpg", "Rose Gel Glass Candle", "₹120", null], ["seller-photos/glowkraftbysaumya/glowkraftbysaumya--mini-bubble-red-white.jpg", "Bubble Candle (Big & Mini)", "₹120", null], ["seller-photos/glowkraftbysaumya/glowkraftbysaumya--floral-platter.jpg", "Floral Platter Candle", "₹125", null], ["seller-photos/glowkraftbysaumya/glowkraftbysaumya--petite-gift-box.jpg", "Petite Candle Gift Box", "₹150", null], ["seller-photos/glowkraftbysaumya/glowkraftbysaumya--festive-gift-box.jpg", "Festive Candle Gift Box", "₹399", null]], "cap": "Bio ka link khola, *poori dukaan* saamne. Har cheez ka *daam* likha hai"},
+    {"type": "phone", "screen": "product", "prod": ["seller-photos/glowkraftbysaumya/glowkraftbysaumya--festive-gift-box.jpg", "Festive Candle Gift Box", "₹399", null], "cap": "Pasand aayi? *Order on WhatsApp* dabao"},
+    {"type": "phone", "screen": "chat_order", "prod": ["seller-photos/glowkraftbysaumya/glowkraftbysaumya--festive-gift-box.jpg", "Festive Candle Gift Box", "₹399", null], "cap": "Order ki poori detail, seedha seller ke *WhatsApp* pe"},
+    {"type": "phone", "screen": "upi", "amount": "₹399", "cap": "Payment seedha seller ke *UPI* mein. Beech mein koi nahi"},
+    {"type": "zero", "cap": "Seller ka commission? *Zero*"},
+    {"type": "end", "cap": "Apni dukaan bhi aise banao: *ghardukaan.shop*"}
+  ]
+}

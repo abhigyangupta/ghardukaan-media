@@ -29,6 +29,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps, ImageEnhance
 
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
+sys.path.insert(0, HERE); import phone as PH
 FD = os.path.join(REPO, 'fastcut', 'fonts')
 F_HERO = os.path.join(FD, 'Anton-Regular.ttf'); F_BOLD = os.path.join(FD, 'Poppins-Bold.ttf'); F_TXT = os.path.join(FD, 'Inter-SemiBold.otf')
 W, H, FPS, SR = 1080, 1920, 30, 48000
@@ -72,11 +73,17 @@ class Reel:
         self.s = spec; sel = spec['seller']; self.sel = sel
         self.navy = tuple(sel.get('navy', (30, 52, 96))); self.gold = tuple(sel.get('gold', (226, 170, 40)))
         self.logo = load(sel['logo']); self.gd = Image.open(GD_ICON).convert('RGBA')
-        ban = load(sel['banner']); self.pattern = ban.crop((0, 0, int(ban.height * 1.2), ban.height))  # left strip: print only, no text box
+        if sel.get('banner'):
+            ban = load(sel['banner']); self.pattern = ban.crop((0, 0, int(ban.height * 1.2), ban.height))  # left strip: print only, no text box
+        else: self.pattern = Image.new('RGB', (540, 450), self.navy)
+        for k_, v_ in dict(font=font, load=load, circle=circle, rounded=rounded, F_BOLD=F_BOLD, F_TXT=F_TXT, F_HERO=F_HERO, gd=self.gd).items(): setattr(PH.Ctx, k_, staticmethod(v_) if callable(v_) and k_ != 'gd' else v_)
         # pill: GD icon x seller logo
         p = Image.new('RGBA', (330, 120), (0, 0, 0, 0)); d = ImageDraw.Draw(p); d.rounded_rectangle([0, 0, 329, 119], 60, fill=(255, 255, 255, 235))
         p.paste(circle(Image.alpha_composite(Image.new('RGBA', self.gd.size, CREAM + (255,)), self.gd).convert('RGB'), 92), (22, 14), circle(Image.alpha_composite(Image.new('RGBA', self.gd.size, CREAM + (255,)), self.gd).convert('RGB'), 92))
         d.text((148, 26), '×', font=font(F_BOLD, 48), fill=(120, 110, 100)); lg = circle(self.logo, 92); p.paste(lg, (216, 14), lg); self.pill = p
+        if spec.get('pill') == 'gd':
+            p = Image.new('RGBA', (450, 120), (0, 0, 0, 0)); d = ImageDraw.Draw(p); d.rounded_rectangle([0, 0, 449, 119], 60, fill=(255, 255, 255, 235))
+            g = self.gd.resize((84, 84), Image.LANCZOS); p.paste(g, (26, 18), g); d.text((126, 30), 'GharDukaan', font=font(F_BOLD, 44), fill=GD_DEEP); self.pill = p
         self.bgcache = {}
 
     # ---------- shared pieces ----------
@@ -191,6 +198,27 @@ class Reel:
                     a = rng.uniform(0, 2 * np.pi); v = rng.uniform(300, 900); tt = min(1.2, t - 0.75)
                     x = W / 2 + math.cos(a) * v * tt; y = 1000 + math.sin(a) * v * tt + 900 * tt * tt
                     c = [GD_ORANGE, self.gold, self.navy][_ % 3]; d.rectangle([x - 9, y - 9, x + 9, y + 9], fill=c)
+        elif typ == 'phone':
+            bgk = sc.get('bg', 'pattern')
+            if bgk == 'pattern': im = self.pattern_bg(u, 0.62)
+            elif bgk == 'grey': im = Image.new('RGB', (W, H), (70, 70, 76))
+            elif bgk == 'navy': im = Image.new('RGB', (W, H), self.navy)
+            else: im = Image.new('RGB', (W, H), GD_ORANGE)
+            kw = {k_: v_ for k_, v_ in sc.items() if k_ not in ('type', 'screen', 'cap', 'bg', 'tag')}
+            scr = PH.SCREENS[sc['screen']](self.sel, t, dur, **kw); fr = PH.phone_frame(scr); sc_ = 0.86
+            k = ease(t / 0.35) if sc.get('enter') else 1
+            paste_c(im, shadow((int(fr.width * sc_), int(fr.height * sc_)), 64, 30, 120), W / 2, 880 + 10); paste_c(im, fr, W / 2, 880 + 80 * (1 - k), sc_)
+            if sc.get('tag'):
+                tg = sc['tag']; ft = font(F_HERO, 64); tw = ft.getlength(tg) + 60; col = (220, 40, 40) if tg in ('PEHLE', 'BEFORE') else (37, 170, 90) if tg in ('AB', 'AFTER') else GD_DEEP
+                tim = Image.new('RGBA', (int(tw), 100), (0, 0, 0, 0)); ImageDraw.Draw(tim).rounded_rectangle([0, 0, tw - 1, 99], 24, fill=col); ImageDraw.Draw(tim).text((30, 8), tg, font=ft, fill='white')
+                paste_c(im, tim.rotate(-6, Image.BICUBIC, expand=True), 210, 300)
+        elif typ == 'split':
+            im = Image.new('RGB', (W, H)); d = ImageDraw.Draw(im); d.rectangle([0, 0, W / 2, H], fill=(70, 70, 76)); d.rectangle([W / 2, 0, W, H], fill=GD_ORANGE)
+            L = PH.phone_frame(PH.SCREENS[sc['left']['screen']](self.sel, t + 2, 3, **{k_: v_ for k_, v_ in sc['left'].items() if k_ != 'screen'}))
+            Rr = PH.phone_frame(PH.SCREENS[sc['right']['screen']](self.sel, t, 3, **{k_: v_ for k_, v_ in sc['right'].items() if k_ != 'screen'}))
+            paste_c(im, L, W / 4, 900, 0.62); paste_c(im, Rr, 3 * W / 4, 900, 0.62)
+            ft = font(F_HERO, 120)
+            for txt, cx in (('PEHLE', W / 4), ('AB', 3 * W / 4)): d.text((cx - ft.getlength(txt) / 2, 250), txt, font=ft, fill='white')
         elif typ == 'end':
             im = Image.new('RGB', (W, H), GD_ORANGE); d = ImageDraw.Draw(im); k = ease(t / 0.4)
             ic = Image.new('RGBA', (360, 360), (0, 0, 0, 0)); di = ImageDraw.Draw(ic); di.rounded_rectangle([0, 0, 359, 359], 80, fill=CREAM)
@@ -199,7 +227,7 @@ class Reel:
             f2 = font(F_TXT, 48); s2 = 'Apni Dukaan. Apne Phone Se.'; d.text(((W - f2.getlength(s2)) / 2, 920), s2, font=f2, fill=(255, 236, 220))
             fl = font(F_HERO, 110); s3 = 'ghardukaan.shop'; d.rounded_rectangle([90, 1040, W - 90, 1200], 50, fill='white'); d.text(((W - fl.getlength(s3)) / 2, 1048), s3, font=fl, fill=GD_DEEP)
             f4 = font(F_BOLD, 46); s4 = 'Free setup · WhatsApp 78926 10562'; d.text(((W - f4.getlength(s4)) / 2, 1260), s4, font=f4, fill='white')
-            f5 = font(F_TXT, 32); s5 = f"Featured: {self.sel['name']}, {self.sel.get('city', '')} · real GharDukaan shop"; d.text(((W - f5.getlength(s5)) / 2, 1700), s5, font=f5, fill=(255, 226, 205))
+            f5 = font(F_TXT, 32); s5 = self.s.get('feature_line') or f"Featured: {self.sel['name']}, {self.sel.get('city', '')} · real GharDukaan shop"; d.text(((W - f5.getlength(s5)) / 2, 1700), s5, font=f5, fill=(255, 226, 205))
         else: raise SystemExit('unknown scene ' + typ)
         if typ not in ('end',): paste_c(im, self.pill, W / 2, 150)
         self.caption(im, sc.get('cap', ''), u, dur, instant=typ == 'hook')
