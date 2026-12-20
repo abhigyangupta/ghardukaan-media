@@ -39,6 +39,17 @@ on screen from the first frame, punchy sound effects, and an ending that loops s
   plans "Start with Pro ₹99/month" at [575, 1135, 560]; t=2 WhatsApp + UPI setup; t=16 "Badhai ho! dukaan ban gayi" at [570, 1100, 820];
   t=24 launch checklist; t=30.5 brand end card (use full screen). The 3-2-1 beat: `"count": true` + `blur` 12–16.
 
+## Different caption per platform (all pages, from 20 Dec 2026)
+Same video everywhere, but write a separate caption for each platform. Each must keep every fact true and match the video.
+- **Instagram:** hook line with the search keyword, 2–3 short value lines, ONE "Send this to…" line, ONE comment
+  question, 3–5 specific hashtags. Sends and saves matter most here.
+- **Facebook:** a little more context and a friendly, conversational tone (older and more Hindi-first audience);
+  start with a relatable question or a short story line, end with a comment question. 1–3 hashtags only, no "link in bio"
+  (Facebook links are clickable, so give the plain link once if there is one).
+- **YouTube Shorts:** the title does the work (curiosity hook + keyword, ≤90 chars, no hashtags in it). Description:
+  1–2 searchable sentences with the keyword in the first line, then 2–3 hashtags (#shorts is added automatically).
+Never paste the same text to all three.
+
 ## Voice
 - With `AIAWAAZ_KEY` set, fastcut makes each beat with AI Awaaz v2 itself (cached by text in ~/.cache/fastcut).
 - Or make `b01.mp3 … bNN.mp3` beforehand (AI Awaaz connector `generate_speech`, model v2) and pass `--audio-dir`.

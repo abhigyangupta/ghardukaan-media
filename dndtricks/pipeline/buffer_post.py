@@ -1,6 +1,8 @@
 """Queue a hosted reel to DNDTricks Buffer (IG reel + FB reel + YouTube Short).
 python3 buffer_post.py <video_url> <dueAt ISO with +05:30 | now> caption.txt "<YouTube title>"
-Needs env DND_BUFFER_KEY. Optional env DND_CHANNELS=instagram,facebook to post to only some channels."""
+Needs env DND_BUFFER_KEY. Optional env DND_CHANNELS=instagram,facebook to post to only some channels.
+Per-platform captions: if caption.instagram.txt / caption.facebook.txt / caption.youtube.txt exist next to
+caption.txt (same name with .<platform> before .txt), that platform uses its own file; otherwise caption.txt."""
 import sys, json, os, urllib.request
 URL, DUE, CAP, TITLE = sys.argv[1], sys.argv[2], open(sys.argv[3]).read().strip(), sys.argv[4][:100]
 NOW = DUE == "now"  # pass "now" as dueAt to publish immediately
@@ -14,7 +16,9 @@ ONLY = [c for c in os.environ.get("DND_CHANNELS", "").split(",") if c]  # e.g. D
 ok = True
 for svc, cid in CH.items():
     if ONLY and svc not in ONLY: continue
-    text = CAP + ("\n#shorts" if svc == "youtube" else "")
+    base, ext = os.path.splitext(sys.argv[3])
+    own = f"{base}.{svc}{ext}"
+    text = (open(own).read().strip() if os.path.exists(own) else CAP) + ("\n#shorts" if svc == "youtube" else "")
     video = {"url": URL}
     if svc == "instagram":  # IG reel cover: frame 0 is a blank background, so pick the fully drawn hook screen
         video["metadata"] = {"thumbnailOffset": COVER_MS}
