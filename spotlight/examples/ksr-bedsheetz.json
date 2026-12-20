@@ -1,0 +1,16 @@
+{
+  "seller": {"name": "KSR Bedsheetz", "slug": "ksr-bedsheetz", "city": "Jaipur, Rajasthan",
+             "logo": "seller-photos/ksr-bedsheetz/ksr-bedsheetz--logo.jpg", "banner": "seller-photos/ksr-bedsheetz/ksr-bedsheetz--banner.jpg",
+             "navy": [28, 48, 92], "gold": [228, 172, 40]},
+  "audio_dir": "ksr_vo",
+  "scenes": [
+    {"type": "hook", "cap": "Jaipur ki ye *bedsheet dukaan*, ghar se online kaise bikti hai?"},
+    {"type": "product", "img": "seller-photos/ksr-bedsheetz/ksr-bedsheetz--block-print-bedsheet-set.jpg", "price": "₹650", "cap": "Block-print *King size* bedsheet + 2 pillow covers, sirf *₹650*"},
+    {"type": "product", "img": "seller-photos/ksr-bedsheetz/ksr-bedsheetz--quilted-bedcover-set.jpg", "price": "₹650", "cap": "Aur *quilted bed cover* bhi, *₹650* mein"},
+    {"type": "storefront", "products": [["seller-photos/ksr-bedsheetz/ksr-bedsheetz--block-print-bedsheet-set.jpg", "Block-Print King Bedsheet + 2 Pillow Covers", "₹650"], ["seller-photos/ksr-bedsheetz/ksr-bedsheetz--quilted-bedcover-set.jpg", "Quilted Block-Print Bed Cover", "₹650"]], "cap": "Inki *apni dukaan* ka link. Customer kholta hai, pasand karta hai..."},
+    {"type": "whatsapp", "order": "Block-Print King Bedsheet", "price": "₹650", "cap": "Order seedha *WhatsApp* pe aata hai"},
+    {"type": "upi", "price": "₹650", "cap": "Payment seedha inke *UPI* mein"},
+    {"type": "zero", "cap": "Aur commission? *Zero*"},
+    {"type": "end", "cap": "Apni dukaan bhi aise banao: *ghardukaan.shop*"}
+  ]
+}
