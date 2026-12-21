@@ -1,0 +1,114 @@
+{
+ "brand": "rr",
+ "voice": "AIA-R4HQ-HV3J-XPQP",
+ "speed": 1.05,
+ "lang": "hinglish",
+ "format": "quiz",
+ "pillar": "science",
+ "credit": "Source: Cardiff University, Museum Wales",
+ "sources": [
+  "https://www.cardiff.ac.uk/news/view/3118948-ct-scans-help-unlock-400-year-old-mystery",
+  "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+  "https://www.livescience.com/archaeology/cryptic-padlock-from-a-400-year-old-shipwreck-finally-opened-but-it-leaves-a-mystery"
+ ],
+ "beats": [
+  {
+   "vo": "[curious] चार सौ साल पुराने ताले का पासवर्ड?",
+   "cap": "*400 saal* purane taale ka *password*?",
+   "hero": "1583 KA PASSWORD?",
+   "bg": {
+    "kinetic": "1583"
+   }
+  },
+  {
+   "vo": "पंद्रह सौ तिरासी में, एक जहाज़ तूफ़ान में फँसा।",
+   "cap": "*1583* mein ek jahaaz *toofan* mein phansa",
+   "bg": {
+    "kinetic": "TOOFAN"
+   }
+  },
+  {
+   "vo": "और वेल्स के किनारे पर तबाह हो गया।",
+   "cap": "Aur *Wales* ke kinaare par tabaah ho gaya",
+   "bg": {
+    "kinetic": "WALES"
+   }
+  },
+  {
+   "vo": "उसके ख़ज़ाने में मिला, पीतल का ताला। बंद!",
+   "cap": "Uske khazaane mein mila *peetal ka taala*. Band!",
+   "bg": {
+    "kinetic": "LOCKED"
+   }
+  },
+  {
+   "vo": "कोड? चार अक्षर। गोल्ड, एन्स, या किंग?",
+   "cap": "Code? 4 letters: *GOLD,* *ANCE* ya *KING*?",
+   "hero": "GOLD, ANCE, KING?",
+   "bg": {
+    "kinetic": "GUESS"
+   }
+  },
+  {
+   "vo": "कमेंट करो! तीन... दो... एक...",
+   "cap": "Comment karo!",
+   "count": true,
+   "bg": {
+    "kinetic": "JALDI"
+   }
+  },
+  {
+   "vo": "ताला तोड़ा नहीं गया। सीटी स्कैन हुआ!",
+   "cap": "Taala toda nahi gaya. *CT scan* hua!",
+   "bg": {
+    "kinetic": "SCAN"
+   }
+  },
+  {
+   "vo": "अंदर के खाँचों ने, अक्षर बता दिए।",
+   "cap": "Andar ke *khaanchon* ne *letters* bata diye",
+   "bg": {
+    "kinetic": "X-RAY"
+   }
+  },
+  {
+   "vo": "[excited] जवाब? ए, एन, सी, ई!",
+   "cap": "Jawab? *A-N-C-E*!",
+   "hero": "ANCE",
+   "flash": true,
+   "bg": {
+    "kinetic": "CODE"
+   }
+  },
+  {
+   "vo": "और ताला खुल गया! चार सौ साल में पहली बार।",
+   "cap": "Taala *khul gaya!* 400 saal mein *pehli baar*",
+   "shake": true,
+   "bg": {
+    "kinetic": "KHULA!"
+   }
+  },
+  {
+   "vo": "पर इस कोड का मतलब? आज भी राज़ है।",
+   "cap": "Par is code ka matlab? Aaj bhi *raaz* hai",
+   "bg": {
+    "kinetic": "RAAZ"
+   }
+  },
+  {
+   "vo": "[warm] ये उस दोस्त को भेजो, जो हर पासवर्ड भूल जाता है।",
+   "cap": "Ye us dost ko bhejo jo har *password* bhool jaata hai",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "रैंडम... या रेलेवेंट?",
+   "cap": "",
+   "hero": "RANDOM… YA RELEVANT?",
+   "bg": {
+    "kinetic": "1583"
+   }
+  }
+ ]
+}
