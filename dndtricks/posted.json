@@ -807,5 +807,24 @@
    "youtube": "6b28cd10544619e160688ee8"
   },
   "note": "Garnier kit skipped: Myntra image host blocked; used 30-day window"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "pm",
+  "format": "spotlight",
+  "hook": "A PARKER PEN UNDER ₹300? (Parker Vector Standard ₹262)",
+  "slugs": [
+   "parker-vector-standard-roller-ball-blue-1-count-pack-of-1-9000017248-mw7e7b5c"
+  ],
+  "voice": "raunak",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b292e2c0acba95d98f54e64",
+   "facebook": "6b292e2d2ace854902e1cf2d",
+   "youtube": "skipped: daily limit reached"
+  },
+  "note": "used 60-day window; Freecultr trunks (underwear on model) and scalp comb (transparent, lost in cut-out) skipped; Garnier kit skipped: Myntra image host blocked; Buffer says YouTube max is 1 post/day"
  }
 ]
