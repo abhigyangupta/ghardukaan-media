@@ -3249,6 +3249,129 @@
     ]
   },
   {
+    "id": "order-confirm-message-en",
+    "format": "tips",
+    "theme": "night",
+    "lang": "en",
+    "yt_title": "Send this one message after every WhatsApp order",
+    "caption": "Got a WhatsApp order? Send ONE confirm message 📲\n\n• Items and quantity\n• Total amount\n• Delivery day\n\nFewer mix-ups, happier customers. Save this!",
+    "hashtags": "#GharDukaan #WhatsAppBusiness #SellerTips #HomeBusiness #SmallBusinessIndia #OrderManagement",
+    "scenes": [
+      {
+        "kind": "hook",
+        "big": [
+          "After every",
+          "ORDER",
+          "send this"
+        ],
+        "vo": "[excited] Most order mix-ups can be avoided with just one message.",
+        "cap": "Most order mix-ups can be avoided with just one message."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Your confirm",
+          "message"
+        ],
+        "items": [
+          [
+            "1",
+            "Items and quantity"
+          ],
+          [
+            "2",
+            "Total amount"
+          ],
+          [
+            "3",
+            "Delivery day"
+          ]
+        ],
+        "vo": "When an order comes in on WhatsApp, reply with the items and quantity, the total amount, and the delivery day.",
+        "cap": "When an order comes in on WhatsApp, reply with the items and quantity, the total amount, and the delivery day."
+      },
+      {
+        "kind": "vs",
+        "head": [
+          "Without vs",
+          "With"
+        ],
+        "rows": [
+          [
+            "Wrong size, wrong day",
+            "Everything agreed"
+          ],
+          [
+            "Payment confusion",
+            "Total is clear"
+          ]
+        ],
+        "vo": "[warm] The customer checks it once, and you both agree before you pack.",
+        "cap": "The customer checks it once, and you both agree before you pack."
+      }
+    ]
+  },
+  {
+    "id": "late-order-chup-myth",
+    "format": "myth",
+    "theme": "rose",
+    "lang": "hi",
+    "yt_title": "Order late hai to chup raho? Myth ya Sach",
+    "caption": "Order late ho raha hai... customer ko batayein ya chup rahein? 🤔\n\n• Late hone se pehle khud message karo\n• Naya delivery din saaf batao\n• Jo din bola hai, us din bhejo\n\nSave karo! Aap late order kaise sambhalte ho? Comment karo 👇",
+    "hashtags": "#GharDukaan #MythVsFact #DeliveryTips #CustomerTrust #HomeBusiness #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "myth",
+        "myth": "Order late hai to customer ko mat batao",
+        "fact": "Pehle batao, bharosa bana rehta hai",
+        "vo": "बहुत सेलर सोचते हैं, ऑर्डर लेट है तो चुप रहो। <break time=\"0.4s\"/> यही सबसे बड़ी गलती है।",
+        "cap": "Bahut seller sochte hain, order late hai to chup raho. Yahi sabse badi galti hai."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Order late?",
+          "Ye 3 kaam karo"
+        ],
+        "items": [
+          [
+            "1",
+            "Pehle khud message karo"
+          ],
+          [
+            "2",
+            "Naya din saaf batao"
+          ],
+          [
+            "3",
+            "Us din zaroor bhejo"
+          ]
+        ],
+        "vo": "ग्राहक के पूछने से पहले खुद मैसेज कीजिए, नया दिन साफ़ बताइए, और उसी दिन ज़रूर भेजिए।",
+        "cap": "Customer ke poochhne se pehle khud message karo, naya din saaf batao, aur usi din zaroor bhejo."
+      },
+      {
+        "kind": "vs",
+        "head": [
+          "Chup rehna vs",
+          "Pehle batana"
+        ],
+        "rows": [
+          [
+            "Customer pareshan",
+            "Customer ko pata hai"
+          ],
+          [
+            "Baar baar message",
+            "Ek message kaafi"
+          ]
+        ],
+        "vo": "[warm] देरी सबसे हो सकती है। पहले से बता देंगे, तो ग्राहक भी समझेगा।",
+        "cap": "Deri sabse ho sakti hai. Pehle se bata doge, to customer bhi samjhega."
+      }
+    ]
+  },
+  {
     "id": "address-adhoora-skit-en",
     "format": "skit",
     "theme": "night",
@@ -3331,45 +3454,46 @@
     ]
   },
   {
-    "id": "bestseller-sabse-upar",
+    "id": "order-cutoff-time",
     "format": "tips",
     "theme": "light",
-    "yt_title": "Sabse zyada bikne wali cheez ko yahan rakho",
-    "caption": "Aapka bestseller kahan dikh raha hai? 👀\n\n• Bestseller ki photo sabse achhi rakho\n• Use status aur bio mein sabse pehle dikhao\n• Uske saath ek combo jodo\n\nSave karo aur apna bestseller comment mein batao!",
-    "hashtags": "#GharDukaan #SellerTips #OnlineDukaan #HomeBusiness #SmallBusinessIndia #WhatsAppStatus",
+    "lang": "hi",
+    "yt_title": "Aaj ka order kab jaayega? Ek time fix karo",
+    "caption": "\"Abhi order karun to aaj bhej doge?\" 📦 Iska jawab pehle se likh do!\n\n• Order ka aakhri time fix karo\n• Bhejne ke din fix karo\n• Chhutti ho to pehle se batao\n\nSave karo! Aap order kitne baje tak lete ho? Comment karo 👇",
+    "hashtags": "#GharDukaan #DeliveryTips #SellerTips #HomeBusiness #SmallBusinessIndia #OrderManagement",
     "scenes": [
       {
         "kind": "hook",
         "big": [
-          "Aapka",
-          "BESTSELLER",
-          "kahan hai?"
+          "Aaj order kiya,",
+          "KAB",
+          "jaayega?"
         ],
-        "vo": "[excited] आपकी सबसे ज़्यादा बिकने वाली चीज़, क्या ग्राहक को सबसे पहले दिखती है?",
-        "cap": "Aapki sabse zyada bikne wali cheez, kya customer ko sabse pehle dikhti hai?"
+        "vo": "[curious] ग्राहक पूछता है, अभी ऑर्डर करूँ तो आज भेज दोगे? आपका जवाब तैयार है?",
+        "cap": "Customer poochta hai, abhi order karun to aaj bhej doge? Aapka jawab taiyaar hai?"
       },
       {
         "kind": "list",
         "head": [
-          "Bestseller ko",
-          "aage rakho"
+          "Ye 3 baatein",
+          "pehle likho"
         ],
         "items": [
           [
             "1",
-            "Sabse achhi photo"
+            "Order ka aakhri time"
           ],
           [
             "2",
-            "Status pe sabse pehle"
+            "Bhejne ke din"
           ],
           [
             "3",
-            "Saath mein combo"
+            "Chhutti ke din"
           ]
         ],
-        "vo": "उसकी सबसे अच्छी फ़ोटो लगाइए, स्टेटस पर सबसे पहले दिखाइए, और उसके साथ एक कॉम्बो जोड़िए।",
-        "cap": "Uski sabse achhi photo lagao, status pe sabse pehle dikhao, aur uske saath ek combo jodo."
+        "vo": "ऑर्डर का आख़िरी समय लिखिए, भेजने के दिन तय कीजिए, और छुट्टी हो तो पहले से बताइए।",
+        "cap": "Order ka aakhri time likho, bhejne ke din tay karo, aur chhutti ho to pehle se batao."
       },
       {
         "kind": "vs",
@@ -3379,16 +3503,16 @@
         ],
         "rows": [
           [
-            "Bestseller chhupa hua",
-            "Sabse pehle dikhta hai"
+            "Raat ko order, subah tension",
+            "Time sabko pata hai"
           ],
           [
-            "Akela product",
-            "Combo ke saath"
+            "Har customer ko alag jawab",
+            "Ek baar likha, sabne padha"
           ]
         ],
-        "vo": "जो पहले से बिक रहा है, उसे आगे रखिए। नए ग्राहक भी वहीं से शुरू करते हैं।",
-        "cap": "Jo pehle se bik raha hai, use aage rakho. Naye customer bhi wahin se shuru karte hain."
+        "vo": "एक बार दुकान और स्टेटस पर लिख दीजिए। ग्राहक भी निश्चिंत, और आपकी भागदौड़ भी कम।",
+        "cap": "Ek baar dukaan aur status pe likh do. Customer bhi nishchint, aur aapki bhaag-daud bhi kam."
       }
     ]
   },
@@ -3520,65 +3644,64 @@
     ]
   },
   {
-    "id": "order-confirm-message-en",
+    "id": "bestseller-sabse-upar",
     "format": "tips",
-    "theme": "night",
-    "lang": "en",
-    "yt_title": "Send this one message after every WhatsApp order",
-    "caption": "Got a WhatsApp order? Send ONE confirm message 📲\n\n• Items and quantity\n• Total amount\n• Delivery day\n\nFewer mix-ups, happier customers. Save this!",
-    "hashtags": "#GharDukaan #WhatsAppBusiness #SellerTips #HomeBusiness #SmallBusinessIndia #OrderManagement",
+    "theme": "light",
+    "yt_title": "Sabse zyada bikne wali cheez ko yahan rakho",
+    "caption": "Aapka bestseller kahan dikh raha hai? 👀\n\n• Bestseller ki photo sabse achhi rakho\n• Use status aur bio mein sabse pehle dikhao\n• Uske saath ek combo jodo\n\nSave karo aur apna bestseller comment mein batao!",
+    "hashtags": "#GharDukaan #SellerTips #OnlineDukaan #HomeBusiness #SmallBusinessIndia #WhatsAppStatus",
     "scenes": [
       {
         "kind": "hook",
         "big": [
-          "After every",
-          "ORDER",
-          "send this"
+          "Aapka",
+          "BESTSELLER",
+          "kahan hai?"
         ],
-        "vo": "[excited] Most order mix-ups can be avoided with just one message.",
-        "cap": "Most order mix-ups can be avoided with just one message."
+        "vo": "[excited] आपकी सबसे ज़्यादा बिकने वाली चीज़, क्या ग्राहक को सबसे पहले दिखती है?",
+        "cap": "Aapki sabse zyada bikne wali cheez, kya customer ko sabse pehle dikhti hai?"
       },
       {
         "kind": "list",
         "head": [
-          "Your confirm",
-          "message"
+          "Bestseller ko",
+          "aage rakho"
         ],
         "items": [
           [
             "1",
-            "Items and quantity"
+            "Sabse achhi photo"
           ],
           [
             "2",
-            "Total amount"
+            "Status pe sabse pehle"
           ],
           [
             "3",
-            "Delivery day"
+            "Saath mein combo"
           ]
         ],
-        "vo": "When an order comes in on WhatsApp, reply with the items and quantity, the total amount, and the delivery day.",
-        "cap": "When an order comes in on WhatsApp, reply with the items and quantity, the total amount, and the delivery day."
+        "vo": "उसकी सबसे अच्छी फ़ोटो लगाइए, स्टेटस पर सबसे पहले दिखाइए, और उसके साथ एक कॉम्बो जोड़िए।",
+        "cap": "Uski sabse achhi photo lagao, status pe sabse pehle dikhao, aur uske saath ek combo jodo."
       },
       {
         "kind": "vs",
         "head": [
-          "Without vs",
-          "With"
+          "Pehle vs",
+          "Ab"
         ],
         "rows": [
           [
-            "Wrong size, wrong day",
-            "Everything agreed"
+            "Bestseller chhupa hua",
+            "Sabse pehle dikhta hai"
           ],
           [
-            "Payment confusion",
-            "Total is clear"
+            "Akela product",
+            "Combo ke saath"
           ]
         ],
-        "vo": "[warm] The customer checks it once, and you both agree before you pack.",
-        "cap": "The customer checks it once, and you both agree before you pack."
+        "vo": "जो पहले से बिक रहा है, उसे आगे रखिए। नए ग्राहक भी वहीं से शुरू करते हैं।",
+        "cap": "Jo pehle se bik raha hai, use aage rakho. Naye customer bhi wahin se shuru karte hain."
       }
     ]
   }
