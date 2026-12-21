@@ -1,0 +1,118 @@
+{
+ "brand": "rr",
+ "voice": "AIA-STFX-F2JT-6HWQ",
+ "speed": 1.05,
+ "audio_dir": "/tmp/rr_audio",
+ "lang": "en",
+ "format": "story",
+ "cards_format": "timeline_cards",
+ "pillar": "space",
+ "sources": [
+  "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+  "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/",
+  "https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "SPACE",
+   "title": "49 years to go just *one light-day*",
+   "vo": "[curious] Forty-nine years of flying, to go just one light-day?",
+   "cap": "*49 years* of flying, to go just *one light-day*?"
+  },
+  {
+   "type": "timeline",
+   "events": [
+    [
+     1977,
+     "Voyager 1 launches from Earth"
+    ],
+    [
+     2012,
+     "First spacecraft in interstellar space"
+    ],
+    [
+     2026,
+     "18 Nov: one light-day from Earth"
+    ]
+   ],
+   "upto": 0,
+   "vo": "Voyager One left Earth in nineteen seventy-seven.",
+   "cap": "Voyager 1 left Earth in *1977*"
+  },
+  {
+   "type": "timeline",
+   "events": [
+    [
+     1977,
+     "Voyager 1 launches from Earth"
+    ],
+    [
+     2012,
+     "First spacecraft in interstellar space"
+    ],
+    [
+     2026,
+     "18 Nov: one light-day from Earth"
+    ]
+   ],
+   "upto": 1,
+   "vo": "In twenty twelve, it became the first spacecraft in interstellar space.",
+   "cap": "In *2012*, it became the first spacecraft in *interstellar space*"
+  },
+  {
+   "type": "timeline",
+   "events": [
+    [
+     1977,
+     "Voyager 1 launches from Earth"
+    ],
+    [
+     2012,
+     "First spacecraft in interstellar space"
+    ],
+    [
+     2026,
+     "18 Nov: one light-day from Earth"
+    ]
+   ],
+   "upto": 2,
+   "vo": "[excited] And last month, it got so far that light itself needs a full day to reach it!",
+   "cap": "Last month, it got so far that *light itself* needs a *full day* to reach it!"
+  },
+  {
+   "type": "fact",
+   "big": "25.9 BILLION KM",
+   "small": "from Earth on 18 November 2026",
+   "vo": "That's about twenty-six billion kilometres away.",
+   "cap": "That's about *26 billion km* away"
+  },
+  {
+   "type": "fact",
+   "big": "24 HOURS",
+   "count": true,
+   "small": "for one signal to get there. Then 24 more to hear back.",
+   "vo": "Say hello today, and a reply would come the day after tomorrow.",
+   "cap": "Say hello today, a reply would come the *day after tomorrow*"
+  },
+  {
+   "type": "fact",
+   "big": "40,000 YEARS",
+   "count": true,
+   "small": "until it passes 1.7 light-years from another star, Gliese 445",
+   "vo": "When will it pass another star? <break time=\"0.4s\"/> In about forty thousand years.",
+   "cap": "When will it pass another star? In about *40,000 years*"
+  },
+  {
+   "type": "source",
+   "text": "NASA news release, 19 Nov 2026. NASA Science, \"Voyager 1: What Is a Light-Day\". EarthSky, 18 Nov 2026.",
+   "vo": "[warm] Send this to the friend who takes two days to reply.",
+   "cap": "Send this to the friend who takes *two days* to reply"
+  },
+  {
+   "type": "end",
+   "vo": "Random... or relevant?",
+   "cap": ""
+  }
+ ]
+}
