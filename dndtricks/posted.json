@@ -786,5 +786,26 @@
    "youtube": "skipped: daily limit reached"
   },
   "note": "Treo dinner set skipped: lifestyle image, plates not visible in cut-out; used 30-day window"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "am",
+  "format": "receipt",
+  "hook": "MRP ₹5,112, MAINE DIYE? (face wash, dinner set, wall paint = ₹1,664)",
+  "slugs": [
+   "the-element-2-salicylic-acid-niacinamide-acne-relief-face-wash-with-tea-tree-ext-mxvj4ihq",
+   "treo-by-milton-opalware-aurelia-lunis-dinner-set-of-6-serving-for-2-microwave-di-mwz2is2m",
+   "walltron-rain-shield-elastomeric-exterior-wall-waterproof-coating-paint-4-litre--mwv18flx"
+  ],
+  "voice": "muskaan",
+  "lang": "en",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b28cd0ee5e3a1422b56749b",
+   "facebook": "6b28cd0f0a2e7b2b42c69555",
+   "youtube": "6b28cd10544619e160688ee8"
+  },
+  "note": "Garnier kit skipped: Myntra image host blocked; used 30-day window"
  }
 ]
