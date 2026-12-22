@@ -847,5 +847,26 @@
    "facebook": "6b2a1e7257f52dcb110722f6",
    "youtube": "6b2a1e72b3b57be55d2697f2"
   }
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "pm",
+  "format": "list",
+  "hook": "KITCHEN UPGRADES UNDER ₹1500 (roti casserole, Milton cookware set, triply saucepan, Borosil tawa)",
+  "slugs": [
+   "amazon-basics-handcrafted-wooden-roti-casserole-1-9l-with-lid-mahogany-finish-ho-mxxm9r73",
+   "milton-pro-cook-kitchen-pride-plus-granito-i-set-of-7-non-stick-cookware-non-ind-mw7ymwul",
+   "crystal-tripro-triply-stainless-steel-saucepan-with-lid-14-cm-induction-bottom-mwchwn4m",
+   "borosil-27-cm-hard-anodized-flat-tawa-aluminium-grade-3003-glossy-exterior-matt--mwd46kfc"
+  ],
+  "voice": "muskaan",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2a7ffcda15476e0188e415",
+   "facebook": "6b2a7ffdcd5d97e09bc21487",
+   "youtube": "skipped: Buffer YouTube daily limit reached"
+  }
  }
 ]
