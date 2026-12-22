@@ -826,5 +826,26 @@
    "youtube": "skipped: daily limit reached"
   },
   "note": "used 60-day window; Freecultr trunks (underwear on model) and scalp comb (transparent, lost in cut-out) skipped; Garnier kit skipped: Myntra image host blocked; Buffer says YouTube max is 1 post/day"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "am",
+  "format": "versus",
+  "hook": "KAUNSA LOGE? Larah vs La Opala 35 pc dinner set, BeastLife vs Bigmuscles 1 kg whey",
+  "slugs": [
+   "larah-by-borosil-35-pieces-blue-eve-opalware-dinner-set-for-family-of-6-microwav-mvz5rw05",
+   "novo-by-la-opala-opalware-dinner-set-35-pieces-for-family-of-6-blue-florets-micr-mw1wh8i8",
+   "beastlife-performance-yeast-whey-blend-34g-protein-5-7g-bcaa-1kg-chocolate-muscl-mvwbwc8z",
+   "bigmuscles-nutrition-premium-gold-whey-1kg-rich-chocolate-informed-choice-uk-cer-mvuwgiks"
+  ],
+  "voice": "neha",
+  "lang": "hi",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2a1e71b73269c5662b5cc5",
+   "facebook": "6b2a1e7257f52dcb110722f6",
+   "youtube": "6b2a1e72b3b57be55d2697f2"
+  }
  }
 ]
