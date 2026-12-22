@@ -1,0 +1,14 @@
+{
+ "brand": "rr", "voice": "AIA-R4HQ-HV3J-XPQP", "speed": 1.05, "audio_dir": "/tmp/rr_audio",
+ "lang": "hi", "format": "story", "cards_format": "compare_cards", "pillar": "space",
+ "sources": ["https://chandra.cfa.harvard.edu/photo/2026/doubleagn/", "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"],
+ "scenes": [
+  {"type": "title", "kicker": "SPACE", "title": "Itne paas do *black holes*: naya record", "vo": "[curious] अंतरिक्ष में दो विशाल ब्लैक होल, इतने पास कि रिकॉर्ड टूट गया।", "cap": "Do *black holes*, itne paas ki *record* toot gaya"},
+  {"type": "fact", "big": "570", "count": true, "small": "light-years ka faasla. Shuruaati universe ka sabse paas wala pakka joda", "vo": "दोनों के बीच बस पाँच सौ सत्तर लाइट-ईयर।", "cap": "Beech mein bas *570 light-years*"},
+  {"type": "fact", "big": "11.8 ARAB", "small": "light-years door. Tab universe sirf 2 arab saal ka tha", "vo": "और ये हमसे ग्यारह दशमलव आठ अरब लाइट-ईयर दूर हैं।", "cap": "Humse *11.8 arab* light-years door"},
+  {"type": "fact", "big": "3 = 2", "small": "Chandra ko 3 X-ray chamak dikhi, par black hole sirf 2. Beech ki galaxy ne ek ki roshni do baar dikhayi", "vo": "[excited] टेलीस्कोप को तीन चमक दिखीं, पर ब्लैक होल सिर्फ़ दो! बीच की गैलेक्सी ने एक की रोशनी दो बार दिखा दी।", "cap": "*3* chamak, par black hole sirf *2*!"},
+  {"type": "compare", "items": [["Universe ki umar (tab)", 2, "arab saal"], ["Ek hone mein lag sakte", 2, "arab saal"]], "vo": "इन्हें एक होने में लग सकते हैं करीब दो अरब साल, उतने, जितनी तब पूरे यूनिवर्स की उम्र थी।", "cap": "Ek hone mein *~2 arab saal*, jitni tab universe ki umar thi"},
+  {"type": "source", "text": "NASA Chandra X-ray Center (9 Dec 2026) & ScienceDaily (13 Dec 2026): MG B2016+112, two supermassive black holes about 570 light-years apart.", "vo": "[warm] ये उस दोस्त को भेजो जो कहता है, स्पेस में सब बहुत दूर-दूर है।", "cap": "Ye us *dost* ko bhejo jo kehta hai space mein sab door-door hai"},
+  {"type": "end", "vo": "रैंडम... या रेलेवेंट?", "cap": ""}
+ ]
+}
