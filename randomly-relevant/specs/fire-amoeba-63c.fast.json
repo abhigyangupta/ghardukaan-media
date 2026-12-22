@@ -1,0 +1,107 @@
+{
+ "brand": "rr",
+ "voice": "AIA-STFX-F2JT-6HWQ",
+ "speed": 1.05,
+ "lang": "en",
+ "format": "vs",
+ "pillar": "science",
+ "sources": [
+  "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+ ],
+ "credit": "Source: Cell (Syracuse University), via ScienceDaily, Dec 2026",
+ "beats": [
+  {
+   "vo": "[curious] Could anything live in sixty-three degree water?",
+   "cap": "Could anything live in *63°C* water?",
+   "hero": "63°C WATER?",
+   "bg": {
+    "kinetic": "HOT"
+   }
+  },
+  {
+   "vo": "This amoeba does.",
+   "cap": "This *amoeba* does.",
+   "bg": {
+    "kinetic": "AMOEBA"
+   }
+  },
+  {
+   "vo": "Meet the fire amoeba.",
+   "cap": "Meet the *fire amoeba*",
+   "hero": "FIRE AMOEBA",
+   "bg": {
+    "kinetic": "FIRE"
+   }
+  },
+  {
+   "vo": "Found in volcanic hot streams in California.",
+   "cap": "Found in *volcanic* hot streams in California",
+   "bg": {
+    "kinetic": "VOLCANO"
+   }
+  },
+  {
+   "vo": "For decades, sixty degrees was the limit for complex life.",
+   "cap": "For decades, *60°C* was the limit for complex life",
+   "hero": "OLD LIMIT: 60°C",
+   "bg": {
+    "kinetic": "LIMIT"
+   }
+  },
+  {
+   "vo": "That's animals, plants, fungi, and amoebas too.",
+   "cap": "Animals, plants, *fungi*, and amoebas too",
+   "bg": {
+    "kinetic": "LIFE"
+   }
+  },
+  {
+   "vo": "[excited] <break time=\"0.4s\"/> This one eats and divides at sixty-three!",
+   "cap": "This one eats and *divides* at *63°C!*",
+   "hero": "NEW: 63°C",
+   "flash": true,
+   "bg": {
+    "kinetic": "RECORD"
+   }
+  },
+  {
+   "vo": "And survives seventy, by growing a protective outer layer.",
+   "cap": "And survives *70°C* with a *protective layer*",
+   "hero": "70°C",
+   "bg": {
+    "kinetic": "SHIELD"
+   }
+  },
+  {
+   "vo": "Its secret? Extra genes that repair D N A and protect proteins.",
+   "cap": "Its secret? Extra genes that *repair DNA*",
+   "bg": {
+    "kinetic": "GENES"
+   }
+  },
+  {
+   "vo": "Still, the overall champ is a simple microbe at one hundred twenty-two degrees.",
+   "cap": "Overall champ: a simple microbe at *122°C*",
+   "hero": "122°C",
+   "shake": true,
+   "bg": {
+    "kinetic": "CHAMP"
+   }
+  },
+  {
+   "vo": "[warm] Send this to the friend whose shower is never hot enough.",
+   "cap": "Send this to the friend whose *shower* is never hot enough",
+   "bg": {
+    "kinetic": "SEND"
+   }
+  },
+  {
+   "vo": "Random... or relevant?",
+   "cap": "",
+   "hero": "RANDOM… OR RELEVANT?",
+   "bg": {
+    "kinetic": "HOT"
+   }
+  }
+ ]
+}
