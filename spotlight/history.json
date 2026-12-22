@@ -10,5 +10,11 @@
   "format": "customer_view",
   "seller": "glowkraftbysaumya",
   "id": "sp-customer_view-glowkraftbysaumya"
+ },
+ {
+  "date": "2026-12-22",
+  "format": "fastcut",
+  "seller": null,
+  "id": "order-confirm-message-en"
  }
 ]
