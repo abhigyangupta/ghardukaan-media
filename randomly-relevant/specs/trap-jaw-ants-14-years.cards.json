@@ -1,0 +1,15 @@
+{
+ "brand": "rr", "voice": "AIA-R4HQ-HV3J-XPQP", "speed": 1.05, "audio_dir": "/tmp/rr_audio",
+ "lang": "hinglish", "format": "quiz", "cards_format": "quiz_cards", "pillar": "india",
+ "sources": ["https://clarityupsc.com/news/article/two-new-species-of-trap-jaw-ants-described-from-mizoram-and-sikkim-4998", "https://vajiramandravi.com/current-affairs/new-species-of-trap-jaw-ants/", "https://www.gktoday.in/researchers-identify-two-new-trap-jaw-ant-species-in-india/"],
+ "scenes": [
+  {"type": "title", "kicker": "INDIA · NATURE", "title": "Nayi chintiyan, jabde *trap* jaise", "vo": "[curious] भारत में मिलीं दो नई चींटियाँ, जिनके जबड़े जाल की तरह बंद होते हैं।", "cap": "India mein mili do nayi chintiyan, jabde *trap* jaise"},
+  {"type": "fact", "big": "SNAP!", "small": "Jabde khule lock rehte hain. Kuch chhua, to tez vaar.", "vo": "जबड़े खुले लॉक रहते हैं, और कुछ छूते ही, झटके से बंद!", "cap": "Jabde *khule lock*, chhoote hi *SNAP!*"},
+  {"type": "quiz", "q": "Sikkim wali chinti 2012 mein mili. Naya naam kab mila?", "options": ["2013", "2018", "2026"], "vo": "सिक्किम वाली चींटी, दो हज़ार बारह में मिली थी। अंदाज़ा लगाओ, उसे नाम कब मिला? <break time=\"1.2s\"/>", "cap": "*2012* mein mili. Naam *kab* mila?"},
+  {"type": "reveal", "q": "Sikkim wali chinti 2012 mein mili. Naya naam kab mila?", "options": ["2013", "2018", "2026"], "answer": 2, "note": "European Journal of Taxonomy, 23 Nov 2026: Anochetus edentulus", "vo": "[excited] <break time=\"0.4s\"/> दो हज़ार छब्बीस में! पूरे चौदह साल बाद।", "cap": "*2026* mein! Poore *14 saal* baad"},
+  {"type": "timeline", "events": [[2012, "Rorathang, Sikkim: pehli chinti mili"], [2025, "Tanhril, Mizoram: sadi lakdi mein doosri"], [2026, "Dono ko naya naam"]], "upto": 2, "vo": "मिज़ोरम वाली दूसरी चींटी, दो हज़ार पच्चीस में, एक सड़ी लकड़ी के अंदर मिली।", "cap": "Doosri: *Mizoram*, 2025, sadi lakdi ke andar"},
+  {"type": "fact", "big": "875", "count": true, "small": "India mein ab itni ant species darj (pehle 872)", "vo": "और भारत में चींटियों की प्रजातियाँ, अब आठ सौ पचहत्तर!", "cap": "India mein ant species ab *875*"},
+  {"type": "source", "text": "European Journal of Taxonomy (23 Nov 2026), via GKToday, Vajiram & Ravi, ClarityUPSC (Dec 2026): Anochetus mizoramensis and Anochetus edentulus.", "vo": "[warm] ये उस दोस्त को भेजो, जो चींटी से भी डरता है!", "cap": "Us *dost* ko bhejo jo chinti se bhi darta hai"},
+  {"type": "end", "vo": "रैंडम... या रेलेवेंट?", "cap": ""}
+ ]
+}
