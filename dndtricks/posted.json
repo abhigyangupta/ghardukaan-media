@@ -889,5 +889,25 @@
    "facebook": "6b2b700be4cc67a486f237e0",
    "youtube": "6b2b700ce4cc67a486f237e7"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "pm",
+  "format": "guess",
+  "hook": "QUIZ TIME: Christmas deals ka daam guess karo (BeastLife protein, kids pottery wheel, RC stunt car)",
+  "slugs": [
+   "beastlife-performance-yeast-protein-powder-with-creatine-monohydrate-2-5-kg-50g--mxysv78c",
+   "toy-imagine-kids-pottery-wheel-kit-diy-battery-operated-pottery-making-painting--mxyrsq11",
+   "frendo-remote-control-drift-stunt-car-4wd-360-rotating-dualsided-climbing-high-s-mxyjrc02"
+  ],
+  "voice": "muskaan",
+  "lang": "hi",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2bd15e05e4ac1175056d9f",
+   "facebook": "6b2bd15fff3a78fdea5028b8",
+   "youtube": "skipped: Buffer YouTube daily limit (1) reached"
+  }
  }
 ]
