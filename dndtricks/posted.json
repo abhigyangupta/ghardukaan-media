@@ -868,5 +868,26 @@
    "facebook": "6b2a7ffdcd5d97e09bc21487",
    "youtube": "skipped: Buffer YouTube daily limit reached"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "am",
+  "format": "budget",
+  "hook": "₹1499 CHALLENGE: cart bharega? (quilt cover, heel protector, kiddie floats, baby shampoo = ₹1,466)",
+  "slugs": [
+   "homedy-quilt-cover-double-bed-with-zipper-blanket-cover-rajai-cover-comforter-co-mwxpk75l",
+   "tricster-heel-protector-for-men-women-heel-cushion-with-padded-support-adjustabl-mxytefen",
+   "intex-kiddie-floats-mxzm4c1g",
+   "boroplus-frommaa-gentle-baby-shampoo-200-ml-with-mamra-almonds-kashmiri-kesar-an-mx0ksu8z"
+  ],
+  "voice": "raunak",
+  "lang": "en",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2b700be4cc67a486f237df",
+   "facebook": "6b2b700be4cc67a486f237e0",
+   "youtube": "6b2b700ce4cc67a486f237e7"
+  }
  }
 ]
