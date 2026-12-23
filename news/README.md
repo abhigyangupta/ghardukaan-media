@@ -32,3 +32,15 @@ anchor and acted out by our own cartoon cast (cat, dog, monkey). Started 23 Dec 
   then `python3 engine.py episodes/<date>.py render /tmp/news.mp4`.
 - Needs: `pip install --break-system-packages cairocffi numpy opencv-python-headless`; fonts Anton
   and Poppins (check `fc-list`; Anton is in randomly-relevant/pipeline/fonts).
+
+# Randomly Relevant Masti (funny reel, 12:30 PM)
+
+Same cast, engine and voice, but made-up comedy: three silly everyday moments (#3, #2, #1) told by
+the serious anchor, ~30 s. Files: `funny/<date>.py`, `voice/funny-<date>/`, `out/<date>-funny.mp4`.
+- `LABEL='MASTI'`, `DATE=''`, `SRC=[]`: it must never look like the real news reel. No "NEWS" label,
+  no sources, no real places' incidents, companies or people; nothing a viewer could take as true news.
+- Every gag: set-up, surprise, deadpan punchline (e.g. "Aatmavishwas 100, taiyaari zero").
+  Everyday Indian home, street, school, office or shaadi life. Physical comedy with clear motion.
+- Kind humour only: nobody hurt for real, no jokes on religion, caste, region, gender, looks, bodies,
+  poverty or politics; no copied jokes, memes or film lines.
+- End line asks to send it to "aisa ek dost". Never repeat a gag from an older funny episode.

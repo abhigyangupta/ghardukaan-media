@@ -24,13 +24,13 @@ def desk(g,t,t0,title):
   for i,l in enumerate(title): g.tx(l,540,410+i*150,130 if i else 110,YE if i else WH,ow=26,maxw=960)
 def hud(g,t):
   c=g.c
-  g.rr(50,130,470,92,16,RED,0); g.tx('RANDOMLY RELEVANT',285,196,56,WH,maxw=420); g.rr(535,130,170,92,16,WH,0); g.tx('NEWS',620,196,56,BK)
+  g.rr(50,130,470,92,16,RED,0); g.tx('RANDOMLY RELEVANT',285,196,56,WH,maxw=420); g.rr(535,130,170,92,16,WH,0); g.tx(getattr(EP,'LABEL','NEWS'),620,196,56,BK,maxw=146)
   for a,b,s in EP.SRC:
     if a<=t<b: c.select_font_face('Poppins',0,1); c.set_font_size(30); w=c.text_extents(s)[4]; g.rr(50,236,w+36,50,12,(0,0,0,.62),0); g.tx(s,68,271,30,WH,'l','Poppins',True)
   nn=[q for q in EP.NUM if q[0]<=t<q[1]]
   if nn: 
     n=nn[0]; k=back(t,n[0],n[0]+.3); c.save(); c.translate(960,190); c.scale(max(k,.01),max(k,.01)); g.el(0,0,76,76,YE,9); g.tx(f'#{n[2]}',0,30,82,BK); c.restore()
-  else: g.rr(745,130,285,92,16,YE,0); g.tx(EP.DATE,887,193,50,BK)
+  elif EP.DATE: g.rr(745,130,285,92,16,YE,0); g.tx(EP.DATE,887,193,50,BK)
   a,b,s=[q for q in EP.CAP if q[0]<=t<q[1]][0]; k=out(t,a,a+.16) if a else 1
   g.rc(0,1370,W,170,WH); g.rc(0,1370,18,170,RED); c.save(); c.rectangle(0,1370,W,170); c.clip(); g.tx(s,540,1494+(1-k)*60,112,RED if s[:6]=='NUMBER' else BK,maxw=960); c.restore()
   g.rc(0,1540,W,380,hx('0F1B3B')); g.rc(0,1540,W,66,hx('16264F')); x=40-t*120
