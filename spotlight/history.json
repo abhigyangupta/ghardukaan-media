@@ -16,5 +16,11 @@
   "format": "fastcut",
   "seller": null,
   "id": "order-confirm-message-en"
+ },
+ {
+  "date": "2026-12-23",
+  "format": "before_after",
+  "seller": "khiyansh-collection",
+  "id": "sp-before_after-khiyansh-collection"
  }
 ]
