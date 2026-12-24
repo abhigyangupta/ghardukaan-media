@@ -563,5 +563,15 @@
    "status": "scheduled"
   },
   "slot": "pm"
+ },
+ {
+  "id": "sp-free_setup-pankhuri-creations",
+  "date": "2026-12-24",
+  "posts": {
+   "instagram": "6b2d0ca62880381f1955ab12",
+   "facebook": "6b2d0ca619ced2050ab30968",
+   "youtube": "6b2d0ca6fbf01ead730f91c2"
+  },
+  "slot": "pm"
  }
 ]
