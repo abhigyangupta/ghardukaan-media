@@ -1,0 +1,100 @@
+{
+ "seller": {
+  "name": "Pankhuri Creations",
+  "slug": "pankhuri-creations",
+  "city": "Ghaziabad, Uttar Pradesh",
+  "logo": "seller-photos/pankhuri-creations/pankhuri-creations--logo.jpg",
+  "banner": "seller-photos/pankhuri-creations/pankhuri-creations--banner.jpg",
+  "navy": [
+   122,
+   86,
+   30
+  ],
+  "gold": [
+   220,
+   190,
+   120
+  ]
+ },
+ "audio_dir": "spotlight/examples/su_vo",
+ "pill": "gd",
+ "feature_line": "Example shop: Pankhuri Creations, Ghaziabad · real GharDukaan shop",
+ "scenes": [
+  {
+   "type": "phone",
+   "screen": "sendphotos",
+   "bg": "gd",
+   "tag": "STEP 1",
+   "photos": [
+    "seller-photos/pankhuri-creations/pankhuri-creations--pearl-platter-1.jpg",
+    "seller-photos/pankhuri-creations/pankhuri-creations--pearl-platter-2.jpg",
+    "seller-photos/pankhuri-creations/pankhuri-creations--standee-ring-platter.jpg",
+    "seller-photos/pankhuri-creations/pankhuri-creations--pearl-platter-3.jpg"
+   ],
+   "lines": [
+    "Pearl Ring Platter - ₹2,600",
+    "Standee Ring Platter - ₹2,600"
+   ],
+   "cap": "Online dukaan banani hai? Bas *photos, naam aur daam* WhatsApp karo",
+   "vo": "[curious] ऑनलाइन दुकान बनानी है? बस प्रोडक्ट की फ़ोटो, नाम और दाम, व्हाट्सऐप करो।"
+  },
+  {
+   "type": "phone",
+   "screen": "build",
+   "bg": "gd",
+   "tag": "STEP 2",
+   "prods": [
+    [
+     "seller-photos/pankhuri-creations/pankhuri-creations--pearl-platter-1.jpg",
+     "Pearl Ring Platter, Personalised",
+     "₹2,600",
+     null
+    ],
+    [
+     "seller-photos/pankhuri-creations/pankhuri-creations--standee-ring-platter.jpg",
+     "Standee Ring Platter with Pressed Flowers, Personalised",
+     "₹2,600",
+     null
+    ]
+   ],
+   "cap": "GharDukaan team aapki *poori dukaan* bana deti hai. *Free* mein",
+   "vo": "घरदुकान टीम आपकी पूरी दुकान बना देती है। फ़्री में।"
+  },
+  {
+   "type": "phone",
+   "screen": "claim",
+   "bg": "gd",
+   "tag": "STEP 3",
+   "cap": "Claim link kholo, *Google* se sign in, UPI check, terms accept. *No password, no OTP*",
+   "vo": "फिर क्लेम लिंक खोलो, गूगल से साइन इन करो, यू पी आई चेक करो, और टर्म्स मानो। न पासवर्ड, न ओ टी पी।"
+  },
+  {
+   "type": "phone",
+   "screen": "live",
+   "bg": "gd",
+   "prods": [
+    [
+     "seller-photos/pankhuri-creations/pankhuri-creations--pearl-platter-1.jpg",
+     "Pearl Ring Platter, Personalised",
+     "₹2,600",
+     null
+    ],
+    [
+     "seller-photos/pankhuri-creations/pankhuri-creations--standee-ring-platter.jpg",
+     "Standee Ring Platter with Pressed Flowers, Personalised",
+     "₹2,600",
+     null
+    ]
+   ],
+   "cap": "Review ke baad, aapki dukaan *live!*",
+   "vo": "[happy] रिव्यू के बाद, आपकी दुकान लाइव!"
+  },
+  {
+   "type": "end",
+   "cap": "Free setup: abhi photos bhejo *78926 10562*",
+   "vo": "[warm] फ़्री सेटअप के लिए, अभी फ़ोटो भेजो। घरदुकान डॉट शॉप।"
+  }
+ ],
+ "voice": "AIA-93NF-GQ4P-2MWM",
+ "speed": 1.05
+}
