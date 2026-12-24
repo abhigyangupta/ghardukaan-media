@@ -909,5 +909,26 @@
    "facebook": "6b2bd15fff3a78fdea5028b8",
    "youtube": "skipped: Buffer YouTube daily limit (1) reached"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "am",
+  "format": "receipt",
+  "hook": "MRP ₹4,296, MAINE DIYE? (Cello containers, winter cap & scarf, kids pyjamas, chia seeds = ₹1,116)",
+  "slugs": [
+   "cello-modulock-pet-storage-container-for-kitchen-set-of-6-pcs-black-1000ml-x-2-6-mx19ud7b",
+   "yamuna-mart-2-in-1-winter-cap-with-scarf-set-woolen-beanie-with-attached-neck-wr-mx0itygt",
+   "kids-girls-cotton-pyjama-pants-pack-of-5-assorted-prints-0-3-months-newborn-to-4-mxnf4o6h",
+   "plant-storey-chia-seeds-500gm-seeds-for-eating-premium-chia-seed-seeeds-for-weig-mxoss8am"
+  ],
+  "voice": "neha",
+  "lang": "en",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2cc197cf4001168b5da4b8",
+   "facebook": "6b2cc19819ced2050a9a4e7e",
+   "youtube": "6b2cc198a67e7d5caa772744"
+  }
  }
 ]
