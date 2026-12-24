@@ -930,5 +930,23 @@
    "facebook": "6b2cc19819ced2050a9a4e7e",
    "youtube": "6b2cc198a67e7d5caa772744"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "pm",
+  "format": "spotlight",
+  "hook": "1 KG DRY FRUITS UNDER ₹500? (Nature Purify Mixed Nuts 1 kg ₹460)",
+  "slugs": [
+   "nature-purify-mixed-nuts-1kg-almond-cashew-nuts-green-raisins-apricots-black-rai-mwxtk01z"
+  ],
+  "voice": "raunak",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2d230cf3f624c49fe53fa1",
+   "facebook": "6b2d230c3c91e9ee39a7ece1",
+   "youtube": "skipped: daily YouTube limit reached"
+  }
  }
 ]
