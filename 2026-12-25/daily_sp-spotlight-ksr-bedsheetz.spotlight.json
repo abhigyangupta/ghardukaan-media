@@ -1,0 +1,83 @@
+{
+ "seller": {
+  "name": "KSR Bedsheetz",
+  "slug": "ksr-bedsheetz",
+  "city": "Jaipur, Rajasthan",
+  "logo": "seller-photos/ksr-bedsheetz/ksr-bedsheetz--logo.jpg",
+  "banner": "seller-photos/ksr-bedsheetz/ksr-bedsheetz--banner.jpg",
+  "navy": [
+   28,
+   48,
+   92
+  ],
+  "gold": [
+   228,
+   172,
+   40
+  ]
+ },
+ "audio_dir": "spotlight/voices/2026-12-25",
+ "scenes": [
+  {
+   "type": "hook",
+   "cap": "*₹650* mein Jaipur ki *block-print* bedsheet? Dekho kaise bikti hai",
+   "vo": "[curious] छह सौ पचास में जयपुर की ब्लॉक प्रिंट बेडशीट? देखो कैसे बिकती है।"
+  },
+  {
+   "type": "product",
+   "img": "seller-photos/ksr-bedsheetz/ksr-bedsheetz--block-print-bedsheet-set.jpg",
+   "price": "₹650",
+   "cap": "*King size* bedsheet, 2 pillow covers ke saath, *₹650*",
+   "vo": "किंग साइज़ बेडशीट, दो पिलो कवर के साथ... छह सौ पचास रुपये।"
+  },
+  {
+   "type": "product",
+   "img": "seller-photos/ksr-bedsheetz/ksr-bedsheetz--quilted-bedcover-set.jpg",
+   "price": "₹650",
+   "cap": "*Quilted bed cover* + pillow cover, ye bhi *₹650*",
+   "vo": "क्विल्टेड बेड कवर, पिलो कवर के साथ... ये भी छह सौ पचास।"
+  },
+  {
+   "type": "storefront",
+   "products": [
+    [
+     "seller-photos/ksr-bedsheetz/ksr-bedsheetz--block-print-bedsheet-set.jpg",
+     "Block-Print King Size Bedsheet with 2 Pillow Covers",
+     "₹650"
+    ],
+    [
+     "seller-photos/ksr-bedsheetz/ksr-bedsheetz--quilted-bedcover-set.jpg",
+     "Quilted Block-Print Bed Cover with Pillow Cover",
+     "₹650"
+    ]
+   ],
+   "cap": "Sab kuch *ek link* pe. Customer kholta hai, pasand karta hai...",
+   "vo": "सब कुछ एक लिंक पर। ग्राहक खोलता है, पसंद करता है..."
+  },
+  {
+   "type": "whatsapp",
+   "order": "Block-Print King Size Bedsheet",
+   "price": "₹650",
+   "cap": "...aur order aata hai seedha *WhatsApp* pe",
+   "vo": "और ऑर्डर आता है सीधा व्हाट्सऐप पर।"
+  },
+  {
+   "type": "upi",
+   "price": "₹650",
+   "cap": "Paisa seedha inke *UPI* mein",
+   "vo": "पैसा सीधा इनके यू पी आई में।"
+  },
+  {
+   "type": "zero",
+   "cap": "Beech mein commission? *Zero*",
+   "vo": "[excited] बीच में कमीशन? <break time=\"0.3s\"/> ज़ीरो।"
+  },
+  {
+   "type": "end",
+   "cap": "Aapki dukaan bhi online: *ghardukaan.shop*",
+   "vo": "[warm] आपकी दुकान भी ऑनलाइन हो सकती है। घरदुकान डॉट शॉप।"
+  }
+ ],
+ "voice": "AIA-93NF-GQ4P-2MWM",
+ "speed": 1.05
+}
