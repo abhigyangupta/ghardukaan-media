@@ -969,5 +969,26 @@
    "facebook": "6b2e13191190b2fe847b57b0",
    "youtube": "6b2e131a1444d0e1aa2f5b61"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "pm",
+  "format": "list",
+  "hook": "4 STEALS UNDER ₹250 (choco flakes, Park Avenue soaps, Santoor shower gel, Jivo mustard oil)",
+  "slugs": [
+   "kwality-choco-flakes-1-2-kg-crispy-wholesome-cereal-made-with-whole-wheat-zero-m-mwp80adc",
+   "park-avenue-premium-men-s-soaps-for-bath-good-morning-125g-pack-of-4-enriched-wi-mvw4hk5k",
+   "santoor-moisturizing-shower-gel-with-natural-sandalwood-gardenia-extracts-for-me-mwg97y2z",
+   "jivo-cold-pressed-kachi-ghani-mustard-cooking-oil-mw0jm0x2"
+  ],
+  "voice": "neha",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2e747d73b72b98a4b0bec7",
+   "facebook": "6b2e747db153ef714d2e3865",
+   "youtube": "skipped: daily limit reached (Buffer says max 1/day)"
+  }
  }
 ]
