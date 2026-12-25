@@ -948,5 +948,26 @@
    "facebook": "6b2d230c3c91e9ee39a7ece1",
    "youtube": "skipped: daily YouTube limit reached"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "am",
+  "format": "versus",
+  "hook": "KAUNSA LOGE? Ferrero Rocher vs Haldiram's Christmas gift, Parachute Coco vs Deep Nourish body lotion",
+  "slugs": [
+   "ferrero-rocher-golden-diya-chocolate-gift-pack-mwans72n",
+   "haldiram-s-four-in-one-450g-savour-the-variety-of-indian-sweets-contains-dodha-b-mvz00mw6",
+   "parachute-advansed-coco-nourish-body-lotion-with-pure-coconut-milk-600ml-10-laye-mw4qeedt",
+   "parachute-advansed-deep-nourish-body-lotion-for-women-men-dry-skin-400ml-pure-co-mvw2bwx0"
+  ],
+  "voice": "muskaan",
+  "lang": "hi",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2e1319b153ef714d0ea136",
+   "facebook": "6b2e13191190b2fe847b57b0",
+   "youtube": "6b2e131a1444d0e1aa2f5b61"
+  }
  }
 ]
