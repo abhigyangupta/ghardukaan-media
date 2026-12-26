@@ -1011,5 +1011,25 @@
    "facebook": "6b2f64a91190b2fe84e94f0f",
    "youtube": "6b2f64aa2b0a871074242ffa"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "pm",
+  "format": "guess",
+  "hook": "QUIZ TIME: guess these deal prices (Angle Gold A2 ghee, Stuffcool power bank, Parachute protein shampoo)",
+  "slugs": [
+   "angle-gold-a2-desi-buffalo-ghee-1000ml-bilona-churned-a2-protein-rich-mx1d513l",
+   "stuffcool-major-ultra-65w-pd-super-fast-usb-charging-20000mah-laptop-powerbank-s-mvyyx39d",
+   "parachute-advansed-protein-shampoo-with-coconut-milk-rosemary-up-to-96-hair-fall-mwzwpks7"
+  ],
+  "voice": "neha",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2fc6422b0a87107446ffad",
+   "facebook": "6b2fc6431190b2fe840c39e6",
+   "youtube": "skipped: YouTube daily limit reached (1/day)"
+  }
  }
 ]
