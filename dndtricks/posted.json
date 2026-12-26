@@ -990,5 +990,26 @@
    "facebook": "6b2e747db153ef714d2e3865",
    "youtube": "skipped: daily limit reached (Buffer says max 1/day)"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "am",
+  "format": "budget",
+  "hook": "₹999 CHALLENGE: kitna aayega? (Milton lunch box, Happilo dry fruits, Set Wet gel, Maybelline eyeliner = ₹937)",
+  "slugs": [
+   "grab-fast-milton-steel-smart-lunch-box-mx2w3vjz",
+   "happilo-dry-fruit-gifitng-potli-200g-almonds-cashews-raisins-diwali-gift-for-fam-mvzb2fhz",
+   "set-wet-styling-hair-gel-for-men-casually-cool-mvz8qdqh",
+   "maybelline-new-york-colossal-bold-eyeliner-black-3g-mw8uobej"
+  ],
+  "voice": "raunak",
+  "lang": "hi",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b2f64a91190b2fe84e94f0e",
+   "facebook": "6b2f64a91190b2fe84e94f0f",
+   "youtube": "6b2f64aa2b0a871074242ffa"
+  }
  }
 ]
