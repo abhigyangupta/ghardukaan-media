@@ -1031,5 +1031,26 @@
    "facebook": "6b2fc6431190b2fe840c39e6",
    "youtube": "skipped: YouTube daily limit reached (1/day)"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "am",
+  "format": "receipt",
+  "hook": "MRP ₹8,069, MAINE DIYE? (fleece bedsheet, AWG jacket, Vooki stain remover, Dabur toothpaste = ₹2,564)",
+  "slugs": [
+   "homedy-warm-cozy-hot-elastic-fitted-bedsheet-with-2-pillow-covers-for-winter-sof-mwqni5qn",
+   "awg-all-weather-gear-jackets-for-men-at-amazon-in-mxtzih8n",
+   "vooki-ecofriendly-tough-lime-scale-hard-water-stain-remover-spray-and-scrub-clea-mxtx43lb",
+   "dabur-herb-l-activated-charcoal-toothpaste-360g-120g-x3-pack-of-3-whitening-blac-mw0cfwda"
+  ],
+  "voice": "raunak",
+  "lang": "en",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b30b664c0bef71c6918869e",
+   "facebook": "6b30b664eecc05c0d3d9001b",
+   "youtube": "6b30b6653b7750b7ea57a83a"
+  }
  }
 ]
