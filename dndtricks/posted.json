@@ -1052,5 +1052,23 @@
    "facebook": "6b30b664eecc05c0d3d9001b",
    "youtube": "6b30b6653b7750b7ea57a83a"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "pm",
+  "format": "spotlight",
+  "hook": "600ML VASELINE UNDER ₹300? (Vaseline Cocoa Glow Serum in Lotion 600ml ₹298)",
+  "slugs": [
+   "vaseline-cocoa-glow-serum-in-lotion-600-ml-100-pure-cocoa-shea-butter-for-glowin-mw0hcmu9"
+  ],
+  "voice": "muskaan",
+  "lang": "hi",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b31174f099bea9d03091d56",
+   "facebook": "6b311750d030968943876452",
+   "youtube": "6b311750bdeb193644b8d570"
+  }
  }
 ]
