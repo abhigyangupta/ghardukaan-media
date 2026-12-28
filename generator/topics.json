@@ -3372,84 +3372,44 @@
     ]
   },
   {
-    "id": "address-adhoora-skit-en",
-    "format": "skit",
-    "theme": "night",
-    "lang": "en",
-    "yt_title": "Incomplete address = late delivery. Fix it like this",
-    "caption": "Customer sent half an address? 📦\n\n• Ask for the pin code\n• Ask for a landmark\n• Confirm a phone number for delivery\n\nSave this for your next order!",
-    "hashtags": "#GharDukaan #DeliveryTips #HomeBusiness #SmallBusinessIndia #SellerTips #WhatsAppBusiness",
+    "id": "policies-likho-demo",
+    "format": "demo",
+    "theme": "marigold",
+    "lang": "hi",
+    "yt_title": "Dukaan pe delivery aur return policy kaise likhein (app demo)",
+    "caption": "Customer poochta hai: \"Kab aayega? Toota aaya to badloge?\" 🤔 Jawab pehle se dukaan pe likh do!\n\n• Settings mein Legal & Policies kholo\n• Pata, delivery, cancel aur return policy likho\n• Save karo aur Ready for approval dabao\n\nSave karo! Aapki return policy kya hai? Comment karo 👇",
+    "hashtags": "#GharDukaan #AppDemo #ReturnPolicy #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
     "scenes": [
       {
-        "kind": "chat",
+        "kind": "demo",
+        "clip": "t2a_storefront_branding_policies",
+        "from": 26,
         "head": [
-          "Where is",
-          "my order?"
+          "Policy pehle",
+          "se likho"
         ],
-        "who": "Customer",
-        "msgs": [
-          [
-            "c",
-            "Where is my order? It's been 2 days"
-          ],
-          [
-            "s",
-            "Delivery boy couldn't find the house"
-          ],
-          [
-            "c",
-            "But I sent my address!"
-          ]
+        "steps": [
+          "Apna pata",
+          "Delivery policy",
+          "Return policy"
         ],
-        "vo": "The order was ready, but the address was incomplete, so the delivery got stuck and the customer got upset.",
-        "cap": "The order was ready, but the address was incomplete, so the delivery got stuck and the customer got upset."
+        "vo": "अपना पता लिखिए, फिर डिलीवरी, कैंसिल और रिटर्न पॉलिसी पहले से लिख दीजिए।",
+        "cap": "Apna pata likho, phir delivery, cancel aur return policy pehle se likh do."
       },
       {
-        "kind": "list",
+        "kind": "demo",
+        "clip": "t2a_storefront_branding_policies",
+        "from": 31.5,
         "head": [
-          "Before you",
-          "ship"
+          "Save karo,",
+          "approval bhejo"
         ],
-        "items": [
-          [
-            "1",
-            "Ask for the pin code"
-          ],
-          [
-            "2",
-            "Ask for a landmark"
-          ],
-          [
-            "3",
-            "Confirm a phone number"
-          ]
+        "steps": [
+          "Policy save karo",
+          "Ready for approval"
         ],
-        "vo": "Before you ship, ask for the pin code, a nearby landmark, and a phone number for delivery.",
-        "cap": "Before you ship, ask for the pin code, a nearby landmark, and a phone number for delivery."
-      },
-      {
-        "kind": "chat",
-        "head": [
-          "Delivered",
-          "on time"
-        ],
-        "who": "Customer",
-        "msgs": [
-          [
-            "s",
-            "Pin code and landmark please?"
-          ],
-          [
-            "c",
-            "Near the temple, here's my pin code"
-          ],
-          [
-            "c",
-            "Got it today, thank you!"
-          ]
-        ],
-        "vo": "[happy] One quick question before shipping saves a lot of trouble later.",
-        "cap": "One quick question before shipping saves a lot of trouble later."
+        "vo": "[warm] सेव कीजिए और रेडी फ़ॉर अप्रूवल दबाइए। रिव्यू के बाद दुकान लाइव होगी।",
+        "cap": "Save karo aur Ready for approval dabao. Review ke baad dukaan live hogi."
       }
     ]
   },
@@ -3563,6 +3523,193 @@
     ]
   },
   {
+    "id": "help-ticket-demo",
+    "format": "demo",
+    "theme": "teal",
+    "lang": "hi",
+    "yt_title": "App mein madad kaise maangein? Support ticket (app demo)",
+    "caption": "Dukaan mein koi dikkat aa gayi? Pareshaan mat ho 🙂\n\n• More tab se Support Tickets kholo\n• Subject, category aur priority chuno\n• Problem likho, chahein to photo jodo, Submit dabao\n\nTicket aur uska jawab app mein hi dikhta hai. Save karo, kaam aayega!",
+    "hashtags": "#GharDukaan #AppDemo #CustomerSupport #OnlineDukaan #HomeBusiness #SmallBusinessIndia",
+    "scenes": [
+      {
+        "kind": "demo",
+        "clip": "t2c_help_ticket",
+        "from": 0.5,
+        "head": [
+          "Madad chahiye?",
+          "Ticket banao"
+        ],
+        "steps": [
+          "Subject likho",
+          "Category chuno",
+          "Priority chuno"
+        ],
+        "vo": "[curious] दुकान में कोई दिक्कत? टिकट बनाइए, विषय लिखिए, कैटेगरी और प्रायोरिटी चुनिए।",
+        "cap": "Dukaan mein koi dikkat? Ticket banao, subject likho, category aur priority chuno."
+      },
+      {
+        "kind": "demo",
+        "clip": "t2c_help_ticket",
+        "from": 6.5,
+        "head": [
+          "Problem likho,",
+          "submit karo"
+        ],
+        "steps": [
+          "Problem likho",
+          "Photo jodo",
+          "Submit dabao"
+        ],
+        "vo": "समस्या लिखिए, चाहें तो फ़ोटो जोड़िए, और सबमिट दबाइए। टिकट बन गया!",
+        "cap": "Problem likho, chahein to photo jodo, aur Submit dabao. Ticket ban gaya!"
+      }
+    ]
+  },
+  {
+    "id": "address-adhoora-skit-en",
+    "format": "skit",
+    "theme": "night",
+    "lang": "en",
+    "yt_title": "Incomplete address = late delivery. Fix it like this",
+    "caption": "Customer sent half an address? 📦\n\n• Ask for the pin code\n• Ask for a landmark\n• Confirm a phone number for delivery\n\nSave this for your next order!",
+    "hashtags": "#GharDukaan #DeliveryTips #HomeBusiness #SmallBusinessIndia #SellerTips #WhatsAppBusiness",
+    "scenes": [
+      {
+        "kind": "chat",
+        "head": [
+          "Where is",
+          "my order?"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "c",
+            "Where is my order? It's been 2 days"
+          ],
+          [
+            "s",
+            "Delivery boy couldn't find the house"
+          ],
+          [
+            "c",
+            "But I sent my address!"
+          ]
+        ],
+        "vo": "The order was ready, but the address was incomplete, so the delivery got stuck and the customer got upset.",
+        "cap": "The order was ready, but the address was incomplete, so the delivery got stuck and the customer got upset."
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Before you",
+          "ship"
+        ],
+        "items": [
+          [
+            "1",
+            "Ask for the pin code"
+          ],
+          [
+            "2",
+            "Ask for a landmark"
+          ],
+          [
+            "3",
+            "Confirm a phone number"
+          ]
+        ],
+        "vo": "Before you ship, ask for the pin code, a nearby landmark, and a phone number for delivery.",
+        "cap": "Before you ship, ask for the pin code, a nearby landmark, and a phone number for delivery."
+      },
+      {
+        "kind": "chat",
+        "head": [
+          "Delivered",
+          "on time"
+        ],
+        "who": "Customer",
+        "msgs": [
+          [
+            "s",
+            "Pin code and landmark please?"
+          ],
+          [
+            "c",
+            "Near the temple, here's my pin code"
+          ],
+          [
+            "c",
+            "Got it today, thank you!"
+          ]
+        ],
+        "vo": "[happy] One quick question before shipping saves a lot of trouble later.",
+        "cap": "One quick question before shipping saves a lot of trouble later."
+      }
+    ]
+  },
+  {
+    "id": "bestseller-sabse-upar",
+    "format": "tips",
+    "theme": "light",
+    "yt_title": "Sabse zyada bikne wali cheez ko yahan rakho",
+    "caption": "Aapka bestseller kahan dikh raha hai? 👀\n\n• Bestseller ki photo sabse achhi rakho\n• Use status aur bio mein sabse pehle dikhao\n• Uske saath ek combo jodo\n\nSave karo aur apna bestseller comment mein batao!",
+    "hashtags": "#GharDukaan #SellerTips #OnlineDukaan #HomeBusiness #SmallBusinessIndia #WhatsAppStatus",
+    "scenes": [
+      {
+        "kind": "hook",
+        "big": [
+          "Aapka",
+          "BESTSELLER",
+          "kahan hai?"
+        ],
+        "vo": "[excited] आपकी सबसे ज़्यादा बिकने वाली चीज़, क्या ग्राहक को सबसे पहले दिखती है?",
+        "cap": "Aapki sabse zyada bikne wali cheez, kya customer ko sabse pehle dikhti hai?"
+      },
+      {
+        "kind": "list",
+        "head": [
+          "Bestseller ko",
+          "aage rakho"
+        ],
+        "items": [
+          [
+            "1",
+            "Sabse achhi photo"
+          ],
+          [
+            "2",
+            "Status pe sabse pehle"
+          ],
+          [
+            "3",
+            "Saath mein combo"
+          ]
+        ],
+        "vo": "उसकी सबसे अच्छी फ़ोटो लगाइए, स्टेटस पर सबसे पहले दिखाइए, और उसके साथ एक कॉम्बो जोड़िए।",
+        "cap": "Uski sabse achhi photo lagao, status pe sabse pehle dikhao, aur uske saath ek combo jodo."
+      },
+      {
+        "kind": "vs",
+        "head": [
+          "Pehle vs",
+          "Ab"
+        ],
+        "rows": [
+          [
+            "Bestseller chhupa hua",
+            "Sabse pehle dikhta hai"
+          ],
+          [
+            "Akela product",
+            "Combo ke saath"
+          ]
+        ],
+        "vo": "जो पहले से बिक रहा है, उसे आगे रखिए। नए ग्राहक भी वहीं से शुरू करते हैं।",
+        "cap": "Jo pehle se bik raha hai, use aage rakho. Naye customer bhi wahin se shuru karte hain."
+      }
+    ]
+  },
+  {
     "id": "toota-saman-skit",
     "format": "skit",
     "theme": "teal",
@@ -3640,68 +3787,6 @@
         ],
         "vo": "[warm] माफ़ी माँगिए, और नया जार भेजिए। नाराज़ ग्राहक भी पक्का ग्राहक बन सकता है।",
         "cap": "Maafi maangiye, aur naya jar bhejiye. Naraaz customer bhi pakka customer ban sakta hai."
-      }
-    ]
-  },
-  {
-    "id": "bestseller-sabse-upar",
-    "format": "tips",
-    "theme": "light",
-    "yt_title": "Sabse zyada bikne wali cheez ko yahan rakho",
-    "caption": "Aapka bestseller kahan dikh raha hai? 👀\n\n• Bestseller ki photo sabse achhi rakho\n• Use status aur bio mein sabse pehle dikhao\n• Uske saath ek combo jodo\n\nSave karo aur apna bestseller comment mein batao!",
-    "hashtags": "#GharDukaan #SellerTips #OnlineDukaan #HomeBusiness #SmallBusinessIndia #WhatsAppStatus",
-    "scenes": [
-      {
-        "kind": "hook",
-        "big": [
-          "Aapka",
-          "BESTSELLER",
-          "kahan hai?"
-        ],
-        "vo": "[excited] आपकी सबसे ज़्यादा बिकने वाली चीज़, क्या ग्राहक को सबसे पहले दिखती है?",
-        "cap": "Aapki sabse zyada bikne wali cheez, kya customer ko sabse pehle dikhti hai?"
-      },
-      {
-        "kind": "list",
-        "head": [
-          "Bestseller ko",
-          "aage rakho"
-        ],
-        "items": [
-          [
-            "1",
-            "Sabse achhi photo"
-          ],
-          [
-            "2",
-            "Status pe sabse pehle"
-          ],
-          [
-            "3",
-            "Saath mein combo"
-          ]
-        ],
-        "vo": "उसकी सबसे अच्छी फ़ोटो लगाइए, स्टेटस पर सबसे पहले दिखाइए, और उसके साथ एक कॉम्बो जोड़िए।",
-        "cap": "Uski sabse achhi photo lagao, status pe sabse pehle dikhao, aur uske saath ek combo jodo."
-      },
-      {
-        "kind": "vs",
-        "head": [
-          "Pehle vs",
-          "Ab"
-        ],
-        "rows": [
-          [
-            "Bestseller chhupa hua",
-            "Sabse pehle dikhta hai"
-          ],
-          [
-            "Akela product",
-            "Combo ke saath"
-          ]
-        ],
-        "vo": "जो पहले से बिक रहा है, उसे आगे रखिए। नए ग्राहक भी वहीं से शुरू करते हैं।",
-        "cap": "Jo pehle se bik raha hai, use aage rakho. Naye customer bhi wahin se shuru karte hain."
       }
     ]
   }
