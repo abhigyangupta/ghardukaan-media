@@ -1070,5 +1070,26 @@
    "facebook": "6b311750d030968943876452",
    "youtube": "6b311750bdeb193644b8d570"
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "am",
+  "format": "versus",
+  "hook": "KAUNSA LOGE? Wonderchef ceramic vs Bombay Kookware triply kadhai, Titan Zeal 2.0 vs Fire-Boltt Clickk smartwatch",
+  "slugs": [
+   "wonderchef-cera-glide-ceramic-kadhai-with-glass-lid-24cm-non-toxic-chemical-pfoa-mwtg4nfy",
+   "bombay-kookware-stainless-steel-triply-kadai-26-cm-with-lid-2-5-litre-deep-cooki-mwuawvpn",
+   "titan-zeal-2-0-smartwatch-with-1-85-amoled-display-60hz-refresh-rate-infinite-ai-mvxrc2nh",
+   "fire-boltt-clickk-54-1mm-2-12-inch-amoled-display-front-camera-nano-sim-slot-100-mxvgfzqu"
+  ],
+  "voice": "neha",
+  "lang": "en",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b32078e463a1e3678c18735",
+   "facebook": "6b32078f31208f43e1e40506",
+   "youtube": "6b32078fcd21efd262efac7d"
+  }
  }
 ]
