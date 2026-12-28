@@ -1091,5 +1091,26 @@
    "facebook": "6b32078f31208f43e1e40506",
    "youtube": "6b32078fcd21efd262efac7d"
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "pm",
+  "format": "list",
+  "hook": "UNDER ₹900: 4 steals (Frendo RC stunt car, kids pottery wheel kit, TRICSTER heel protectors, The Element face wash)",
+  "slugs": [
+   "frendo-remote-control-drift-stunt-car-4wd-360-rotating-dualsided-climbing-high-s-mxyjrc02",
+   "the-element-2-salicylic-acid-niacinamide-acne-relief-face-wash-with-tea-tree-ext-mxvj4ihq",
+   "tricster-heel-protector-for-men-women-heel-cushion-with-padded-support-adjustabl-mxytefen",
+   "toy-imagine-kids-pottery-wheel-kit-diy-battery-operated-pottery-making-painting--mxyrsq11"
+  ],
+  "voice": "raunak",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b326914686bac97309f0b04",
+   "facebook": "6b3269150089b5da4175e4ef",
+   "youtube": "6b3269160089b5da4175e55d"
+  }
  }
 ]
