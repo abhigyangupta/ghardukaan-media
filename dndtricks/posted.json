@@ -1112,5 +1112,27 @@
    "facebook": "6b3269150089b5da4175e4ef",
    "youtube": "6b3269160089b5da4175e55d"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "am",
+  "format": "budget",
+  "hook": "₹1499 mein kitna saaman? (Treo dinner set, Parker pen, Saffola honey, Signoraware bottles, Lakme eye kit = ₹1,429)",
+  "slugs": [
+   "treo-by-milton-opalware-aurelia-lunis-dinner-set-of-6-serving-for-2-microwave-di-mwz2is2m",
+   "parker-vector-standard-roller-ball-blue-1-count-pack-of-1-9000017248-mw7e7b5c",
+   "saffola-honey-active-pure-honey-mwu62psn",
+   "signoraware-shake-n-shake-bpa-free-plastic-bottle-500mlx2-setof2-black-mwpxserh",
+   "lakme-eyeconic-regime-kit-kajal-0-35g-eyeliner-4-5-ml-mascara-9-ml-pack-of-3-wit-mwxoiqiq"
+  ],
+  "voice": "muskaan",
+  "lang": "hi",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b33594e2e0f5d2fa05ee2fa",
+   "facebook": "6b33594f28d8733306ed8dd2",
+   "youtube": "skipped: YouTube daily limit reached"
+  }
  }
 ]
