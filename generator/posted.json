@@ -613,5 +613,16 @@
    "youtube": "6b3252add281bb90e85bc2e5"
   },
   "slot": "pm"
+ },
+ {
+  "id": "sp-free_setup-pankhuri-creations",
+  "date": "2026-12-29",
+  "posts": {
+   "instagram": "6b33a40108b98c8bb3fba369",
+   "facebook": "6b33a402915474806ac0510f",
+   "youtube": null,
+   "youtube_error": "Buffer: automatic publishing to YouTube not available on the Free plan"
+  },
+  "slot": "pm"
  }
 ]
