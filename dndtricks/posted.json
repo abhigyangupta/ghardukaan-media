@@ -1134,5 +1134,25 @@
    "facebook": "6b33594f28d8733306ed8dd2",
    "youtube": "skipped: YouTube daily limit reached"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "pm",
+  "format": "guess",
+  "hook": "QUIZ TIME: bet you can't guess these prices (Midea inverter AC, Spotzero mop, Dabur Gulabari shower gel)",
+  "slugs": [
+   "midea-5400w-max-cooling-capacity-3-star-1-36-ton-wi-fi-inverter-split-ac-ai-conv-mw1sx6yx",
+   "spotzero-by-milton-2-1-flat-mop-i-wash-and-dry-chamber-i-flexible-head-i-premium-mw8x60bu",
+   "dabur-gulabari-shower-gel-250-ml-99-pure-glycerine-gentle-bodywash-himalayan-ros-mw9lrq5c"
+  ],
+  "voice": "raunak",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b33ba9df825697b2240fab1",
+   "facebook": "6b33ba9d8c7ad6599fc4fa77",
+   "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
+  }
  }
 ]
