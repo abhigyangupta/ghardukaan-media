@@ -1154,5 +1154,26 @@
    "facebook": "6b33ba9d8c7ad6599fc4fa77",
    "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "am",
+  "format": "receipt",
+  "hook": "MRP ₹8,360, MAINE DIYE? (Parachute body lotion, Larah dinner set, Milton tiffin, Philips night lamp = ₹2,394)",
+  "slugs": [
+   "parachute-advansed-honey-soft-body-lotion-with-pure-coconut-milk-honey-10-layer--mwqrbznr",
+   "larah-by-borosil-35-pieces-blue-eve-opalware-dinner-set-for-family-of-6-microwav-mvz5rw05",
+   "milton-wondermeal-small-inner-stainless-steel-tiffin-box-490-ml-sky-blue-2-leak--mw985q6g",
+   "philips-joy-vision-coral-rush-0-5w-led-night-lamp-soft-white-glow-energy-efficie-mwen3ifr"
+  ],
+  "voice": "neha",
+  "lang": "en",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b34aaa3ea7c68aecbfe3561",
+   "facebook": "6b34aaa3816c717eb78262c6",
+   "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
+  }
  }
 ]
