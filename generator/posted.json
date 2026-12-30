@@ -624,5 +624,16 @@
    "youtube_error": "Buffer: automatic publishing to YouTube not available on the Free plan"
   },
   "slot": "pm"
+ },
+ {
+  "id": "sp-spotlight-ksr-bedsheetz",
+  "date": "2026-12-30",
+  "posts": {
+   "instagram": "6b34f5b4efeef029ca06c3e8",
+   "facebook": "6b34f5b52d966fc1e39725aa",
+   "youtube": null,
+   "youtube_error": "Buffer: automatic publishing to YouTube not available on the Free plan"
+  },
+  "slot": "pm"
  }
 ]
