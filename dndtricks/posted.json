@@ -1175,5 +1175,23 @@
    "facebook": "6b34aaa3816c717eb78262c6",
    "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "pm",
+  "format": "spotlight",
+  "hook": "2 KG PROTEIN UNDER ₹2,300? (NUTRABAY Gold Pea Protein 2kg ₹2,299)",
+  "slugs": [
+   "nutrabay-gold-hydrolyzed-pea-protein-powder-2kg-rich-chocolate-cr-me-25g-protein-mw59g4wj"
+  ],
+  "voice": "raunak",
+  "lang": "hi",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b350bd86fcef7f14cfcd5f3",
+   "facebook": "6b350bd92d966fc1e3a18525",
+   "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
+  }
  }
 ]
