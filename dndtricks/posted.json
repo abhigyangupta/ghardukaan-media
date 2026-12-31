@@ -1214,5 +1214,26 @@
    "facebook": "6b35fc0a066df54c82ec7a90",
    "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "pm",
+  "format": "list",
+  "hook": "NEW YEAR PARTY: sab ₹600 se kam (Solimo juice glasses ₹387, Bhuvenika 1kg dry fruits ₹436, Wild Stone grooming kit ₹399, SUGAR POP lip kit ₹599)",
+  "slugs": [
+   "sugar-pop-4-in-1-mini-matte-lipcolour-kit-vitamin-e-smudgeproof-long-lasting-wea-mwubzh78",
+   "solimo-juice-glass-set-set-of-6-245ml-each-mw52fqo7",
+   "wild-stone-7-essentials-grooming-kit-with-ultra-sensual-after-shave-lotion-50ml--mwtlzpks",
+   "bhuvenika-premium-mix-dry-fruits-1000gm-mixed-almonds-cashews-pistachios-raisins-mwf0suaa"
+  ],
+  "voice": "muskaan",
+  "lang": "hi",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b3609b1bb0f54f22dbd8ea7",
+   "facebook": "6b3609b11ce30ac4b759b5f6",
+   "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
+  }
  }
 ]
