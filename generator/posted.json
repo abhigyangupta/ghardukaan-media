@@ -635,5 +635,16 @@
    "youtube_error": "Buffer: automatic publishing to YouTube not available on the Free plan"
   },
   "slot": "pm"
+ },
+ {
+  "id": "sp-customer_view-glowkraftbysaumya",
+  "date": "2026-12-31",
+  "posts": {
+   "instagram": "6b36473f1ce30ac4b7739419",
+   "facebook": "6b36473f6fcef7f14c841c67",
+   "youtube": null,
+   "youtube_error": "Buffer: automatic publishing to YouTube not available on the Free plan"
+  },
+  "slot": "pm"
  }
 ]
