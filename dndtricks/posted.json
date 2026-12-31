@@ -1193,5 +1193,26 @@
    "facebook": "6b350bd92d966fc1e3a18525",
    "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "am",
+  "format": "versus",
+  "hook": "KAUNSA LOGE? Vaseline Cloud Soft vs Corlin massage cream, Bigmuscles whey vs Nitra isolate",
+  "slugs": [
+   "vaseline-cloud-soft-light-moisturiser-300-ml-for-plump-soft-skin-with-ceramides--mwgqapmb",
+   "corlin-fair-glow-mix-fruit-skin-massage-cream-with-almond-olive-oil-800g-for-men-mw7wyfms",
+   "bigmuscles-nutrition-whey-protein-with-fibre-rich-chocolate-1kg-24g-protein-10g--mwauio46",
+   "bigmuscles-nutrition-nitra-isolate-1kg-rich-chocolate-32g-protein-10g-eaa-whey-p-mw996ng1"
+  ],
+  "voice": "neha",
+  "lang": "en",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b35fc090ddb17bb3e473c15",
+   "facebook": "6b35fc0a066df54c82ec7a90",
+   "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
+  }
  }
 ]
