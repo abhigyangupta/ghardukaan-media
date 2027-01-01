@@ -1256,5 +1256,21 @@
    "facebook": "6b374d784ded4d9c91ce0f21",
    "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "pm",
+  "format": "asli-nakli",
+  "hook": "Discount asli ya nakli?",
+  "slugs": [],
+  "voice": "platform:5282",
+  "lang": "hi",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b378a2e4ded4d9c91e5aea6",
+   "facebook": "6b378a2e7dc5efb2732d1aed",
+   "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now"
+  }
  }
 ]
