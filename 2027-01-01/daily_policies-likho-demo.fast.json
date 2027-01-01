@@ -1,0 +1,231 @@
+{
+ "brand": "gd",
+ "voice": "AIA-93NF-GQ4P-2MWM",
+ "speed": 1.05,
+ "beats": [
+  {
+   "vo": "[curious] कब आएगा? टूटा आया तो?",
+   "cap": "*Kab aayega?* Toota aaya to?",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 27.5,
+    "box": [
+     [
+      540,
+      1150,
+      760
+     ],
+     [
+      540,
+      1150,
+      640
+     ]
+    ]
+   },
+   "hero": "KAB AAYEGA?",
+   "flash": true
+  },
+  {
+   "vo": "ग्राहक यही पूछते हैं।",
+   "cap": "Customer *yahi* poochte hain",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 28,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      1000,
+      900
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "जवाब पहले से लिख दीजिए!",
+   "cap": "Jawab *pehle se* likh do!",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 27,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      1100,
+      800
+     ]
+    ]
+   },
+   "hero": "PEHLE SE LIKHO"
+  },
+  {
+   "vo": "सेटिंग्स में लीगल एंड पॉलिसीज़ खोलिए।",
+   "cap": "Settings mein *Legal & Policies* kholo",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 30,
+    "box": [
+     [
+      540,
+      1150,
+      860
+     ],
+     [
+      560,
+      1240,
+      600
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "पहले अपना पता लिखिए,",
+   "cap": "Pehle apna *pata* likho",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 25,
+    "box": [
+     [
+      550,
+      800,
+      800
+     ],
+     [
+      550,
+      780,
+      660
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "फिर डिलीवरी पॉलिसी,",
+   "cap": "Phir *delivery* policy",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 28.2,
+    "box": [
+     [
+      540,
+      700,
+      760
+     ],
+     [
+      540,
+      680,
+      640
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "कैंसिल और रिटर्न पॉलिसी भी।",
+   "cap": "*Cancel* aur *return* policy bhi",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 29,
+    "box": [
+     [
+      540,
+      1000,
+      800
+     ],
+     [
+      540,
+      1130,
+      640
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "सेव कीजिए, रेडी फ़ॉर अप्रूवल दबाइए।",
+   "cap": "*Save* karo, *Ready for approval* dabao",
+   "bg": {
+    "clip": "tutorials/t2a_storefront_branding_policies.mp4",
+    "t": 31,
+    "box": [
+     [
+      540,
+      960,
+      900
+     ],
+     [
+      520,
+      950,
+      640
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "[warm] रिव्यू के बाद दुकान लाइव होगी।",
+   "cap": "Review ke baad dukaan *LIVE* hogi",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 16,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      570,
+      1100,
+      820
+     ]
+    ]
+   },
+   "hero": "DUKAAN LIVE"
+  },
+  {
+   "vo": "ये उस दोस्त को भेजिए, जो घर से दुकान चलाता है।",
+   "cap": "Ye us *dost* ko bhejo jo *ghar se* dukaan chalata hai",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 24,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      1000,
+      860
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "घरदुकान डॉट शॉप",
+   "cap": "",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 30.5,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      960,
+      1080
+     ]
+    ]
+   }
+  }
+ ]
+}
