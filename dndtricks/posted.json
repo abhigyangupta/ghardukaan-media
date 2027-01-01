@@ -1235,5 +1235,26 @@
    "facebook": "6b3609b11ce30ac4b759b5f6",
    "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "am",
+  "format": "budget",
+  "hook": "₹499 CHALLENGE: kitna aayega? (Protoner cricket bat, Livon serum, Boroplus baby shampoo, Peerless camisole = ₹494)",
+  "slugs": [
+   "protoner-cricket-tennis-bat-mww34bvu",
+   "livon-professional-hydrating-serum-for-women-men-mwqs6uwn",
+   "boroplus-frommaa-gentle-baby-shampoo-200-ml-with-mamra-almonds-kashmiri-kesar-an-mx0ksu8z",
+   "peerless-wear-cotton-camisole-slip-white-skin-black-xxs-solid-pattern-at-amazon--mx1y9ul1"
+  ],
+  "voice": "raunak",
+  "lang": "en",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b374d785871fb99d5465804",
+   "facebook": "6b374d784ded4d9c91ce0f21",
+   "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
+  }
  }
 ]
