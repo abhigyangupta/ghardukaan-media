@@ -1,0 +1,10 @@
+{"brand": "dnd", "voice": "platform:5309", "speed": 1.1, "audio_dir": "/tmp/dnd_vo", "credit": "Checked on 2 Jan 2027 · terms apply · some links pay us",
+ "scenes": [
+  {"type": "offer_hook", "kind": "coupon", "chip": "January 2027", "big": "4 CODES", "small": "FREE MEIN", "vo": "[excited] Paying full price? Four codes, all from the stores' own pages!", "cap": "*4 codes*, seedha store ke page se"},
+  {"type": "coupon", "store_name": "GIVA", "offer": "Flat 15% OFF", "on": "New customers", "code": "NEW15", "note": "No end date shown by GIVA", "vo": "Giva. Flat fifteen percent off for new customers. Code, new fifteen.", "cap": "GIVA: *flat 15% off*, new customers"},
+  {"type": "coupon", "store_name": "PharmEasy", "offer": "22% OFF", "on": "Orders above ₹1,500", "code": "CARED20", "note": "No end date shown by PharmEasy", "vo": "PharmEasy. Twenty-two percent off above fifteen hundred.", "cap": "PharmEasy: *22% off* above ₹1,500"},
+  {"type": "coupon", "store_name": "EaseMyTrip", "offer": "10% OFF", "on": "Bus tickets", "code": "BUS10", "note": "Until 31 January 2027", "vo": "EaseMyTrip. Ten percent off bus tickets, till thirty-first January.", "cap": "Bus tickets: *10% off*"},
+  {"type": "coupon", "store_name": "Shoppers Stop", "offer": "Extra 10% OFF", "on": "First-time shoppers", "code": "SSNEWBUY", "note": "No end date shown by the store", "vo": "Shoppers Stop. Extra ten percent off your first order.", "cap": "Shoppers Stop: *extra 10% off*"},
+  {"type": "coupon_list", "items": [{"store_name": "GIVA", "offer": "Flat 15% off", "code": "NEW15"}, {"store_name": "PharmEasy", "offer": "22% off ₹1,500+", "code": "CARED20"}, {"store_name": "EaseMyTrip", "offer": "10% off buses", "code": "BUS10"}, {"store_name": "Shoppers Stop", "offer": "Extra 10% off", "code": "SSNEWBUY"}], "vo": "Take a screenshot, and send it to a friend who shops a lot.", "cap": "Screenshot lo, dost ko *bhejo*"},
+  {"type": "end", "tag": "Link in bio · Roz naye codes", "vo": "More codes on D N D Tricks dot com.", "cap": "Aur codes: *dndtricks.com*"}
+ ]}

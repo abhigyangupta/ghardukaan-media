@@ -20,6 +20,7 @@ Scene data:
   versus {a, b}       deal = {"img": url, "name": short name, "price": 224, "mrp": 570, "store": "amazon", "store_name": "Amazon"}
   title {kicker, title}   quiz {q, options:[a,b,c]}   reveal {q, options, answer: index, note}
   fact {big, small, count: true}   timeline {events: [[year, label], ...], upto: index}
+  offer_hook / coupon / coupon_list / cc / cc_vs / cc_tip   DNDTricks coupons and credit cards: see offers.py
   compare {items: [[label, value, unit], ...]}   source {text}   end {}
 """
 import sys, os, json, math, subprocess, wave
@@ -29,6 +30,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(REPO, 'spotlight')); sys.path.insert(0, os.path.join(REPO, 'fastcut'))
 import spotlight as S
 from spotlight import font, ease, back, paste_c, shadow, rounded, circle, wav_of, F_HERO, F_BOLD, F_TXT, W, H, FPS, SR
+import offers  # coupon and credit card scenes (2 Jan 2027)
 LEAD, PADT, SLIDE = 0.12, 0.28, 0.26
 
 THEMES = {
@@ -267,18 +269,19 @@ class Cards:
             cd.text((50, 40), 'SOURCE', font=font(F_HERO, 64), fill=T['acc']); fs = font(F_TXT, 40); yy = 140
             for l in S.wrap_words(sc['text'].split(), fs, 800)[:5]: cd.text((50, yy), ' '.join(l), font=fs, fill=T['ink']); yy += 54
             paste_c(im, shadow(c.size, 40, 24, 60), W / 2, 760 + 10); paste_c(im, c, W / 2, 760 + 60 * (1 - ease(t / 0.3)))
+        elif typ in offers.TYPES: offers.draw(self, im, sc, t, dur)
         elif typ == 'end':
             if self.b == 'dnd':
                 im = Image.new('RGB', (W, H), T['bg']); d = ImageDraw.Draw(im); ic = dnd_icon(320); paste_c(im, ic, W / 2, 560, 0.7 + 0.3 * back(t / 0.4))
                 d.text(((W - font(F_BOLD, 96).getlength('DNDTricks')) / 2, 760), 'DNDTricks', font=font(F_BOLD, 96), fill='white')
                 fl = font(F_HERO, 120); s = 'dndtricks.com'; d.rounded_rectangle([110, 920, W - 110, 1090], 50, fill='white'); d.text(((W - fl.getlength(s)) / 2, 932), s, font=fl, fill=T['dark'])
-                f4 = font(F_BOLD, 46); s4 = 'Link in bio · Roz naye deals'; d.text(((W - f4.getlength(s4)) / 2, 1140), s4, font=f4, fill='white')
+                f4 = font(F_BOLD, 46); s4 = sc.get('tag', 'Link in bio · Roz naye deals'); d.text(((W - f4.getlength(s4)) / 2, 1140), s4, font=f4, fill='white')
             else:
                 self.big(im, 'RANDOM...', 560, 190, T['ink']); self.big(im, 'YA RELEVANT?', 770, 170, T['acc'])
                 f4 = font(F_BOLD, 50); s4 = 'Follow @randomleerelevant'; d.text(((W - f4.getlength(s4)) / 2, 1030), s4, font=f4, fill=T['ink'])
         else: raise SystemExit('unknown scene ' + typ)
         if typ != 'end' or self.b == 'rr': paste_c(im, self.pill, W / 2, 130)
-        if self.s.get('credit') and self.b == 'dnd' and typ.startswith(('budget', 'versus')):
+        if self.s.get('credit') and self.b == 'dnd' and (typ.startswith(('budget', 'versus')) or typ in offers.TYPES):
             fc = font(F_TXT, 28); ImageDraw.Draw(im).text(((W - fc.getlength(self.s['credit'])) / 2, 1860), self.s['credit'], font=fc, fill=(220, 245, 236))
         self.caption(im, sc.get('cap', ''), u, dur, instant=(sc is self.s['scenes'][0]))
         return im
@@ -329,8 +332,8 @@ def main():
         if i > 0:
             s1 = int(st * SR); L = min(int(0.25 * SR), n - s1); sg = np.arange(L) / SR; wn = np.convolve(rng.standard_normal(L), np.ones(10) / 10, 'same'); fx[s1:s1 + L] += 0.16 * wn * np.sin(np.pi * sg / 0.25)
         ty = scs[i]['type']
-        if ty in ('budget_item', 'reveal', 'budget_total', 'receipt_total', 'versus'):
-            at = {'budget_item': 0.5, 'reveal': 0.1, 'budget_total': 0.9, 'receipt_total': 0.5, 'versus': durs[i] * 0.55}[ty]
+        if ty in ('budget_item', 'reveal', 'budget_total', 'receipt_total', 'versus', 'coupon', 'cc', 'cc_vs'):
+            at = {'budget_item': 0.5, 'reveal': 0.1, 'budget_total': 0.9, 'receipt_total': 0.5, 'versus': durs[i] * 0.55}.get(ty, 0.35)
             s1 = int((st + at) * SR); L = min(int(0.6 * SR), n - s1); sg = np.arange(L) / SR
             fx[s1:s1 + L] += 0.15 * (np.sin(2 * np.pi * 1318 * sg) + np.sin(2 * np.pi * 1976 * sg * (sg > 0.08))) * np.exp(-sg * 6)
         if ty == 'quiz':

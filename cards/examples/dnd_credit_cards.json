@@ -1,0 +1,9 @@
+{"brand": "dnd", "ad": true, "voice": "platform:5306", "speed": 1.1, "audio_dir": "/tmp/dnd_vo", "credit": "Ad · We may earn if you apply · Card details as on 2 Jan 2027 · T&C apply",
+ "scenes": [
+  {"type": "offer_hook", "kind": "card", "chip": "Online shopping", "big": "5% WAPAS?", "small": "KAUNSA CARD?", "vo": "[excited] Shop online a lot? One of these cards can give you five percent back.", "cap": "Online shopping par *5% wapas?*"},
+  {"type": "cc", "name": "Cashback SBI Card", "bank": "SBI Card", "rate": "5%", "on": "online shopping, any store", "fee": "₹999 + tax", "catch": "Maximum ₹2,000 a month online. No cashback on bills, fuel or rent.", "vo": "Cashback S B I Card. Five percent on any online store. Fee, nine ninety-nine plus tax.", "cap": "Cashback SBI: *5%* kisi bhi online store par"},
+  {"type": "cc", "name": "HDFC Bank Millennia Card", "bank": "HDFC Bank", "rate": "5%", "on": "Amazon, Flipkart, Myntra, Swiggy and more", "fee": "₹1,000 + tax", "catch": "Maximum 1,000 points a month on these stores. You get points, not cash.", "vo": "H D F C Millennia. Five percent on Amazon, Flipkart, Myntra and more.", "cap": "Millennia: *5%* bade apps par"},
+  {"type": "cc_vs", "a": {"name": "Cashback SBI Card", "bank": "SBI Card", "rate": "5%", "on": "any online store", "fee": "₹999 + tax"}, "b": {"name": "HDFC Bank Millennia Card", "bank": "HDFC Bank", "rate": "5%", "on": "Amazon, Flipkart and other big apps", "fee": "₹1,000 + tax"}, "vo": "So which one would you pick? Comment below.", "cap": "Aap kaunsa loge? *Comment karo*"},
+  {"type": "cc_tip", "big": "PURA BILL BHARO", "small": "Interest can be around 3.75% a month. That is more than the cashback.", "vo": "But pay the full bill on time. Interest eats all the cashback.", "cap": "Time par *pura bill* bharo"},
+  {"type": "end", "tag": "Link in bio · 41 cards compare karo", "vo": "Compare forty-one cards on D N D Tricks dot com.", "cap": "Compare: *dndtricks.com/credit-cards*"}
+ ]}

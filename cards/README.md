@@ -17,6 +17,8 @@ Store badge = real store logo from `fastcut/assets/stores/<store slug>.png` when
 | `budget` | `examples/dnd_budget_999.json` | budget_hook (₹499 / ₹999 / ₹1499) → budget_item × 3–5 (cart meter fills, "Bacha ₹…") → budget_total (MRP total + BACHAT stamp) → end |
 | `receipt` | — | receipt_hook ("MRP ₹X… maine diye?") → receipt (prints line by line) → receipt_total (SAVED stamp) → end |
 | `versus` | — | versus (two deals of the same kind, "Kaunsa loge?", prices revealed at 55 %) → (second versus pair optional) → end |
+| `coupons` | `examples/dnd_coupons.json` | offer_hook → coupon × 3–4 → coupon_list → end (see `OFFERS.md`) |
+| `cards` | `examples/dnd_credit_cards.json` | offer_hook → cc × 2–3 → cc_vs → cc_tip → end (see `OFFERS.md`) |
 Rules: deals only from the database rules in the scheduled task (approved, live, unexpired, discount 25–80 %, real image);
 prices in whole rupees exactly as in the database; budget items must really add up to ≤ the budget; totals are computed
 by the renderer from the deal data (never type them by hand); always set "credit": "Prices as on <d Mon YYYY> · may change".
