@@ -1292,5 +1292,28 @@
    "facebook": "6b389f496f411e80c7e73bb2",
    "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "pm",
+  "format": "budget",
+  "hook": "₹999 CHALLENGE: cart kitna bharega? (BSB fleece blanket ₹329, GO DESi dates barfi ₹213, Parachute body lotion ₹162, Santoor shower gel ₹139, bahuzo socks x5 ₹132 = ₹975)",
+  "budget": 999,
+  "slugs": [
+   "bsb-home-polar-fleece-single-bed-blanket-mwaur2w3",
+   "go-desi-dates-dry-fruit-barfi-200-grams-93-dry-fruits-no-added-sugar-sweets-burf-myeb7j5b",
+   "parachute-advansed-coco-nourish-body-lotion-with-pure-coconut-milk-600ml-10-laye-mw4qeedt",
+   "santoor-moisturizing-shower-gel-with-natural-sandalwood-gardenia-extracts-for-me-mwg97y2z",
+   "bahuzo-men-s-ankle-length-socks-lightweight-non-terry-multicolour-striped-patter-mx20irpl"
+  ],
+  "voice": "neha",
+  "lang": "en",
+  "style": "cards",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b3900775491fab350bde87f",
+   "facebook": "6b39007785d68a419ccf35d3",
+   "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
+  }
  }
 ]
