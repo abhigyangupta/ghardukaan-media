@@ -1,0 +1,203 @@
+{
+ "brand": "gd",
+ "voice": "AIA-93NF-GQ4P-2MWM",
+ "speed": 1.05,
+ "beats": [
+  {
+   "vo": "[curious] घरदुकान का ऐप, बिना प्ले स्टोर के?",
+   "cap": "GharDukaan *app*, bina *Play Store* ke?",
+   "hero": "ONE TAP APP",
+   "flash": true,
+   "bg": {
+    "img": "2027-01-02/install-app/11_home_tap.png",
+    "z": [
+     1.06,
+     1.0
+    ],
+    "pan": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "बस घरदुकान को होम स्क्रीन पर जोड़ो।",
+   "cap": "Bas GharDukaan ko *Home Screen* pe jodo",
+   "bg": {
+    "img": "2027-01-02/install-app/01_home.png",
+    "z": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "एंड्रॉइड पर: क्रोम में घरदुकान डॉट शॉप खोलो।",
+   "cap": "*Android*: Chrome mein *ghardukaan.shop* kholo",
+   "hero": "ANDROID",
+   "bg": {
+    "img": "2027-01-02/install-app/03_chrome.png",
+    "z": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "ऊपर तीन डॉट वाले मेन्यू पर टैप करो।",
+   "cap": "Upar *teen dot* wale menu pe tap karo",
+   "bg": {
+    "img": "2027-01-02/install-app/f04.png",
+    "z": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "इंस्टॉल ऐप, या ऐड टू होम स्क्रीन चुनो।",
+   "cap": "*Install app* ya *Add to Home screen* chuno",
+   "bg": {
+    "img": "2027-01-02/install-app/f05.png",
+    "z": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "फिर इंस्टॉल पर टैप करो।",
+   "cap": "Phir *Install* pe tap karo",
+   "bg": {
+    "img": "2027-01-02/install-app/06_chrome_install.png",
+    "z": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "आईफ़ोन पर: सफ़ारी में घरदुकान डॉट शॉप खोलो।",
+   "cap": "*iPhone*: *Safari* mein ghardukaan.shop kholo",
+   "hero": "IPHONE",
+   "bg": {
+    "img": "2027-01-02/install-app/07_safari.png",
+    "z": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "नीचे शेयर बटन दबाओ।",
+   "cap": "Neeche *Share* button dabao",
+   "bg": {
+    "img": "2027-01-02/install-app/f08.png",
+    "z": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "ऐड टू होम स्क्रीन चुनो।",
+   "cap": "*Add to Home Screen* chuno",
+   "bg": {
+    "img": "2027-01-02/install-app/f09.png",
+    "z": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "फिर ऊपर ऐड पर टैप करो।",
+   "cap": "Phir upar *Add* pe tap karo",
+   "bg": {
+    "img": "2027-01-02/install-app/f10.png",
+    "z": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "[happy] अब एक टैप में घरदुकान खुलेगा।",
+   "cap": "Ab *ek tap* mein GharDukaan khulega",
+   "bg": {
+    "img": "2027-01-02/install-app/11_home_tap.png",
+    "z": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "vo": "ये वीडियो उस दोस्त को भेजो जो घर से बेचता है।",
+   "cap": "Ye video us dost ko *bhejo* jo ghar se bechta hai",
+   "bg": {
+    "kinetic": "SHARE"
+   }
+  },
+  {
+   "vo": "घरदुकान डॉट शॉप",
+   "cap": "",
+   "bg": {
+    "clip": "tutorials/t1c_upi_and_approval.mp4",
+    "t": 30.5,
+    "box": [
+     [
+      540,
+      960,
+      1080
+     ],
+     [
+      540,
+      1000,
+      1000
+     ]
+    ]
+   }
+  }
+ ]
+}
