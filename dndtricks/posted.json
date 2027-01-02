@@ -1272,5 +1272,25 @@
    "facebook": "6b378a2e7dc5efb2732d1aed",
    "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "am",
+  "format": "list",
+  "hook": "UNDER ₹599: 3 steals (VAS plush blanket ₹549, Plant Storey chia seeds ₹199, girls' cotton pyjamas 5-pack ₹219)",
+  "slugs": [
+   "vas-collections-premium-plush-single-blanket-mxroaff9",
+   "plant-storey-chia-seeds-500gm-seeds-for-eating-premium-chia-seed-seeeds-for-weig-mxoss8am",
+   "kids-girls-cotton-pyjama-pants-pack-of-5-assorted-prints-0-3-months-newborn-to-4-mxnf4o6h"
+  ],
+  "voice": "muskaan",
+  "lang": "en",
+  "style": "fastcut",
+  "engine": "aiawaaz",
+  "buffer": {
+   "instagram": "6b389f484ded4d9c915f64d9",
+   "facebook": "6b389f496f411e80c7e73bb2",
+   "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
+  }
  }
 ]
