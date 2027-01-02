@@ -76,5 +76,11 @@
   "format": "fastcut",
   "seller": null,
   "id": "policies-likho-demo"
+ },
+ {
+  "date": "2027-01-02",
+  "format": "before_after",
+  "seller": "khiyansh-collection",
+  "id": "sp-before_after-khiyansh-collection"
  }
 ]

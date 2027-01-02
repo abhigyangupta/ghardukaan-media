@@ -1,0 +1,205 @@
+{
+ "seller": {
+  "name": "Khiyansh Collection",
+  "slug": "khiyansh-collection",
+  "city": "Jaipur, Rajasthan",
+  "logo": "seller-photos/khiyansh-collection/khiyansh-collection--logo.jpg",
+  "navy": [
+   14,
+   26,
+   60
+  ],
+  "gold": [
+   226,
+   172,
+   60
+  ]
+ },
+ "audio_dir": "spotlight/voices/2027-01-02",
+ "pill": "gd",
+ "feature_line": "Featured: Khiyansh Collection, Jaipur · real GharDukaan shop",
+ "scenes": [
+  {
+   "type": "split",
+   "left": {
+    "screen": "chatlist",
+    "rows": [
+     [
+      "Meena",
+      "Photo bhejo",
+      3
+     ],
+     [
+      "Arjun",
+      "Price?",
+      2
+     ],
+     [
+      "Kavita",
+      "Dusra colour hai?",
+      4
+     ],
+     [
+      "Sunil",
+      "Kitne ka hai?",
+      2
+     ],
+     [
+      "Anjali",
+      "Catalog bhejo",
+      5
+     ],
+     [
+      "Deepak",
+      "Price?",
+      3
+     ],
+     [
+      "Priya",
+      "Aur dikhao",
+      2
+     ]
+    ]
+   },
+   "right": {
+    "screen": "store",
+    "prods": [
+     [
+      "seller-photos/khiyansh-collection/khiyansh-collection--harmony-embroidered-velvet-set.jpg",
+      "Harmony Embroidered Velvet Bedsheet Set, King",
+      "₹2,780",
+      "₹6,100"
+     ],
+     [
+      "seller-photos/khiyansh-collection/khiyansh-collection--hamper-quilted-bedsheet-set.jpg",
+      "Mokshay Hamper Quilted Bedsheet Set (1+2)",
+      "₹699",
+      "₹2,499"
+     ]
+    ]
+   },
+   "cap": "Ab bhi har customer ko *photo* ek-ek karke bhejte ho?",
+   "vo": "[curious] अब भी हर कस्टमर को फ़ोटो एक एक करके भेजते हो?"
+  },
+  {
+   "type": "phone",
+   "screen": "chatlist",
+   "bg": "grey",
+   "tag": "PEHLE",
+   "rows": [
+    [
+     "Meena",
+     "Photo bhejo",
+     3
+    ],
+    [
+     "Arjun",
+     "Price?",
+     2
+    ],
+    [
+     "Kavita",
+     "Dusra colour hai?",
+     4
+    ],
+    [
+     "Sunil",
+     "Kitne ka hai?",
+     2
+    ],
+    [
+     "Anjali",
+     "Catalog bhejo",
+     5
+    ],
+    [
+     "Deepak",
+     "Price?",
+     3
+    ],
+    [
+     "Priya",
+     "Aur dikhao",
+     2
+    ],
+    [
+     "Manoj",
+     "Size kya hai?",
+     1
+    ]
+   ],
+   "cap": "Pehle: poora din bas yahi messages. *Price?* *Aur photo bhejo?*",
+   "vo": "पहले: पूरा दिन बस यही मैसेज। प्राइस? और फ़ोटो भेजो?"
+  },
+  {
+   "type": "phone",
+   "screen": "mess",
+   "bg": "grey",
+   "tag": "PEHLE",
+   "photos": [
+    "seller-photos/khiyansh-collection/khiyansh-collection--harmony-embroidered-velvet-set.jpg",
+    "seller-photos/khiyansh-collection/khiyansh-collection--hamper-quilted-bedsheet-set.jpg",
+    "seller-photos/khiyansh-collection/khiyansh-collection--harmony-embroidered-velvet-set.jpg"
+   ],
+   "asks": [
+    "Price kya hai?",
+    "Dusra colour?",
+    "Aur photo"
+   ],
+   "cap": "Har baar *daam* type karo, phir bhi sawaal: *dusra colour?*",
+   "vo": "हर बार दाम टाइप करो, फिर भी सवाल: दूसरा कलर है?"
+  },
+  {
+   "type": "phone",
+   "screen": "store",
+   "bg": "gd",
+   "tag": "AB",
+   "prods": [
+    [
+     "seller-photos/khiyansh-collection/khiyansh-collection--harmony-embroidered-velvet-set.jpg",
+     "Harmony Embroidered Velvet Bedsheet Set, King",
+     "₹2,780",
+     "₹6,100"
+    ],
+    [
+     "seller-photos/khiyansh-collection/khiyansh-collection--hamper-quilted-bedsheet-set.jpg",
+     "Mokshay Hamper Quilted Bedsheet Set (1+2)",
+     "₹699",
+     "₹2,499"
+    ]
+   ],
+   "cap": "Ab: *ek link*, jismein saare products aur *daam*",
+   "vo": "[happy] अब: एक लिंक, जिसमें सारे प्रोडक्ट और दाम।"
+  },
+  {
+   "type": "phone",
+   "screen": "chat_order",
+   "bg": "gd",
+   "tag": "AB",
+   "prod": [
+    "seller-photos/khiyansh-collection/khiyansh-collection--harmony-embroidered-velvet-set.jpg",
+    "Harmony Embroidered Velvet Bedsheet Set, King",
+    "₹2,780",
+    "₹6,100"
+   ],
+   "cap": "Customer pasand kare, aur order *WhatsApp* pe aa jaaye",
+   "vo": "कस्टमर पसंद करे, और ऑर्डर व्हाट्सऐप पर आ जाए।"
+  },
+  {
+   "type": "phone",
+   "screen": "upi",
+   "bg": "gd",
+   "tag": "AB",
+   "amount": "₹2,780",
+   "cap": "Paisa seedha aapke *UPI* mein. Commission *zero*.",
+   "vo": "पैसा सीधा आपके यू पी आई में। कमीशन ज़ीरो।"
+  },
+  {
+   "type": "end",
+   "cap": "Khiyansh Collection jaisi dukaan aap bhi banao: *ghardukaan.shop*",
+   "vo": "[warm] खियांश कलेक्शन जैसी दुकान, आप भी बनाओ। घरदुकान डॉट शॉप।"
+  }
+ ],
+ "voice": "AIA-93NF-GQ4P-2MWM",
+ "speed": 1.05
+}
