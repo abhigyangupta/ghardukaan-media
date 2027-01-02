@@ -1315,5 +1315,6 @@
    "facebook": "6b39007785d68a419ccf35d3",
    "youtube": "failed: Buffer says automatic YouTube publishing is not available on the Free plan right now (retried once)"
   }
- }
+ },
+ {"date": "2027-01-05", "slot": "quiz", "format": "list", "hook": "Free Republic Day quiz: 10 winners, vouchers up to ₹200", "slugs": [], "voice": "neha", "lang": "en", "style": "quiz", "engine": "aiawaaz", "note": "one-off quiz reel, 7 PM; real voice muskaan; format, voice and lang copied from earlier entries so the daily rotation is unchanged", "buffer": {"instagram": "6b3950514ded4d9c91b483ec", "facebook": "6b3950525491fab350e8b8ed", "youtube": "failed: not available on the Free plan"}}
 ]
